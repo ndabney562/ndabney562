@@ -1,29 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" fill="none">
   <defs>
-    <linearGradient id="bg_light_media-studio_1200x180_66924" x1="0" y1="0" x2="1200" y2="180" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg_light_media-studio_1200x180_10715" x1="0" y1="0" x2="1200" y2="180" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FAFAF9"/>
       <stop offset="100%" stop-color="#EEF2F6"/>
     </linearGradient>
-    <radialGradient id="glow1_light_media-studio_1200x180_66924" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1045 90) rotate(90) scale(240 380)">
+    <radialGradient id="glow1_light_media-studio_1200x180_10715" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1045 90) rotate(90) scale(240 380)">
       <stop offset="0%" stop-color="#6D28D9" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#6D28D9" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2_light_media-studio_1200x180_66924" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 180) rotate(90) scale(180 320)">
+    <radialGradient id="glow2_light_media-studio_1200x180_10715" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 180) rotate(90) scale(180 320)">
       <stop offset="0%" stop-color="#DB2777" stop-opacity="0.12"/>
       <stop offset="100%" stop-color="#DB2777" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid_light_media-studio_1200x180_66924" width="40" height="40" patternUnits="userSpaceOnUse">
+    <pattern id="grid_light_media-studio_1200x180_10715" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#0F172A" stroke-opacity="0.042" stroke-width="1"/>
     </pattern>
-    <clipPath id="clip_light_media-studio_1200x180_66924">
+    <clipPath id="clip_light_media-studio_1200x180_10715">
       <rect x="0.5" y="0.5" width="1199" height="179" rx="18"/>
     </clipPath>
   </defs>
-  <g clip-path="url(#clip_light_media-studio_1200x180_66924)">
-    <rect width="1200" height="180" fill="url(#bg_light_media-studio_1200x180_66924)"/>
-    <rect width="1200" height="180" fill="url(#grid_light_media-studio_1200x180_66924)"/>
-    <rect width="1200" height="180" fill="url(#glow1_light_media-studio_1200x180_66924)"/>
-    <rect width="1200" height="180" fill="url(#glow2_light_media-studio_1200x180_66924)"/>
+  <g clip-path="url(#clip_light_media-studio_1200x180_10715)">
+    <rect width="1200" height="180" fill="url(#bg_light_media-studio_1200x180_10715)"/>
+    <rect width="1200" height="180" fill="url(#grid_light_media-studio_1200x180_10715)"/>
+    <rect width="1200" height="180" fill="url(#glow1_light_media-studio_1200x180_10715)"/>
+    <rect width="1200" height="180" fill="url(#glow2_light_media-studio_1200x180_10715)"/>
     <rect x="0" y="0" width="6" height="180" fill="#6D28D9"/>
     <line x1="24" y1="1.5" x2="1176" y2="1.5" stroke="#6D28D9" stroke-opacity="0.45" stroke-width="1.5"/>
     

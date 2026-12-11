@@ -8,6 +8,14 @@
 
 <br/><br/>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/telemetry-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/telemetry-light.svg">
+  <img alt="Studio Highlights" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/telemetry-dark.svg" width="100%">
+</picture>
+
+<br/><br/>
+
 [Flagship Showcase](#flagship-showcase) · [Live Previews](#live-previews) · [Ecosystem Architecture](#ecosystem-architecture) · [More Public Projects](#more-public-projects)
 
 </div>
@@ -16,95 +24,84 @@
 
 ## Flagship Showcase
 
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://ndabney562.github.io/world-simulator/">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/world-simulator-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/world-simulator-light.svg">
-          <img alt="World Simulator" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/world-simulator-dark.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://ndabney562.github.io/hivemind-app/">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivemind-app-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivemind-app-light.svg">
-          <img alt="HiveMind (Phone App)" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivemind-app-dark.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/ndabney562/hive-design">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hive-design-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hive-design-light.svg">
-          <img alt="HiveDesign" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hive-design-dark.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/ndabney562/hive-kit">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hive-kit-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hive-kit-light.svg">
-          <img alt="HiveKit" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hive-kit-dark.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/ndabney562/auto-ai-gen">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/auto-ai-gen-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/auto-ai-gen-light.svg">
-          <img alt="Auto AI Gen" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/auto-ai-gen-dark.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://ndabney562.github.io/hivetempo-site/">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivetempo-site-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivetempo-site-light.svg">
-          <img alt="HiveMind AI Site" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivetempo-site-dark.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://ndabney562.github.io/world-simulator/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/world-simulator-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/world-simulator-light.svg">
+      <img alt="World Simulator" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/world-simulator-dark.svg" width="49%">
+    </picture>
+  </a>
+  <a href="https://ndabney562.github.io/hivemind-app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivemind-app-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivemind-app-light.svg">
+      <img alt="HiveMind (Phone App)" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivemind-app-dark.svg" width="49%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ndabney562/hive-design">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hive-design-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hive-design-light.svg">
+      <img alt="HiveDesign" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hive-design-dark.svg" width="49%">
+    </picture>
+  </a>
+  <a href="https://github.com/ndabney562/hive-kit">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hive-kit-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hive-kit-light.svg">
+      <img alt="HiveKit" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hive-kit-dark.svg" width="49%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ndabney562/auto-ai-gen">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/auto-ai-gen-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/auto-ai-gen-light.svg">
+      <img alt="Auto AI Gen" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/auto-ai-gen-dark.svg" width="49%">
+    </picture>
+  </a>
+  <a href="https://ndabney562.github.io/hivetempo-site/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivetempo-site-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivetempo-site-light.svg">
+      <img alt="HiveMind AI Site" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivetempo-site-dark.svg" width="49%">
+    </picture>
+  </a>
+</p>
 
 <br/>
 
 ## Live Previews
 
-<table>
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <a href="https://ndabney562.github.io/world-simulator/">
-        <img src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/previews/world-simulator.png" alt="World Simulator Preview" width="100%">
-      </a>
-      <br/><sub><b>World Simulator</b> · <a href="https://ndabney562.github.io/world-simulator/">Play Live</a> · <a href="https://github.com/ndabney562/world-simulator">Source</a></sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <a href="https://ndabney562.github.io/hivetempo-site/">
-        <img src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/previews/hivetempo-site.png" alt="HiveMind AI Site Preview" width="100%">
-      </a>
-      <br/><sub><b>HiveMind AI Site</b> · <a href="https://ndabney562.github.io/hivetempo-site/">Visit Site</a> · <a href="https://github.com/ndabney562/hivetempo-site">Source</a></sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <a href="https://ndabney562.github.io/hivemind-app/">
-        <img src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/previews/hivemind-app.png" alt="HiveMind Phone App Preview" width="100%">
-      </a>
-      <br/><sub><b>HiveMind Phone App</b> · <a href="https://ndabney562.github.io/hivemind-app/">Open PWA</a> · <a href="https://github.com/ndabney562/hivemind-app">Source</a></sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://ndabney562.github.io/world-simulator/">
+    <img src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/previews/world-simulator.png" alt="World Simulator Preview" width="32%">
+  </a>
+  &nbsp;
+  <a href="https://ndabney562.github.io/hivetempo-site/">
+    <img src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/previews/hivetempo-site.png" alt="HiveMind AI Site Preview" width="32%">
+  </a>
+  &nbsp;
+  <a href="https://ndabney562.github.io/hivemind-app/">
+    <img src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/previews/hivemind-app.png" alt="HiveMind Phone App Preview" width="32%">
+  </a>
+</p>
+
+<p align="center">
+  <sub>
+    <b>World Simulator</b> (<a href="https://ndabney562.github.io/world-simulator/">Play</a> · <a href="https://github.com/ndabney562/world-simulator">Source</a>)
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <b>HiveMind AI Site</b> (<a href="https://ndabney562.github.io/hivetempo-site/">Site</a> · <a href="https://github.com/ndabney562/hivetempo-site">Source</a>)
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <b>HiveMind Phone App</b> (<a href="https://ndabney562.github.io/hivemind-app/">Open</a> · <a href="https://github.com/ndabney562/hivemind-app">Source</a>)
+  </sub>
+</p>
 
 <br/>
 
@@ -120,13 +117,46 @@
 
 ## More Public Projects
 
-| Project | Role | Stack | Links |
-|---|---|---|---|
-| **HiveMind Studio** | Public home page and privacy policy for social publishing | HTML · GitHub Pages | [Visit Site](https://ndabney562.github.io/hivemind-studio/) · [Repository](https://github.com/ndabney562/hivemind-studio) |
-| **HiveMind Legal** | Legal terms, privacy policies & OAuth verification assets | HTML · GitHub Pages | [Visit Site](https://ndabney562.github.io/hivemind-studio-legal/) · [Repository](https://github.com/ndabney562/hivemind-studio-legal) |
-| **EUGENEICKS** | Comedic urgent-care wave-survival game for iPhone, iPad & web | TypeScript · Phaser · SwiftUI | [Play Live](https://ndabney562.github.io/eugeneicks/) · [Repository](https://github.com/ndabney562/eugeneicks) |
-| **Cozy Weighted Guide** | Editorial gift guide for weighted plush toys | HTML · Cloudflare Analytics | [Visit Site](https://ndabney562.github.io/cozy-weighted-guide/) · [Repository](https://github.com/ndabney562/cozy-weighted-guide) |
-| **DueCheck Privacy** | Public privacy policy confirming zero server storage & on-device data | HTML · GitHub Pages | [Visit Site](https://ndabney562.github.io/duecheck-privacy/) · [Repository](https://github.com/ndabney562/duecheck-privacy) |
+<p align="center">
+  <a href="https://ndabney562.github.io/hivemind-studio/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/hivemind-studio-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/hivemind-studio-light.svg">
+      <img alt="HiveMind Studio" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/hivemind-studio-dark.svg" width="32%">
+    </picture>
+  </a>
+  <a href="https://ndabney562.github.io/hivemind-studio-legal/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/hivemind-studio-legal-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/hivemind-studio-legal-light.svg">
+      <img alt="HiveMind Legal" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/hivemind-studio-legal-dark.svg" width="32%">
+    </picture>
+  </a>
+  <a href="https://ndabney562.github.io/eugeneicks/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/eugeneicks-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/eugeneicks-light.svg">
+      <img alt="EUGENEICKS" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/eugeneicks-dark.svg" width="32%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://ndabney562.github.io/cozy-weighted-guide/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/cozy-weighted-guide-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/cozy-weighted-guide-light.svg">
+      <img alt="Cozy Weighted Guide" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/cozy-weighted-guide-dark.svg" width="32%">
+    </picture>
+  </a>
+  <a href="https://ndabney562.github.io/duecheck-privacy/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/duecheck-privacy-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/duecheck-privacy-light.svg">
+      <img alt="DueCheck Privacy" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/duecheck-privacy-dark.svg" width="32%">
+    </picture>
+  </a>
+</p>
 
 <br/>
 
