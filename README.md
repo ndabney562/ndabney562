@@ -19,7 +19,7 @@
 <table>
   <tr>
     <td width="50%">
-      <a href="https://github.com/ndabney562/world-simulator">
+      <a href="https://ndabney562.github.io/world-simulator/">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/world-simulator-dark.svg">
           <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/world-simulator-light.svg">
@@ -28,7 +28,7 @@
       </a>
     </td>
     <td width="50%">
-      <a href="https://github.com/ndabney562/hivemind-app">
+      <a href="https://ndabney562.github.io/hivemind-app/">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivemind-app-dark.svg">
           <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivemind-app-light.svg">
@@ -68,7 +68,7 @@
       </a>
     </td>
     <td width="50%">
-      <a href="https://github.com/ndabney562/hivetempo-site">
+      <a href="https://ndabney562.github.io/hivetempo-site/">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivetempo-site-dark.svg">
           <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivetempo-site-light.svg">
