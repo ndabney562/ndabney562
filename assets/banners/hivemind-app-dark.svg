@@ -1,46 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" fill="none">
   <defs>
-    <linearGradient id="bg_dark_hive_1200x240" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B0F17"/>
+    <linearGradient id="bg_dark_hive_1200x260_22960" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16"/>
       <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
-    <radialGradient id="glow_dark_hive_1200x240" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1010 120) rotate(90) scale(220 340)">
-      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.18"/>
+    <radialGradient id="glow1_dark_hive_1200x260_22960" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1010 130) rotate(90) scale(240 380)">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.24"/>
       <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid_dark_hive_1200x240" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    <radialGradient id="glow2_dark_hive_1200x260_22960" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 260) rotate(90) scale(180 320)">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid_dark_hive_1200x260_22960" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.032" stroke-width="1"/>
     </pattern>
-    <clipPath id="clip_dark_hive_1200x240">
-      <rect x="0.5" y="0.5" width="1199" height="239" rx="16"/>
+    <clipPath id="clip_dark_hive_1200x260_22960">
+      <rect x="0.5" y="0.5" width="1199" height="259" rx="18"/>
     </clipPath>
   </defs>
-  <g clip-path="url(#clip_dark_hive_1200x240)">
-    <rect width="1200" height="240" fill="url(#bg_dark_hive_1200x240)"/>
-    <rect width="1200" height="240" fill="url(#grid_dark_hive_1200x240)"/>
-    <rect width="1200" height="240" fill="url(#glow_dark_hive_1200x240)"/>
-    <!-- Left editorial accent bar -->
-    <rect x="0" y="0" width="5" height="240" fill="#F59E0B"/>
-    <!-- Subtle top highlight -->
-    <line x1="24" y1="1" x2="1176" y2="1" stroke="#F59E0B" stroke-opacity="0.35" stroke-width="1"/>
-    <!-- Copy block -->
-    <text x="64" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2.4" fill="#F59E0B">HIVE ECOSYSTEM · PHONE APP</text>
-    <text x="64" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8" fill="#F8FAFC">HiveMind (Phone App)</text>
-    <text x="64" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#94A3B8">Route prompts to Apple Intelligence, Claude, and ChatGPT from iPhone</text>
-  <rect x="64" y="184" width="236" height="28" rx="6" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-opacity="0.45"/>
-  <text x="78" y="202" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8" fill="#F59E0B">iOS Safari PWA · Shortcuts</text>
-  <g transform="translate(1010,120) scale(1.0)" opacity="0.85">
-    <line x1="-54" y1="-26" x2="0" y2="0" stroke="#F59E0B" stroke-width="1.8"/>
-    <line x1="-54" y1="26" x2="0" y2="0" stroke="#FBBF24" stroke-width="1.8"/>
-    <line x1="0" y1="0" x2="54" y2="-18" stroke="#F59E0B" stroke-width="1.8"/>
-    <line x1="0" y1="0" x2="54" y2="18" stroke="#FBBF24" stroke-width="1.8"/>
-    <circle cx="-54" cy="-26" r="8" fill="#0B0F17" stroke="#F59E0B" stroke-width="2"/>
-    <circle cx="-54" cy="26" r="8" fill="#0B0F17" stroke="#FBBF24" stroke-width="2"/>
-    <circle cx="0" cy="0" r="13" fill="#F59E0B" fill-opacity="0.20" stroke="#F59E0B" stroke-width="2.2"/>
-    <circle cx="0" cy="0" r="4.5" fill="#F59E0B"/>
-    <circle cx="54" cy="-18" r="7" fill="#0B0F17" stroke="#F59E0B" stroke-width="2"/>
-    <circle cx="54" cy="18" r="7" fill="#0B0F17" stroke="#FBBF24" stroke-width="2"/>
+  <g clip-path="url(#clip_dark_hive_1200x260_22960)">
+    <rect width="1200" height="260" fill="url(#bg_dark_hive_1200x260_22960)"/>
+    <rect width="1200" height="260" fill="url(#grid_dark_hive_1200x260_22960)"/>
+    <rect width="1200" height="260" fill="url(#glow1_dark_hive_1200x260_22960)"/>
+    <rect width="1200" height="260" fill="url(#glow2_dark_hive_1200x260_22960)"/>
+    <rect x="0" y="0" width="6" height="260" fill="#F59E0B"/>
+    <line x1="24" y1="1.5" x2="1176" y2="1.5" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.5"/>
+    
+    <text x="64" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="2.4" fill="#F59E0B">HIVE ECOSYSTEM · PHONE APP</text>
+    <text x="64" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-1.0" fill="#F8FAFC">HiveMind (Phone App)</text>
+    <text x="64" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#CBD5E1">Route prompts to Apple Intelligence, Claude, and ChatGPT from iPhone</text>
+  <rect x="64" y="198" width="240" height="32" rx="8" fill="#F59E0B" fill-opacity="0.16" stroke="#F59E0B" stroke-opacity="0.50"/>
+  <text x="80" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.8" fill="#F59E0B">iOS Safari PWA · Shortcuts</text>
+  <g transform="translate(1010,130) scale(1.0)" opacity="0.95">
+    <line x1="-60" y1="-28" x2="0" y2="0" stroke="#F59E0B" stroke-width="2.2"/>
+    <line x1="-60" y1="28" x2="0" y2="0" stroke="#FBBF24" stroke-width="2.2"/>
+    <line x1="0" y1="0" x2="60" y2="-20" stroke="#F59E0B" stroke-width="2.2"/>
+    <line x1="0" y1="0" x2="60" y2="20" stroke="#FBBF24" stroke-width="2.2"/>
+    <circle cx="-60" cy="-28" r="9" fill="#090D16" stroke="#F59E0B" stroke-width="2.2"/>
+    <circle cx="-60" cy="28" r="9" fill="#090D16" stroke="#FBBF24" stroke-width="2.2"/>
+    <circle cx="0" cy="0" r="15" fill="#F59E0B" fill-opacity="0.24" stroke="#F59E0B" stroke-width="2.4"/>
+    <circle cx="0" cy="0" r="5" fill="#F59E0B"/>
+    <circle cx="60" cy="-20" r="8" fill="#090D16" stroke="#F59E0B" stroke-width="2.2"/>
+    <circle cx="60" cy="20" r="8" fill="#090D16" stroke="#FBBF24" stroke-width="2.2"/>
   </g>
   </g>
-  <rect x="0.5" y="0.5" width="1199" height="239" rx="16" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <rect x="0.5" y="0.5" width="1199" height="259" rx="18" stroke="#FFFFFF" stroke-opacity="0.12"/>
 </svg>
