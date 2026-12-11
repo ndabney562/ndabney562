@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" fill="none">
+  <defs>
+    <linearGradient id="bg_dark_web-apps_1200x240" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F17"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="glow_dark_web-apps_1200x240" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1010 120) rotate(90) scale(220 340)">
+      <stop offset="0%" stop-color="#FB7185" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid_dark_web-apps_1200x240" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip_dark_web-apps_1200x240">
+      <rect x="0.5" y="0.5" width="1199" height="239" rx="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip_dark_web-apps_1200x240)">
+    <rect width="1200" height="240" fill="url(#bg_dark_web-apps_1200x240)"/>
+    <rect width="1200" height="240" fill="url(#grid_dark_web-apps_1200x240)"/>
+    <rect width="1200" height="240" fill="url(#glow_dark_web-apps_1200x240)"/>
+    <!-- Left editorial accent bar -->
+    <rect x="0" y="0" width="5" height="240" fill="#FB7185"/>
+    <!-- Subtle top highlight -->
+    <line x1="24" y1="1" x2="1176" y2="1" stroke="#FB7185" stroke-opacity="0.35" stroke-width="1"/>
+    <!-- Copy block -->
+    <text x="64" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2.4" fill="#FB7185">WEB PROPERTY · EDITORIAL GUIDE</text>
+    <text x="64" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8" fill="#F8FAFC">Cozy Weighted Guide</text>
+    <text x="64" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#94A3B8">Editorial gift guide for weighted plush toys with Cloudflare analytics</text>
+  <rect x="64" y="184" width="228" height="28" rx="6" fill="#FB7185" fill-opacity="0.14" stroke="#FB7185" stroke-opacity="0.45"/>
+  <text x="78" y="202" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8" fill="#FB7185">GitHub Pages · Static Web</text>
+  <g transform="translate(1010,120) scale(1.0)" opacity="0.85">
+    <rect x="-64" y="-38" width="128" height="76" rx="10" fill="#0F172A" fill-opacity="0.65" stroke="#FB7185" stroke-width="1.8"/>
+    <line x1="-64" y1="-16" x2="64" y2="-16" stroke="#FB7185" stroke-opacity="0.45" stroke-width="1.2"/>
+    <circle cx="-48" cy="-27" r="3" fill="#FB7185"/>
+    <circle cx="-37" cy="-27" r="3" fill="#FDBA74"/>
+    <circle cx="-26" cy="-27" r="3" fill="#64748B"/>
+    <rect x="-48" y="-4" width="44" height="28" rx="4" fill="#FB7185" fill-opacity="0.18" stroke="#FB7185" stroke-width="1.2"/>
+    <line x1="8" y1="2" x2="48" y2="2" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="8" y1="12" x2="38" y2="12" stroke="#64748B" stroke-width="2" stroke-linecap="round"/>
+    <line x1="8" y1="22" x2="44" y2="22" stroke="#64748B" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="239" rx="16" stroke="#FFFFFF" stroke-opacity="0.10"/>
+</svg>
