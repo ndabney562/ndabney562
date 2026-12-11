@@ -12,13 +12,13 @@
     <rect width="1200" height="104" fill="url(#bg_tele_dark)"/>
     
     
-    <text x="30" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#F59E0B">12</text>
+    <text x="30" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#F59E0B">16</text>
     <text x="74" y="41" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4" fill="#F8FAFC">PUBLIC PROJECTS</text>
     <text x="74" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">iOS · Rust · Web · AI</text>
     <line x1="300" y1="20" x2="300" y2="84" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
-    <text x="330" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#10B981">5</text>
+    <text x="330" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#10B981">6</text>
     <text x="374" y="41" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4" fill="#F8FAFC">LIVE WEB PROPERTIES</text>
-    <text x="374" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">GitHub Pages &amp; PWA</text>
+    <text x="374" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">GitHub Pages · Workers · PWA</text>
     <line x1="600" y1="20" x2="600" y2="84" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
     <text x="630" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#38BDF8">4</text>
     <text x="674" y="41" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4" fill="#F8FAFC">CORE LANGUAGES</text>
