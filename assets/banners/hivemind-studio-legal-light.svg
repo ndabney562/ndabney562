@@ -1,29 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" fill="none">
   <defs>
-    <linearGradient id="bg_light_hive_1200x260_39394" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg_light_hive_1200x260_89221" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FAFAF9"/>
       <stop offset="100%" stop-color="#EEF2F6"/>
     </linearGradient>
-    <radialGradient id="glow1_light_hive_1200x260_39394" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1010 130) rotate(90) scale(240 380)">
+    <radialGradient id="glow1_light_hive_1200x260_89221" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1010 130) rotate(90) scale(240 380)">
       <stop offset="0%" stop-color="#B45309" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#B45309" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2_light_hive_1200x260_39394" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 260) rotate(90) scale(180 320)">
+    <radialGradient id="glow2_light_hive_1200x260_89221" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 260) rotate(90) scale(180 320)">
       <stop offset="0%" stop-color="#D97706" stop-opacity="0.12"/>
       <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid_light_hive_1200x260_39394" width="40" height="40" patternUnits="userSpaceOnUse">
+    <pattern id="grid_light_hive_1200x260_89221" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#0F172A" stroke-opacity="0.042" stroke-width="1"/>
     </pattern>
-    <clipPath id="clip_light_hive_1200x260_39394">
+    <clipPath id="clip_light_hive_1200x260_89221">
       <rect x="0.5" y="0.5" width="1199" height="259" rx="18"/>
     </clipPath>
   </defs>
-  <g clip-path="url(#clip_light_hive_1200x260_39394)">
-    <rect width="1200" height="260" fill="url(#bg_light_hive_1200x260_39394)"/>
-    <rect width="1200" height="260" fill="url(#grid_light_hive_1200x260_39394)"/>
-    <rect width="1200" height="260" fill="url(#glow1_light_hive_1200x260_39394)"/>
-    <rect width="1200" height="260" fill="url(#glow2_light_hive_1200x260_39394)"/>
+  <g clip-path="url(#clip_light_hive_1200x260_89221)">
+    <rect width="1200" height="260" fill="url(#bg_light_hive_1200x260_89221)"/>
+    <rect width="1200" height="260" fill="url(#grid_light_hive_1200x260_89221)"/>
+    <rect width="1200" height="260" fill="url(#glow1_light_hive_1200x260_89221)"/>
+    <rect width="1200" height="260" fill="url(#glow2_light_hive_1200x260_89221)"/>
     <rect x="0" y="0" width="6" height="260" fill="#B45309"/>
     <line x1="24" y1="1.5" x2="1176" y2="1.5" stroke="#B45309" stroke-opacity="0.45" stroke-width="1.5"/>
     
