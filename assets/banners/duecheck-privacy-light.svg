@@ -1,29 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" fill="none">
   <defs>
-    <linearGradient id="bg_light_web-apps_1200x260_8751" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg_light_web-apps_1200x260_1400" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FAFAF9"/>
       <stop offset="100%" stop-color="#EEF2F6"/>
     </linearGradient>
-    <radialGradient id="glow1_light_web-apps_1200x260_8751" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1010 130) rotate(90) scale(240 380)">
+    <radialGradient id="glow1_light_web-apps_1200x260_1400" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1010 130) rotate(90) scale(240 380)">
       <stop offset="0%" stop-color="#BE123C" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#BE123C" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2_light_web-apps_1200x260_8751" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 260) rotate(90) scale(180 320)">
+    <radialGradient id="glow2_light_web-apps_1200x260_1400" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 260) rotate(90) scale(180 320)">
       <stop offset="0%" stop-color="#EA580C" stop-opacity="0.12"/>
       <stop offset="100%" stop-color="#EA580C" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid_light_web-apps_1200x260_8751" width="40" height="40" patternUnits="userSpaceOnUse">
+    <pattern id="grid_light_web-apps_1200x260_1400" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#0F172A" stroke-opacity="0.042" stroke-width="1"/>
     </pattern>
-    <clipPath id="clip_light_web-apps_1200x260_8751">
+    <clipPath id="clip_light_web-apps_1200x260_1400">
       <rect x="0.5" y="0.5" width="1199" height="259" rx="18"/>
     </clipPath>
   </defs>
-  <g clip-path="url(#clip_light_web-apps_1200x260_8751)">
-    <rect width="1200" height="260" fill="url(#bg_light_web-apps_1200x260_8751)"/>
-    <rect width="1200" height="260" fill="url(#grid_light_web-apps_1200x260_8751)"/>
-    <rect width="1200" height="260" fill="url(#glow1_light_web-apps_1200x260_8751)"/>
-    <rect width="1200" height="260" fill="url(#glow2_light_web-apps_1200x260_8751)"/>
+  <g clip-path="url(#clip_light_web-apps_1200x260_1400)">
+    <rect width="1200" height="260" fill="url(#bg_light_web-apps_1200x260_1400)"/>
+    <rect width="1200" height="260" fill="url(#grid_light_web-apps_1200x260_1400)"/>
+    <rect width="1200" height="260" fill="url(#glow1_light_web-apps_1200x260_1400)"/>
+    <rect width="1200" height="260" fill="url(#glow2_light_web-apps_1200x260_1400)"/>
     <rect x="0" y="0" width="6" height="260" fill="#BE123C"/>
     <line x1="24" y1="1.5" x2="1176" y2="1.5" stroke="#BE123C" stroke-opacity="0.45" stroke-width="1.5"/>
     
@@ -32,16 +32,11 @@
     <text x="64" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#334155">Public privacy policy confirming zero server storage and on-device data</text>
   <rect x="64" y="198" width="272" height="32" rx="8" fill="#BE123C" fill-opacity="0.16" stroke="#BE123C" stroke-opacity="0.50"/>
   <text x="80" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.8" fill="#BE123C">GitHub Pages · On-Device First</text>
-  <g transform="translate(1010,130) scale(1.0)" opacity="0.95">
-    <rect x="-72" y="-42" width="144" height="84" rx="11" fill="#FFFFFF" fill-opacity="0.86" stroke="#BE123C" stroke-width="2"/>
-    <line x1="-72" y1="-18" x2="72" y2="-18" stroke="#BE123C" stroke-opacity="0.45" stroke-width="1.3"/>
-    <circle cx="-54" cy="-30" r="3.5" fill="#BE123C"/>
-    <circle cx="-42" cy="-30" r="3.5" fill="#EA580C"/>
-    <circle cx="-30" cy="-30" r="3.5" fill="#64748B"/>
-    <rect x="-54" y="-5" width="48" height="32" rx="5" fill="#BE123C" fill-opacity="0.22" stroke="#BE123C" stroke-width="1.4"/>
-    <line x1="8" y1="2" x2="54" y2="2" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/>
-    <line x1="8" y1="13" x2="42" y2="13" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/>
-    <line x1="8" y1="24" x2="48" y2="24" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/>
+  <g transform="translate(1010,130)" opacity="0.96">
+    <rect x="-64" y="-44" width="128" height="88" rx="14" fill="#FFFFFF" fill-opacity="0.90" stroke="#BE123C" stroke-width="2"/>
+    <rect x="-18" y="-12" width="36" height="28" rx="6" fill="#BE123C" fill-opacity="0.22" stroke="#BE123C" stroke-width="1.8"/>
+    <path d="M -10 -12 L -10 -22 C -10 -28 10 -28 10 -22 L 10 -12" fill="none" stroke="#BE123C" stroke-width="2"/>
+    <text x="0" y="32" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#BE123C">ON-DEVICE ONLY</text>
   </g>
   </g>
   <rect x="0.5" y="0.5" width="1199" height="259" rx="18" stroke="#0F172A" stroke-opacity="0.12"/>

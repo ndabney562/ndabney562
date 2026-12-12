@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" fill="none">
+  <defs>
+    <linearGradient id="bg_wf_dark_hive-design" x1="0" y1="0" x2="1200" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <pattern id="grid_wf_dark_hive-design" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+    <marker id="arr_wf_dark_hive-design" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B"/>
+    </marker>
+    <clipPath id="clip_wf_dark_hive-design">
+      <rect x="0.5" y="0.5" width="1199" height="209" rx="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip_wf_dark_hive-design)">
+    <rect width="1200" height="210" fill="url(#bg_wf_dark_hive-design)"/>
+    <rect width="1200" height="210" fill="url(#grid_wf_dark_hive-design)"/>
+    <text x="44" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#F59E0B">DESIGN SYSTEM · SINGLE SOURCE OF TRUTH</text>
+    <path d="M 296 121 L 326 121" stroke="#F59E0B" stroke-opacity="0.8" stroke-width="2" marker-end="url(#arr_wf_dark_hive-design)"/><path d="M 584 121 L 614 121" stroke="#F59E0B" stroke-opacity="0.8" stroke-width="2" marker-end="url(#arr_wf_dark_hive-design)"/><path d="M 872 121 L 902 121" stroke="#F59E0B" stroke-opacity="0.8" stroke-width="2" marker-end="url(#arr_wf_dark_hive-design)"/>
+    
+  <g>
+    <rect x="44" y="64" width="248" height="114" rx="14" fill="#0B1220" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.6"/>
+    <rect x="44" y="64" width="248" height="4" rx="2" fill="#F59E0B"/>
+    <text x="62" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#F59E0B">01 · TOKENS</text>
+    <text x="62" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#F8FAFC">ThemeTokens</text>
+    <text x="62" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">Light &amp; dark color parity</text>
+  </g>
+  <g>
+    <rect x="332" y="64" width="248" height="114" rx="14" fill="#0B1220" stroke="#FBBF24" stroke-opacity="0.55" stroke-width="1.6"/>
+    <rect x="332" y="64" width="248" height="4" rx="2" fill="#FBBF24"/>
+    <text x="350" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#FBBF24">02 · TYPE</text>
+    <text x="350" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#F8FAFC">HMTextRole</text>
+    <text x="350" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">9 semantic text roles</text>
+  </g>
+  <g>
+    <rect x="620" y="64" width="248" height="114" rx="14" fill="#0B1220" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.6"/>
+    <rect x="620" y="64" width="248" height="4" rx="2" fill="#F59E0B"/>
+    <text x="638" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#F59E0B">03 · SHELL</text>
+    <text x="638" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#F8FAFC">HiveMenuShell</text>
+    <text x="638" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">Cards, chips &amp; navigation</text>
+  </g>
+  <g>
+    <rect x="908" y="64" width="248" height="114" rx="14" fill="#0B1220" stroke="#FBBF24" stroke-opacity="0.55" stroke-width="1.6"/>
+    <rect x="908" y="64" width="248" height="4" rx="2" fill="#FBBF24"/>
+    <text x="926" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#FBBF24">04 · APPS</text>
+    <text x="926" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#F8FAFC">All Hive Apps</text>
+    <text x="926" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">Shared SwiftPM package</text>
+  </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="209" rx="16" stroke="#FFFFFF" stroke-opacity="0.12"/>
+</svg>

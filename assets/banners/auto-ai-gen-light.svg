@@ -1,29 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" fill="none">
   <defs>
-    <linearGradient id="bg_light_ai-systems_1200x260_10442" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg_light_ai-systems_1200x260_72641" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FAFAF9"/>
       <stop offset="100%" stop-color="#EEF2F6"/>
     </linearGradient>
-    <radialGradient id="glow1_light_ai-systems_1200x260_10442" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1010 130) rotate(90) scale(240 380)">
+    <radialGradient id="glow1_light_ai-systems_1200x260_72641" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1010 130) rotate(90) scale(240 380)">
       <stop offset="0%" stop-color="#0369A1" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#0369A1" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2_light_ai-systems_1200x260_10442" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 260) rotate(90) scale(180 320)">
+    <radialGradient id="glow2_light_ai-systems_1200x260_72641" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 260) rotate(90) scale(180 320)">
       <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.12"/>
       <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid_light_ai-systems_1200x260_10442" width="40" height="40" patternUnits="userSpaceOnUse">
+    <pattern id="grid_light_ai-systems_1200x260_72641" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#0F172A" stroke-opacity="0.042" stroke-width="1"/>
     </pattern>
-    <clipPath id="clip_light_ai-systems_1200x260_10442">
+    <clipPath id="clip_light_ai-systems_1200x260_72641">
       <rect x="0.5" y="0.5" width="1199" height="259" rx="18"/>
     </clipPath>
   </defs>
-  <g clip-path="url(#clip_light_ai-systems_1200x260_10442)">
-    <rect width="1200" height="260" fill="url(#bg_light_ai-systems_1200x260_10442)"/>
-    <rect width="1200" height="260" fill="url(#grid_light_ai-systems_1200x260_10442)"/>
-    <rect width="1200" height="260" fill="url(#glow1_light_ai-systems_1200x260_10442)"/>
-    <rect width="1200" height="260" fill="url(#glow2_light_ai-systems_1200x260_10442)"/>
+  <g clip-path="url(#clip_light_ai-systems_1200x260_72641)">
+    <rect width="1200" height="260" fill="url(#bg_light_ai-systems_1200x260_72641)"/>
+    <rect width="1200" height="260" fill="url(#grid_light_ai-systems_1200x260_72641)"/>
+    <rect width="1200" height="260" fill="url(#glow1_light_ai-systems_1200x260_72641)"/>
+    <rect width="1200" height="260" fill="url(#glow2_light_ai-systems_1200x260_72641)"/>
     <rect x="0" y="0" width="6" height="260" fill="#0369A1"/>
     <line x1="24" y1="1.5" x2="1176" y2="1.5" stroke="#0369A1" stroke-opacity="0.45" stroke-width="1.5"/>
     
@@ -32,17 +32,14 @@
     <text x="64" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#334155">Durable control plane for autonomous multi-model engineering workflows</text>
   <rect x="64" y="198" width="248" height="32" rx="8" fill="#0369A1" fill-opacity="0.16" stroke="#0369A1" stroke-opacity="0.50"/>
   <text x="80" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.8" fill="#0369A1">Python · OpenAI · Anthropic</text>
-  <g transform="translate(1010,130) scale(1.0)" opacity="0.95">
-    <line x1="-60" y1="-28" x2="0" y2="0" stroke="#0369A1" stroke-width="2.2"/>
-    <line x1="-60" y1="28" x2="0" y2="0" stroke="#4F46E5" stroke-width="2.2"/>
-    <line x1="0" y1="0" x2="60" y2="-20" stroke="#0369A1" stroke-width="2.2"/>
-    <line x1="0" y1="0" x2="60" y2="20" stroke="#4F46E5" stroke-width="2.2"/>
-    <circle cx="-60" cy="-28" r="9" fill="#FAFAF9" stroke="#0369A1" stroke-width="2.2"/>
-    <circle cx="-60" cy="28" r="9" fill="#FAFAF9" stroke="#4F46E5" stroke-width="2.2"/>
-    <circle cx="0" cy="0" r="15" fill="#0369A1" fill-opacity="0.24" stroke="#0369A1" stroke-width="2.4"/>
-    <circle cx="0" cy="0" r="5" fill="#0369A1"/>
-    <circle cx="60" cy="-20" r="8" fill="#FAFAF9" stroke="#0369A1" stroke-width="2.2"/>
-    <circle cx="60" cy="20" r="8" fill="#FAFAF9" stroke="#4F46E5" stroke-width="2.2"/>
+  <g transform="translate(1010,130)" opacity="0.96">
+    <rect x="-112" y="-56" width="224" height="112" rx="14" fill="#FFFFFF" fill-opacity="0.90" stroke="#0F172A" stroke-opacity="0.16"/>
+    <line x1="-78" y1="0" x2="78" y2="0" stroke="#0369A1" stroke-width="2" stroke-opacity="0.6"/>
+    <rect x="-100" y="-22" width="44" height="44" rx="10" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.8"/><text x="-78" y="4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#0F172A">QUEUE</text>
+<rect x="-48" y="-22" width="44" height="44" rx="10" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.8"/><text x="-26" y="4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#0F172A">PATCH</text>
+<rect x="4" y="-22" width="44" height="44" rx="10" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.8"/><text x="26" y="4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#0F172A">REVIEW</text>
+<rect x="56" y="-22" width="44" height="44" rx="10" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.8"/><text x="78" y="4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#0F172A">MERGE</text>
+    <text x="0" y="42" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#0369A1">BOUNDED REPAIR · CI GATE</text>
   </g>
   </g>
   <rect x="0.5" y="0.5" width="1199" height="259" rx="18" stroke="#0F172A" stroke-opacity="0.12"/>
