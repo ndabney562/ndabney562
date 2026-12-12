@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="580" height="220" viewBox="0 0 580 220" fill="none">
   <defs>
-    <linearGradient id="bg_card_light_hive_69116" x1="0" y1="0" x2="580" y2="220" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg_card_light_hive_58170" x1="0" y1="0" x2="580" y2="220" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FAFAF9"/>
       <stop offset="100%" stop-color="#EEF2F6"/>
     </linearGradient>
-    <radialGradient id="glow_card_light_hive_69116" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(488 102) rotate(90) scale(130 160)">
+    <radialGradient id="glow_card_light_hive_58170" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(488 102) rotate(90) scale(130 160)">
       <stop offset="0%" stop-color="#B45309" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#B45309" stop-opacity="0"/>
     </radialGradient>
-    <clipPath id="clip_card_light_hive_69116">
+    <clipPath id="clip_card_light_hive_58170">
       <rect x="0.5" y="0.5" width="579" height="219" rx="16"/>
     </clipPath>
   </defs>
-  <g clip-path="url(#clip_card_light_hive_69116)">
-    <rect width="580" height="220" fill="url(#bg_card_light_hive_69116)"/>
-    <rect width="580" height="220" fill="url(#glow_card_light_hive_69116)"/>
+  <g clip-path="url(#clip_card_light_hive_58170)">
+    <rect width="580" height="220" fill="url(#bg_card_light_hive_58170)"/>
+    <rect width="580" height="220" fill="url(#glow_card_light_hive_58170)"/>
     <rect x="0" y="0" width="580" height="4" fill="#B45309"/>
     <circle cx="34" cy="36" r="4" fill="#B45309"/>
     <text x="46" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.6" fill="#B45309">SWIFT PACKAGE · SWIFTPM</text>
@@ -25,7 +25,7 @@
     <text x="42" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#B45309">Swift 6.0 · CloudKit</text>
     <text x="550" y="182" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">View Package →</text>
     
-  <g transform="translate(488,102) scale(0.7)" opacity="0.95">
+  <g transform="translate(488,102) scale(0.7)" opacity="0.96">
     <polygon points="0,-48 42,-24 42,24 0,48 -42,24 -42,-24" fill="#B45309" fill-opacity="0.12" stroke="#B45309" stroke-width="2.4"/>
     <polygon points="0,-27 24,-13.5 24,13.5 0,27 -24,13.5 -24,-13.5" fill="#B45309" fill-opacity="0.22" stroke="#B45309" stroke-width="1.8"/>
     <polygon points="62,-24 90,-8 90,24 62,40 34,24 34,-8" fill="#D97706" fill-opacity="0.06" stroke="#D97706" stroke-width="1.5" stroke-opacity="0.75"/>
