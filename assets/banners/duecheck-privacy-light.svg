@@ -1,43 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" fill="none">
   <defs>
-    <linearGradient id="bg_light_web-apps_1200x260_25651" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg_light_web-apps_900x250_43574" x1="0" y1="0" x2="900" y2="250" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FAFAF9"/>
       <stop offset="100%" stop-color="#EEF2F6"/>
     </linearGradient>
-    <radialGradient id="glow1_light_web-apps_1200x260_25651" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1010 130) rotate(90) scale(240 380)">
+    <radialGradient id="glow1_light_web-apps_900x250_43574" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(755 125) rotate(90) scale(220 320)">
       <stop offset="0%" stop-color="#BE123C" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#BE123C" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2_light_web-apps_1200x260_25651" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 260) rotate(90) scale(180 320)">
-      <stop offset="0%" stop-color="#EA580C" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#EA580C" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid_light_web-apps_1200x260_25651" width="40" height="40" patternUnits="userSpaceOnUse">
+    <pattern id="grid_light_web-apps_900x250_43574" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#0F172A" stroke-opacity="0.042" stroke-width="1"/>
     </pattern>
-    <clipPath id="clip_light_web-apps_1200x260_25651">
-      <rect x="0.5" y="0.5" width="1199" height="259" rx="18"/>
+    <clipPath id="clip_light_web-apps_900x250_43574">
+      <rect x="0.5" y="0.5" width="899" height="249" rx="18"/>
     </clipPath>
   </defs>
-  <g clip-path="url(#clip_light_web-apps_1200x260_25651)">
-    <rect width="1200" height="260" fill="url(#bg_light_web-apps_1200x260_25651)"/>
-    <rect width="1200" height="260" fill="url(#grid_light_web-apps_1200x260_25651)"/>
-    <rect width="1200" height="260" fill="url(#glow1_light_web-apps_1200x260_25651)"/>
-    <rect width="1200" height="260" fill="url(#glow2_light_web-apps_1200x260_25651)"/>
-    <rect x="0" y="0" width="6" height="260" fill="#BE123C"/>
-    <line x1="24" y1="1.5" x2="1176" y2="1.5" stroke="#BE123C" stroke-opacity="0.45" stroke-width="1.5"/>
+  <g clip-path="url(#clip_light_web-apps_900x250_43574)">
+    <rect width="900" height="250" fill="url(#bg_light_web-apps_900x250_43574)"/>
+    <rect width="900" height="250" fill="url(#grid_light_web-apps_900x250_43574)"/>
+    <rect width="900" height="250" fill="url(#glow1_light_web-apps_900x250_43574)"/>
+    <rect x="0" y="0" width="6" height="250" fill="#BE123C"/>
     
-    <text x="64" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="2.4" fill="#BE123C">WEB PROPERTY · PRIVACY POLICY</text>
-    <text x="64" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-1.0" fill="#0F172A">DueCheck Privacy</text>
-    <text x="64" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#334155">Public privacy policy confirming zero server storage and on-device data</text>
-  <rect x="64" y="198" width="272" height="32" rx="8" fill="#BE123C" fill-opacity="0.16" stroke="#BE123C" stroke-opacity="0.50"/>
-  <text x="80" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.8" fill="#BE123C">GitHub Pages · On-Device First</text>
-  <g transform="translate(1010,130)" opacity="0.96">
-    <rect x="-64" y="-44" width="128" height="88" rx="14" fill="#FFFFFF" fill-opacity="0.90" stroke="#BE123C" stroke-width="2"/>
-    <rect x="-18" y="-12" width="36" height="28" rx="6" fill="#BE123C" fill-opacity="0.22" stroke="#BE123C" stroke-width="1.8"/>
-    <path d="M -10 -12 L -10 -22 C -10 -28 10 -28 10 -22 L 10 -12" fill="none" stroke="#BE123C" stroke-width="2"/>
-    <text x="0" y="32" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#BE123C">ON-DEVICE ONLY</text>
+    <text x="52" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.0" fill="#BE123C">PRIVACY POLICY · DUECHECK</text>
+    <text x="52" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8" fill="#0F172A">DueCheck Privacy</text>
+    <text x="52" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#334155"><tspan x="52" dy="0">Confirms zero server storage — all vehicle</tspan><tspan x="52" dy="25">data stays on your iPhone</tspan></text>
+  <rect x="52" y="198" width="166" height="30" rx="8" fill="#BE123C" fill-opacity="0.16" stroke="#BE123C" stroke-opacity="0.50"/>
+  <text x="67" y="217" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.6" fill="#BE123C">On-Device Privacy</text>
+  <g transform="translate(755,125) scale(0.96)" opacity="0.96">
+    <rect x="-58" y="-36" width="116" height="72" rx="10" fill="#FFFFFF" fill-opacity="0.92" stroke="#BE123C" stroke-width="2"/>
+    <rect x="-42" y="-12" width="38" height="32" rx="5" fill="#BE123C" fill-opacity="0.22"/>
+    <line x1="6" y1="-4" x2="42" y2="-4" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="6" y1="10" x2="36" y2="10" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/>
   </g>
   </g>
-  <rect x="0.5" y="0.5" width="1199" height="259" rx="18" stroke="#0F172A" stroke-opacity="0.12"/>
+  <rect x="0.5" y="0.5" width="899" height="249" rx="18" stroke="#0F172A" stroke-opacity="0.14"/>
 </svg>

@@ -1,53 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="266" viewBox="0 0 880 266" fill="none">
   <defs>
-    <linearGradient id="bg_wf_dark_agent-builder" x1="0" y1="0" x2="1200" y2="210" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg_wf_dark_agent-builder" x1="0" y1="0" x2="880" y2="266" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#090D16"/>
       <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
     <pattern id="grid_wf_dark_agent-builder" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.032" stroke-width="1"/>
     </pattern>
-    <marker id="arr_wf_dark_agent-builder" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FB7185"/>
-    </marker>
     <clipPath id="clip_wf_dark_agent-builder">
-      <rect x="0.5" y="0.5" width="1199" height="209" rx="16"/>
+      <rect x="0.5" y="0.5" width="879" height="265" rx="16"/>
     </clipPath>
   </defs>
   <g clip-path="url(#clip_wf_dark_agent-builder)">
-    <rect width="1200" height="210" fill="url(#bg_wf_dark_agent-builder)"/>
-    <rect width="1200" height="210" fill="url(#grid_wf_dark_agent-builder)"/>
-    <text x="44" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#FB7185">USER JOURNEY · 9-STEP CREATURE HATCHING</text>
-    <path d="M 296 121 L 326 121" stroke="#FB7185" stroke-opacity="0.8" stroke-width="2" marker-end="url(#arr_wf_dark_agent-builder)"/><path d="M 584 121 L 614 121" stroke="#FB7185" stroke-opacity="0.8" stroke-width="2" marker-end="url(#arr_wf_dark_agent-builder)"/><path d="M 872 121 L 902 121" stroke="#FB7185" stroke-opacity="0.8" stroke-width="2" marker-end="url(#arr_wf_dark_agent-builder)"/>
+    <rect width="880" height="266" fill="url(#bg_wf_dark_agent-builder)"/>
+    <rect width="880" height="266" fill="url(#grid_wf_dark_agent-builder)"/>
+    <text x="28" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.6" fill="#FB7185">HOW IT WORKS · 9-STEP SETUP</text>
     
   <g>
-    <rect x="44" y="64" width="248" height="114" rx="14" fill="#0B1220" stroke="#FB7185" stroke-opacity="0.55" stroke-width="1.6"/>
-    <rect x="44" y="64" width="248" height="4" rx="2" fill="#FB7185"/>
-    <text x="62" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#FB7185">01 · PICK EGG</text>
-    <text x="62" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#F8FAFC">Choose Companion</text>
-    <text x="62" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">Local state in browser</text>
+    <rect x="28" y="56" width="400" height="86" rx="14" fill="#0B1220" stroke="#FB7185" stroke-opacity="0.55" stroke-width="1.6"/>
+    <rect x="28" y="56" width="5" height="86" rx="2.5" fill="#FB7185"/>
+    <text x="48" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#FB7185">STEP 01 · PICK EGG</text>
+    <text x="48" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#F8FAFC">Choose a Creature</text>
+    <text x="48" y="127" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#CBD5E1">Start right in your browser, no sign-up</text>
   </g>
   <g>
-    <rect x="332" y="64" width="248" height="114" rx="14" fill="#0B1220" stroke="#FDBA74" stroke-opacity="0.55" stroke-width="1.6"/>
-    <rect x="332" y="64" width="248" height="4" rx="2" fill="#FDBA74"/>
-    <text x="350" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#FDBA74">02 · CUSTOMIZE</text>
-    <text x="350" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#F8FAFC">Traits &amp; Look</text>
-    <text x="350" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">162 personality setups</text>
+    <rect x="452" y="56" width="400" height="86" rx="14" fill="#0B1220" stroke="#FDBA74" stroke-opacity="0.55" stroke-width="1.6"/>
+    <rect x="452" y="56" width="5" height="86" rx="2.5" fill="#FDBA74"/>
+    <text x="472" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#FDBA74">STEP 02 · PERSONALIZE</text>
+    <text x="472" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#F8FAFC">Pick Its Style</text>
+    <text x="472" y="127" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#CBD5E1">Choose how it talks and helps you</text>
   </g>
   <g>
-    <rect x="620" y="64" width="248" height="114" rx="14" fill="#0B1220" stroke="#FB7185" stroke-opacity="0.55" stroke-width="1.6"/>
-    <rect x="620" y="64" width="248" height="4" rx="2" fill="#FB7185"/>
-    <text x="638" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#FB7185">03 · ASSEMBLE</text>
-    <text x="638" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#F8FAFC">Prompt Compiler</text>
-    <text x="638" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">Deterministic instructions</text>
+    <rect x="28" y="158" width="400" height="86" rx="14" fill="#0B1220" stroke="#FB7185" stroke-opacity="0.55" stroke-width="1.6"/>
+    <rect x="28" y="158" width="5" height="86" rx="2.5" fill="#FB7185"/>
+    <text x="48" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#FB7185">STEP 03 · BUILD</text>
+    <text x="48" y="207" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#F8FAFC">Generate Guide</text>
+    <text x="48" y="229" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#CBD5E1">Turns your choices into clear instructions</text>
   </g>
   <g>
-    <rect x="908" y="64" width="248" height="114" rx="14" fill="#0B1220" stroke="#FDBA74" stroke-opacity="0.55" stroke-width="1.6"/>
-    <rect x="908" y="64" width="248" height="4" rx="2" fill="#FDBA74"/>
-    <text x="926" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#FDBA74">04 · EXPORT</text>
-    <text x="926" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#F8FAFC">Paste &amp; Chat</text>
-    <text x="926" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">Ready for ChatGPT/Claude</text>
+    <rect x="452" y="158" width="400" height="86" rx="14" fill="#0B1220" stroke="#FDBA74" stroke-opacity="0.55" stroke-width="1.6"/>
+    <rect x="452" y="158" width="5" height="86" rx="2.5" fill="#FDBA74"/>
+    <text x="472" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#FDBA74">STEP 04 · PASTE</text>
+    <text x="472" y="207" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#F8FAFC">Use in ChatGPT</text>
+    <text x="472" y="229" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#CBD5E1">Paste once into ChatGPT Projects</text>
   </g>
   </g>
-  <rect x="0.5" y="0.5" width="1199" height="209" rx="16" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <rect x="0.5" y="0.5" width="879" height="265" rx="16" stroke="#FFFFFF" stroke-opacity="0.14"/>
 </svg>

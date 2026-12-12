@@ -1,109 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="350" viewBox="0 0 880 350" fill="none">
   <defs>
-    <linearGradient id="bg_arch_dark" x1="0" y1="0" x2="1200" y2="380" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg_arch_dark" x1="0" y1="0" x2="880" y2="350" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#090D16"/>
       <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
     <pattern id="grid_arch_dark" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.032" stroke-width="1"/>
     </pattern>
-    <marker id="arr_arch_dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B" fill-opacity="0.8"/>
-    </marker>
     <clipPath id="clip_arch_dark">
-      <rect x="0.5" y="0.5" width="1199" height="379" rx="18"/>
+      <rect x="0.5" y="0.5" width="879" height="349" rx="18"/>
     </clipPath>
   </defs>
   <g clip-path="url(#clip_arch_dark)">
-    <rect width="1200" height="380" fill="url(#bg_arch_dark)"/>
-    <rect width="1200" height="380" fill="url(#grid_arch_dark)"/>
-    <rect x="28" y="24" width="700" height="332" rx="14" fill="#0F172A" fill-opacity="0.45" stroke="#F59E0B" stroke-opacity="0.30"/>
-    <text x="48" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#F59E0B">HIVE PUBLIC PLATFORM</text>
-    <path d="M 278 112 L 348 112" stroke="#F59E0B" stroke-opacity="0.8" stroke-width="2" marker-end="url(#arr_arch_dark)"/>
-    <path d="M 469 144 L 469 174" stroke="#F59E0B" stroke-opacity="0.7" stroke-width="2" marker-end="url(#arr_arch_dark)"/>
-    <path d="M 278 212 L 348 212" stroke="#F59E0B" stroke-opacity="0.6" stroke-width="1.8" stroke-dasharray="4 4" marker-end="url(#arr_arch_dark)"/>
-    <path d="M 278 296 L 348 296" stroke="#F59E0B" stroke-opacity="0.8" stroke-width="2" marker-end="url(#arr_arch_dark)"/>
+    <rect width="880" height="350" fill="url(#bg_arch_dark)"/>
+    <rect width="880" height="350" fill="url(#grid_arch_dark)"/>
+
+    <!-- Zone 1: Hive Apple Apps -->
+    <rect x="24" y="22" width="406" height="306" rx="14" fill="#0F172A" fill-opacity="0.48" stroke="#F59E0B" stroke-opacity="0.35"/>
+    <text x="44" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.6" fill="#F59E0B">HIVE APPLE APPS &amp; TOOLS</text>
     
   <g>
-    <rect x="48" y="80" width="230" height="64" rx="12" fill="#0B1220" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.5"/>
-    <rect x="48" y="80" width="4" height="64" rx="2" fill="#F59E0B"/>
-    <text x="64" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">hive-kit</text>
-    <text x="64" y="125" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#94A3B8">Sync · Keychain · JSON Stores</text>
-  </g>
-    
-  <g>
-    <rect x="354" y="80" width="230" height="64" rx="12" fill="#0B1220" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.5"/>
-    <rect x="354" y="80" width="4" height="64" rx="2" fill="#F59E0B"/>
-    <text x="370" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">hive-design</text>
-    <text x="370" y="125" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#94A3B8">Tokens · SwiftUI · Menus</text>
+    <rect x="44" y="66" width="366" height="62" rx="12" fill="#0B1220" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="44" y="66" width="4" height="62" rx="2" fill="#F59E0B"/>
+    <text x="58" y="93" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#F8FAFC">HiveTempo Studio</text>
+    <text x="58" y="115" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">iPhone social publishing &amp; AI coach</text>
   </g>
     
   <g>
-    <rect x="48" y="180" width="230" height="64" rx="12" fill="#0B1220" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.5"/>
-    <rect x="48" y="180" width="4" height="64" rx="2" fill="#F59E0B"/>
-    <text x="64" y="205" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">hivemind-app</text>
-    <text x="64" y="225" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#94A3B8">iOS PWA · Shortcuts Router</text>
+    <rect x="44" y="138" width="366" height="62" rx="12" fill="#0B1220" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="44" y="138" width="4" height="62" rx="2" fill="#F59E0B"/>
+    <text x="58" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#F8FAFC">HiveMind (Phone App)</text>
+    <text x="58" y="187" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Use Apple, Claude &amp; ChatGPT on iPhone</text>
   </g>
     
   <g>
-    <rect x="354" y="180" width="230" height="64" rx="12" fill="#0B1220" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.5"/>
-    <rect x="354" y="180" width="4" height="64" rx="2" fill="#F59E0B"/>
-    <text x="370" y="205" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">hivetempo-site</text>
-    <text x="370" y="225" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#94A3B8">HiveMind AI Home &amp; Docs</text>
+    <rect x="44" y="210" width="178" height="98" rx="12" fill="#0B1220" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="44" y="210" width="4" height="98" rx="2" fill="#F59E0B"/>
+    <text x="58" y="237" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#F8FAFC">HiveDesign</text>
+    <text x="58" y="259" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Shared app look</text>
   </g>
     
   <g>
-    <rect x="48" y="264" width="230" height="64" rx="12" fill="#0B1220" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.5"/>
-    <rect x="48" y="264" width="4" height="64" rx="2" fill="#F59E0B"/>
-    <text x="64" y="289" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">hivemind-studio</text>
-    <text x="64" y="309" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#94A3B8">Social Publishing Home</text>
+    <rect x="232" y="210" width="178" height="98" rx="12" fill="#0B1220" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="232" y="210" width="4" height="98" rx="2" fill="#F59E0B"/>
+    <text x="246" y="237" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#F8FAFC">HiveKit</text>
+    <text x="246" y="259" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Shared sync engine</text>
+  </g>
+
+    <!-- Zone 2: Worlds & Interactive Web -->
+    <rect x="450" y="22" width="406" height="146" rx="14" fill="#0F172A" fill-opacity="0.48" stroke="#10B981" stroke-opacity="0.35"/>
+    <text x="470" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.6" fill="#10B981">INTERACTIVE WORLDS &amp; WEB</text>
+    
+  <g>
+    <rect x="470" y="66" width="178" height="84" rx="12" fill="#0B1220" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="470" y="66" width="4" height="84" rx="2" fill="#10B981"/>
+    <text x="484" y="93" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#F8FAFC">World Simulator</text>
+    <text x="484" y="115" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Living 3D Earth</text>
   </g>
     
   <g>
-    <rect x="354" y="264" width="230" height="64" rx="12" fill="#0B1220" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.5"/>
-    <rect x="354" y="264" width="4" height="64" rx="2" fill="#F59E0B"/>
-    <text x="370" y="289" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">hivemind-studio-legal</text>
-    <text x="370" y="309" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#94A3B8">Terms · Privacy · OAuth</text>
+    <rect x="658" y="66" width="178" height="84" rx="12" fill="#0B1220" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="658" y="66" width="4" height="84" rx="2" fill="#10B981"/>
+    <text x="672" y="93" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#F8FAFC">Agent Builder</text>
+    <text x="672" y="115" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Hatch an AI helper</text>
   </g>
-    <rect x="752" y="24" width="420" height="148" rx="14" fill="#0F172A" fill-opacity="0.45" stroke="#10B981" stroke-opacity="0.30"/>
-    <text x="772" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#10B981">SIMULATIONS &amp; GAMES</text>
+
+    <!-- Zone 3: Smart AI & Mac Tools -->
+    <rect x="450" y="182" width="406" height="146" rx="14" fill="#0F172A" fill-opacity="0.48" stroke="#38BDF8" stroke-opacity="0.35"/>
+    <text x="470" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.6" fill="#38BDF8">SMART AI &amp; MAC TOOLS</text>
     
   <g>
-    <rect x="772" y="72" width="182" height="76" rx="12" fill="#0B1220" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.5"/>
-    <rect x="772" y="72" width="4" height="76" rx="2" fill="#10B981"/>
-    <text x="788" y="97" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">world-simulator</text>
-    <text x="788" y="117" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#94A3B8">Rust · Unity 6 · WebGL</text>
-  </g>
-    
-  <g>
-    <rect x="970" y="72" width="182" height="76" rx="12" fill="#0B1220" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.5"/>
-    <rect x="970" y="72" width="4" height="76" rx="2" fill="#10B981"/>
-    <text x="986" y="97" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">eugeneicks</text>
-    <text x="986" y="117" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#94A3B8">Phaser · SwiftUI</text>
-  </g>
-    <rect x="752" y="190" width="420" height="166" rx="14" fill="#0F172A" fill-opacity="0.45" stroke="#38BDF8" stroke-opacity="0.30"/>
-    <text x="772" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#38BDF8">AI TOOLING &amp; WEB PROPERTIES</text>
-    
-  <g>
-    <rect x="772" y="236" width="182" height="102" rx="12" fill="#0B1220" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5"/>
-    <rect x="772" y="236" width="4" height="102" rx="2" fill="#38BDF8"/>
-    <text x="788" y="261" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">auto-ai-gen</text>
-    <text x="788" y="281" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#94A3B8">Multi-Model Control</text>
+    <rect x="470" y="226" width="116" height="84" rx="12" fill="#0B1220" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="470" y="226" width="4" height="84" rx="2" fill="#38BDF8"/>
+    <text x="484" y="253" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#F8FAFC">Auto AI Gen</text>
+    <text x="484" y="275" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Code &amp; ship</text>
   </g>
     
   <g>
-    <rect x="970" y="230" width="182" height="52" rx="12" fill="#0B1220" stroke="#FB7185" stroke-opacity="0.55" stroke-width="1.5"/>
-    <rect x="970" y="230" width="4" height="52" rx="2" fill="#FB7185"/>
-    <text x="986" y="255" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">cozy-weighted-guide</text>
-    <text x="986" y="275" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#94A3B8">Editorial Guide</text>
+    <rect x="595" y="226" width="116" height="84" rx="12" fill="#0B1220" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="595" y="226" width="4" height="84" rx="2" fill="#38BDF8"/>
+    <text x="609" y="253" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#F8FAFC">Local Trainer</text>
+    <text x="609" y="275" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">$0 Mac AI</text>
   </g>
     
   <g>
-    <rect x="970" y="290" width="182" height="52" rx="12" fill="#0B1220" stroke="#FB7185" stroke-opacity="0.55" stroke-width="1.5"/>
-    <rect x="970" y="290" width="4" height="52" rx="2" fill="#FB7185"/>
-    <text x="986" y="315" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">duecheck-privacy</text>
-    <text x="986" y="335" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#94A3B8">On-Device Privacy</text>
+    <rect x="720" y="226" width="116" height="84" rx="12" fill="#0B1220" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="720" y="226" width="4" height="84" rx="2" fill="#38BDF8"/>
+    <text x="734" y="253" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#F8FAFC">Weekly Check</text>
+    <text x="734" y="275" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Mac audit</text>
   </g>
   </g>
-  <rect x="0.5" y="0.5" width="1199" height="379" rx="18" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <rect x="0.5" y="0.5" width="879" height="349" rx="18" stroke="#FFFFFF" stroke-opacity="0.14"/>
 </svg>

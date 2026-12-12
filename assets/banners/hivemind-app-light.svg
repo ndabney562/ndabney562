@@ -1,53 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" fill="none">
   <defs>
-    <linearGradient id="bg_light_hive_1200x260_16055" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg_light_hive_900x250_27220" x1="0" y1="0" x2="900" y2="250" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FAFAF9"/>
       <stop offset="100%" stop-color="#EEF2F6"/>
     </linearGradient>
-    <radialGradient id="glow1_light_hive_1200x260_16055" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1010 130) rotate(90) scale(240 380)">
+    <radialGradient id="glow1_light_hive_900x250_27220" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(755 125) rotate(90) scale(220 320)">
       <stop offset="0%" stop-color="#B45309" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#B45309" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2_light_hive_1200x260_16055" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 260) rotate(90) scale(180 320)">
-      <stop offset="0%" stop-color="#D97706" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid_light_hive_1200x260_16055" width="40" height="40" patternUnits="userSpaceOnUse">
+    <pattern id="grid_light_hive_900x250_27220" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#0F172A" stroke-opacity="0.042" stroke-width="1"/>
     </pattern>
-    <clipPath id="clip_light_hive_1200x260_16055">
-      <rect x="0.5" y="0.5" width="1199" height="259" rx="18"/>
+    <clipPath id="clip_light_hive_900x250_27220">
+      <rect x="0.5" y="0.5" width="899" height="249" rx="18"/>
     </clipPath>
   </defs>
-  <g clip-path="url(#clip_light_hive_1200x260_16055)">
-    <rect width="1200" height="260" fill="url(#bg_light_hive_1200x260_16055)"/>
-    <rect width="1200" height="260" fill="url(#grid_light_hive_1200x260_16055)"/>
-    <rect width="1200" height="260" fill="url(#glow1_light_hive_1200x260_16055)"/>
-    <rect width="1200" height="260" fill="url(#glow2_light_hive_1200x260_16055)"/>
-    <rect x="0" y="0" width="6" height="260" fill="#B45309"/>
-    <line x1="24" y1="1.5" x2="1176" y2="1.5" stroke="#B45309" stroke-opacity="0.45" stroke-width="1.5"/>
+  <g clip-path="url(#clip_light_hive_900x250_27220)">
+    <rect width="900" height="250" fill="url(#bg_light_hive_900x250_27220)"/>
+    <rect width="900" height="250" fill="url(#grid_light_hive_900x250_27220)"/>
+    <rect width="900" height="250" fill="url(#glow1_light_hive_900x250_27220)"/>
+    <rect x="0" y="0" width="6" height="250" fill="#B45309"/>
     
-    <text x="64" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="2.4" fill="#B45309">HIVE ECOSYSTEM · PHONE APP</text>
-    <text x="64" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-1.0" fill="#0F172A">HiveMind (Phone App)</text>
-    <text x="64" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#334155">Route prompts to Apple Intelligence, Claude, and ChatGPT from iPhone</text>
-  <rect x="64" y="198" width="240" height="32" rx="8" fill="#B45309" fill-opacity="0.16" stroke="#B45309" stroke-opacity="0.50"/>
-  <text x="80" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.8" fill="#B45309">iOS Safari PWA · Shortcuts</text>
-  <g transform="translate(1010,130)" opacity="0.96">
-    <rect x="-86" y="-62" width="66" height="124" rx="14" fill="#FFFFFF" fill-opacity="0.90" stroke="#B45309" stroke-width="2"/>
-    <line x1="-65" y1="-48" x2="-41" y2="-48" stroke="#64748B" stroke-width="2.5" stroke-linecap="round"/>
-    <rect x="-74" y="-28" width="42" height="16" rx="4" fill="#B45309" fill-opacity="0.22"/>
-    <rect x="-74" y="-4" width="42" height="16" rx="4" fill="#D97706" fill-opacity="0.18"/>
-    <rect x="-74" y="20" width="42" height="16" rx="4" fill="#B45309" fill-opacity="0.14"/>
-    <path d="M -18 -20 C 12 -20, 12 -46, 36 -46" stroke="#B45309" stroke-width="2" fill="none"/>
-    <path d="M -18 4 L 36 4" stroke="#D97706" stroke-width="2" fill="none"/>
-    <path d="M -18 28 C 12 28, 12 52, 36 52" stroke="#B45309" stroke-width="2" fill="none"/>
-    <rect x="36" y="-62" width="76" height="30" rx="8" fill="#FFFFFF" stroke="#B45309" stroke-width="1.5"/>
-    <text x="74" y="-43" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#B45309">APPLE</text>
-    <rect x="36" y="-11" width="76" height="30" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5"/>
-    <text x="74" y="8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#D97706">CLAUDE</text>
-    <rect x="36" y="40" width="76" height="30" rx="8" fill="#FFFFFF" stroke="#B45309" stroke-width="1.5"/>
-    <text x="74" y="59" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#B45309">CHATGPT</text>
+    <text x="52" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.0" fill="#B45309">IPHONE WEB APP · FREE</text>
+    <text x="52" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8" fill="#0F172A">HiveMind (Phone App)</text>
+    <text x="52" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#334155"><tspan x="52" dy="0">Use Apple Intelligence, Claude, and</tspan><tspan x="52" dy="25">ChatGPT together from one iPhone app</tspan></text>
+  <rect x="52" y="198" width="278" height="30" rx="8" fill="#B45309" fill-opacity="0.16" stroke="#B45309" stroke-opacity="0.50"/>
+  <text x="67" y="217" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.6" fill="#B45309">iPhone Safari · Apple Shortcuts</text>
+  <g transform="translate(755,125)" opacity="0.96">
+    <rect x="-82" y="-58" width="60" height="116" rx="14" fill="#FFFFFF" fill-opacity="0.92" stroke="#B45309" stroke-width="2"/>
+    <rect x="-70" y="-26" width="36" height="14" rx="4" fill="#B45309" fill-opacity="0.22"/>
+    <rect x="-70" y="-4" width="36" height="14" rx="4" fill="#D97706" fill-opacity="0.18"/>
+    <rect x="-70" y="18" width="36" height="14" rx="4" fill="#B45309" fill-opacity="0.14"/>
+    <path d="M -20 -18 L 28 -42" stroke="#B45309" stroke-width="2" fill="none"/>
+    <path d="M -20 4 L 28 4" stroke="#D97706" stroke-width="2" fill="none"/>
+    <path d="M -20 26 L 28 50" stroke="#B45309" stroke-width="2" fill="none"/>
+    <rect x="28" y="-58" width="76" height="28" rx="8" fill="#FFFFFF" stroke="#B45309" stroke-width="1.5"/>
+    <text x="66" y="-40" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#B45309">APPLE</text>
+    <rect x="28" y="-10" width="76" height="28" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5"/>
+    <text x="66" y="8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#D97706">CLAUDE</text>
+    <rect x="28" y="38" width="76" height="28" rx="8" fill="#FFFFFF" stroke="#B45309" stroke-width="1.5"/>
+    <text x="66" y="56" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#B45309">CHATGPT</text>
   </g>
   </g>
-  <rect x="0.5" y="0.5" width="1199" height="259" rx="18" stroke="#0F172A" stroke-opacity="0.12"/>
+  <rect x="0.5" y="0.5" width="899" height="249" rx="18" stroke="#0F172A" stroke-opacity="0.14"/>
 </svg>
