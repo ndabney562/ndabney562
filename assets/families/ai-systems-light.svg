@@ -1,47 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="175" viewBox="0 0 900 175" fill="none">
   <defs>
-    <linearGradient id="bg_light_ai-systems_1200x180_52850" x1="0" y1="0" x2="1200" y2="180" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg_light_ai-systems_900x175_77087" x1="0" y1="0" x2="900" y2="175" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FAFAF9"/>
       <stop offset="100%" stop-color="#EEF2F6"/>
     </linearGradient>
-    <radialGradient id="glow1_light_ai-systems_1200x180_52850" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1045 90) rotate(90) scale(240 380)">
+    <radialGradient id="glow1_light_ai-systems_900x175_77087" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(775 87) rotate(90) scale(220 320)">
       <stop offset="0%" stop-color="#0369A1" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#0369A1" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2_light_ai-systems_1200x180_52850" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 180) rotate(90) scale(180 320)">
-      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid_light_ai-systems_1200x180_52850" width="40" height="40" patternUnits="userSpaceOnUse">
+    <pattern id="grid_light_ai-systems_900x175_77087" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#0F172A" stroke-opacity="0.042" stroke-width="1"/>
     </pattern>
-    <clipPath id="clip_light_ai-systems_1200x180_52850">
-      <rect x="0.5" y="0.5" width="1199" height="179" rx="18"/>
+    <clipPath id="clip_light_ai-systems_900x175_77087">
+      <rect x="0.5" y="0.5" width="899" height="174" rx="18"/>
     </clipPath>
   </defs>
-  <g clip-path="url(#clip_light_ai-systems_1200x180_52850)">
-    <rect width="1200" height="180" fill="url(#bg_light_ai-systems_1200x180_52850)"/>
-    <rect width="1200" height="180" fill="url(#grid_light_ai-systems_1200x180_52850)"/>
-    <rect width="1200" height="180" fill="url(#glow1_light_ai-systems_1200x180_52850)"/>
-    <rect width="1200" height="180" fill="url(#glow2_light_ai-systems_1200x180_52850)"/>
-    <rect x="0" y="0" width="6" height="180" fill="#0369A1"/>
-    <line x1="24" y1="1.5" x2="1176" y2="1.5" stroke="#0369A1" stroke-opacity="0.45" stroke-width="1.5"/>
+  <g clip-path="url(#clip_light_ai-systems_900x175_77087)">
+    <rect width="900" height="175" fill="url(#bg_light_ai-systems_900x175_77087)"/>
+    <rect width="900" height="175" fill="url(#grid_light_ai-systems_900x175_77087)"/>
+    <rect width="900" height="175" fill="url(#glow1_light_ai-systems_900x175_77087)"/>
+    <rect x="0" y="0" width="6" height="175" fill="#0369A1"/>
     
-    <text x="64" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="2.4" fill="#0369A1">AI SYSTEMS &amp; OPERATIONS</text>
-    <text x="64" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="-1.0" fill="#0F172A">Multi-Model Routing &amp; Tooling</text>
-    <text x="64" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#334155">Autonomous orchestration, governance rules, and local ML</text>
-  <g transform="translate(1045,90) scale(0.72)" opacity="0.96">
-    <line x1="-60" y1="-28" x2="0" y2="0" stroke="#0369A1" stroke-width="2.2"/>
-    <line x1="-60" y1="28" x2="0" y2="0" stroke="#4F46E5" stroke-width="2.2"/>
-    <line x1="0" y1="0" x2="60" y2="-20" stroke="#0369A1" stroke-width="2.2"/>
-    <line x1="0" y1="0" x2="60" y2="20" stroke="#4F46E5" stroke-width="2.2"/>
-    <circle cx="-60" cy="-28" r="9" fill="#FAFAF9" stroke="#0369A1" stroke-width="2.2"/>
-    <circle cx="-60" cy="28" r="9" fill="#FAFAF9" stroke="#4F46E5" stroke-width="2.2"/>
-    <circle cx="0" cy="0" r="15" fill="#0369A1" fill-opacity="0.24" stroke="#0369A1" stroke-width="2.4"/>
-    <circle cx="0" cy="0" r="5" fill="#0369A1"/>
-    <circle cx="60" cy="-20" r="8" fill="#FAFAF9" stroke="#0369A1" stroke-width="2.2"/>
-    <circle cx="60" cy="20" r="8" fill="#FAFAF9" stroke="#4F46E5" stroke-width="2.2"/>
+    <text x="52" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.0" fill="#0369A1">AI SYSTEMS &amp; TOOLS</text>
+    <text x="52" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="-0.8" fill="#0F172A">AI &amp; Mac Automation</text>
+    <text x="52" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#334155"><tspan x="52" dy="0">Smart AI assistants, local training, and</tspan><tspan x="52" dy="25">system tools</tspan></text>
+  <g transform="translate(775,87) scale(0.72)" opacity="0.96">
+    <line x1="-46" y1="-22" x2="0" y2="0" stroke="#0369A1" stroke-width="2"/>
+    <line x1="-46" y1="22" x2="0" y2="0" stroke="#4F46E5" stroke-width="2"/>
+    <line x1="0" y1="0" x2="46" y2="0" stroke="#0369A1" stroke-width="2"/>
+    <circle cx="-46" cy="-22" r="7" fill="#FAFAF9" stroke="#0369A1" stroke-width="2"/>
+    <circle cx="-46" cy="22" r="7" fill="#FAFAF9" stroke="#4F46E5" stroke-width="2"/>
+    <circle cx="0" cy="0" r="12" fill="#0369A1" fill-opacity="0.24" stroke="#0369A1" stroke-width="2"/>
+    <circle cx="46" cy="0" r="7" fill="#FAFAF9" stroke="#0369A1" stroke-width="2"/>
   </g>
   </g>
-  <rect x="0.5" y="0.5" width="1199" height="179" rx="18" stroke="#0F172A" stroke-opacity="0.12"/>
+  <rect x="0.5" y="0.5" width="899" height="174" rx="18" stroke="#0F172A" stroke-opacity="0.14"/>
 </svg>

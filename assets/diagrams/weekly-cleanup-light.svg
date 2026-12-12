@@ -1,53 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="266" viewBox="0 0 880 266" fill="none">
   <defs>
-    <linearGradient id="bg_wf_light_weekly-cleanup" x1="0" y1="0" x2="1200" y2="210" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg_wf_light_weekly-cleanup" x1="0" y1="0" x2="880" y2="266" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FAFAF9"/>
       <stop offset="100%" stop-color="#EEF2F6"/>
     </linearGradient>
     <pattern id="grid_wf_light_weekly-cleanup" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#0F172A" stroke-opacity="0.042" stroke-width="1"/>
     </pattern>
-    <marker id="arr_wf_light_weekly-cleanup" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0369A1"/>
-    </marker>
     <clipPath id="clip_wf_light_weekly-cleanup">
-      <rect x="0.5" y="0.5" width="1199" height="209" rx="16"/>
+      <rect x="0.5" y="0.5" width="879" height="265" rx="16"/>
     </clipPath>
   </defs>
   <g clip-path="url(#clip_wf_light_weekly-cleanup)">
-    <rect width="1200" height="210" fill="url(#bg_wf_light_weekly-cleanup)"/>
-    <rect width="1200" height="210" fill="url(#grid_wf_light_weekly-cleanup)"/>
-    <text x="44" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#0369A1">CHECK-UP FLOW · SAFE LOCAL AUDIT</text>
-    <path d="M 296 121 L 326 121" stroke="#0369A1" stroke-opacity="0.8" stroke-width="2" marker-end="url(#arr_wf_light_weekly-cleanup)"/><path d="M 584 121 L 614 121" stroke="#0369A1" stroke-opacity="0.8" stroke-width="2" marker-end="url(#arr_wf_light_weekly-cleanup)"/><path d="M 872 121 L 902 121" stroke="#0369A1" stroke-opacity="0.8" stroke-width="2" marker-end="url(#arr_wf_light_weekly-cleanup)"/>
+    <rect width="880" height="266" fill="url(#bg_wf_light_weekly-cleanup)"/>
+    <rect width="880" height="266" fill="url(#grid_wf_light_weekly-cleanup)"/>
+    <text x="28" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.6" fill="#0369A1">HOW IT WORKS · 1-MINUTE CHECK-UP</text>
     
   <g>
-    <rect x="44" y="64" width="248" height="114" rx="14" fill="#FFFFFF" stroke="#0369A1" stroke-opacity="0.55" stroke-width="1.6"/>
-    <rect x="44" y="64" width="248" height="4" rx="2" fill="#0369A1"/>
-    <text x="62" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#0369A1">01 · BACKUPS</text>
-    <text x="62" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#0F172A">Snapshot Audit</text>
-    <text x="62" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748B">Verify Time Machine &amp; disk</text>
+    <rect x="28" y="56" width="400" height="86" rx="14" fill="#FFFFFF" stroke="#0369A1" stroke-opacity="0.55" stroke-width="1.6"/>
+    <rect x="28" y="56" width="5" height="86" rx="2.5" fill="#0369A1"/>
+    <text x="48" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#0369A1">STEP 01 · BACKUPS</text>
+    <text x="48" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#0F172A">Check Safety Nets</text>
+    <text x="48" y="127" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#334155">Confirms your work is backed up to GitHub</text>
   </g>
   <g>
-    <rect x="332" y="64" width="248" height="114" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-opacity="0.55" stroke-width="1.6"/>
-    <rect x="332" y="64" width="248" height="4" rx="2" fill="#4F46E5"/>
-    <text x="350" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#4F46E5">02 · SECRETS</text>
-    <text x="350" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#0F172A">Leak Scan</text>
-    <text x="350" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748B">Check dotfiles &amp; repo keys</text>
+    <rect x="452" y="56" width="400" height="86" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-opacity="0.55" stroke-width="1.6"/>
+    <rect x="452" y="56" width="5" height="86" rx="2.5" fill="#4F46E5"/>
+    <text x="472" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#4F46E5">STEP 02 · SECRETS</text>
+    <text x="472" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#0F172A">Scan for Leaks</text>
+    <text x="472" y="127" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#334155">Catches accidental API keys or passwords</text>
   </g>
   <g>
-    <rect x="620" y="64" width="248" height="114" rx="14" fill="#FFFFFF" stroke="#0369A1" stroke-opacity="0.55" stroke-width="1.6"/>
-    <rect x="620" y="64" width="248" height="4" rx="2" fill="#0369A1"/>
-    <text x="638" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#0369A1">03 · STORAGE</text>
-    <text x="638" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#0F172A">Space Report</text>
-    <text x="638" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748B">Flag large caches &amp; logs</text>
+    <rect x="28" y="158" width="400" height="86" rx="14" fill="#FFFFFF" stroke="#0369A1" stroke-opacity="0.55" stroke-width="1.6"/>
+    <rect x="28" y="158" width="5" height="86" rx="2.5" fill="#0369A1"/>
+    <text x="48" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#0369A1">STEP 03 · STORAGE</text>
+    <text x="48" y="207" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#0F172A">Find Clutter</text>
+    <text x="48" y="229" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#334155">Spots huge caches and leftover files</text>
   </g>
   <g>
-    <rect x="908" y="64" width="248" height="114" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-opacity="0.55" stroke-width="1.6"/>
-    <rect x="908" y="64" width="248" height="4" rx="2" fill="#4F46E5"/>
-    <text x="926" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#4F46E5">04 · SUMMARY</text>
-    <text x="926" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#0F172A">Plain Report</text>
-    <text x="926" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748B">Clear action checklist</text>
+    <rect x="452" y="158" width="400" height="86" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-opacity="0.55" stroke-width="1.6"/>
+    <rect x="452" y="158" width="5" height="86" rx="2.5" fill="#4F46E5"/>
+    <text x="472" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#4F46E5">STEP 04 · REPORT</text>
+    <text x="472" y="207" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#0F172A">Plain Summary</text>
+    <text x="472" y="229" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#334155">Gives you a clear, readable checklist</text>
   </g>
   </g>
-  <rect x="0.5" y="0.5" width="1199" height="209" rx="16" stroke="#0F172A" stroke-opacity="0.12"/>
+  <rect x="0.5" y="0.5" width="879" height="265" rx="16" stroke="#0F172A" stroke-opacity="0.14"/>
 </svg>

@@ -1,53 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="266" viewBox="0 0 880 266" fill="none">
   <defs>
-    <linearGradient id="bg_wf_light_hive-kit" x1="0" y1="0" x2="1200" y2="210" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg_wf_light_hive-kit" x1="0" y1="0" x2="880" y2="266" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FAFAF9"/>
       <stop offset="100%" stop-color="#EEF2F6"/>
     </linearGradient>
     <pattern id="grid_wf_light_hive-kit" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#0F172A" stroke-opacity="0.042" stroke-width="1"/>
     </pattern>
-    <marker id="arr_wf_light_hive-kit" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B45309"/>
-    </marker>
     <clipPath id="clip_wf_light_hive-kit">
-      <rect x="0.5" y="0.5" width="1199" height="209" rx="16"/>
+      <rect x="0.5" y="0.5" width="879" height="265" rx="16"/>
     </clipPath>
   </defs>
   <g clip-path="url(#clip_wf_light_hive-kit)">
-    <rect width="1200" height="210" fill="url(#bg_wf_light_hive-kit)"/>
-    <rect width="1200" height="210" fill="url(#grid_wf_light_hive-kit)"/>
-    <text x="44" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#B45309">SHARED PLATFORM · FOUNDATION &amp; SYNC</text>
-    <path d="M 296 121 L 326 121" stroke="#B45309" stroke-opacity="0.8" stroke-width="2" marker-end="url(#arr_wf_light_hive-kit)"/><path d="M 584 121 L 614 121" stroke="#B45309" stroke-opacity="0.8" stroke-width="2" marker-end="url(#arr_wf_light_hive-kit)"/><path d="M 872 121 L 902 121" stroke="#B45309" stroke-opacity="0.8" stroke-width="2" marker-end="url(#arr_wf_light_hive-kit)"/>
+    <rect width="880" height="266" fill="url(#bg_wf_light_hive-kit)"/>
+    <rect width="880" height="266" fill="url(#grid_wf_light_hive-kit)"/>
+    <text x="28" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.6" fill="#B45309">HOW IT WORKS · SHARED APP ENGINE</text>
     
   <g>
-    <rect x="44" y="64" width="248" height="114" rx="14" fill="#FFFFFF" stroke="#B45309" stroke-opacity="0.55" stroke-width="1.6"/>
-    <rect x="44" y="64" width="248" height="4" rx="2" fill="#B45309"/>
-    <text x="62" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#B45309">01 · AUTH</text>
-    <text x="62" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#0F172A">SharedTokenSafe</text>
-    <text x="62" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748B">Keychain group sign-in</text>
+    <rect x="28" y="56" width="400" height="86" rx="14" fill="#FFFFFF" stroke="#B45309" stroke-opacity="0.55" stroke-width="1.6"/>
+    <rect x="28" y="56" width="5" height="86" rx="2.5" fill="#B45309"/>
+    <text x="48" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#B45309">STEP 01 · SIGN IN</text>
+    <text x="48" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#0F172A">One Keychain Login</text>
+    <text x="48" y="127" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#334155">Sign in once across every Hive app</text>
   </g>
   <g>
-    <rect x="332" y="64" width="248" height="114" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.55" stroke-width="1.6"/>
-    <rect x="332" y="64" width="248" height="4" rx="2" fill="#D97706"/>
-    <text x="350" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#D97706">02 · SYNC</text>
-    <text x="350" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#0F172A">HiveFeedReader</text>
-    <text x="350" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748B">Read-only feed &amp; GitHub</text>
+    <rect x="452" y="56" width="400" height="86" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.55" stroke-width="1.6"/>
+    <rect x="452" y="56" width="5" height="86" rx="2.5" fill="#D97706"/>
+    <text x="472" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#D97706">STEP 02 · SYNC</text>
+    <text x="472" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#0F172A">Live Updates</text>
+    <text x="472" y="127" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#334155">Keeps your projects and tasks up to date</text>
   </g>
   <g>
-    <rect x="620" y="64" width="248" height="114" rx="14" fill="#FFFFFF" stroke="#B45309" stroke-opacity="0.55" stroke-width="1.6"/>
-    <rect x="620" y="64" width="248" height="4" rx="2" fill="#B45309"/>
-    <text x="638" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#B45309">03 · STORE</text>
-    <text x="638" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#0F172A">JSON &amp; CloudKit</text>
-    <text x="638" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748B">Atomic local persistence</text>
+    <rect x="28" y="158" width="400" height="86" rx="14" fill="#FFFFFF" stroke="#B45309" stroke-opacity="0.55" stroke-width="1.6"/>
+    <rect x="28" y="158" width="5" height="86" rx="2.5" fill="#B45309"/>
+    <text x="48" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#B45309">STEP 03 · SAVE</text>
+    <text x="48" y="207" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#0F172A">Safe Storage</text>
+    <text x="48" y="229" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#334155">Saves your data reliably on-device</text>
   </g>
   <g>
-    <rect x="908" y="64" width="248" height="114" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.55" stroke-width="1.6"/>
-    <rect x="908" y="64" width="248" height="4" rx="2" fill="#D97706"/>
-    <text x="926" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#D97706">04 · PASS</text>
-    <text x="926" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#0F172A">HivePass Host</text>
-    <text x="926" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748B">Cross-app module bridge</text>
+    <rect x="452" y="158" width="400" height="86" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.55" stroke-width="1.6"/>
+    <rect x="452" y="158" width="5" height="86" rx="2.5" fill="#D97706"/>
+    <text x="472" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#D97706">STEP 04 · CONNECT</text>
+    <text x="472" y="207" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="#0F172A">Shared Features</text>
+    <text x="472" y="229" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#334155">Lets Hive apps link together seamlessly</text>
   </g>
   </g>
-  <rect x="0.5" y="0.5" width="1199" height="209" rx="16" stroke="#0F172A" stroke-opacity="0.12"/>
+  <rect x="0.5" y="0.5" width="879" height="265" rx="16" stroke="#0F172A" stroke-opacity="0.14"/>
 </svg>

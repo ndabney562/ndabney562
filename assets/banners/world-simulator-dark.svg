@@ -1,47 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" fill="none">
   <defs>
-    <linearGradient id="bg_dark_games_1200x260_78753" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg_dark_games_900x250_16117" x1="0" y1="0" x2="900" y2="250" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#090D16"/>
       <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
-    <radialGradient id="glow1_dark_games_1200x260_78753" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1010 130) rotate(90) scale(240 380)">
+    <radialGradient id="glow1_dark_games_900x250_16117" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(755 125) rotate(90) scale(220 320)">
       <stop offset="0%" stop-color="#10B981" stop-opacity="0.24"/>
       <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2_dark_games_1200x260_78753" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 260) rotate(90) scale(180 320)">
-      <stop offset="0%" stop-color="#34D399" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid_dark_games_1200x260_78753" width="40" height="40" patternUnits="userSpaceOnUse">
+    <pattern id="grid_dark_games_900x250_16117" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.032" stroke-width="1"/>
     </pattern>
-    <clipPath id="clip_dark_games_1200x260_78753">
-      <rect x="0.5" y="0.5" width="1199" height="259" rx="18"/>
+    <clipPath id="clip_dark_games_900x250_16117">
+      <rect x="0.5" y="0.5" width="899" height="249" rx="18"/>
     </clipPath>
   </defs>
-  <g clip-path="url(#clip_dark_games_1200x260_78753)">
-    <rect width="1200" height="260" fill="url(#bg_dark_games_1200x260_78753)"/>
-    <rect width="1200" height="260" fill="url(#grid_dark_games_1200x260_78753)"/>
-    <rect width="1200" height="260" fill="url(#glow1_dark_games_1200x260_78753)"/>
-    <rect width="1200" height="260" fill="url(#glow2_dark_games_1200x260_78753)"/>
-    <rect x="0" y="0" width="6" height="260" fill="#10B981"/>
-    <line x1="24" y1="1.5" x2="1176" y2="1.5" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.5"/>
+  <g clip-path="url(#clip_dark_games_900x250_16117)">
+    <rect width="900" height="250" fill="url(#bg_dark_games_900x250_16117)"/>
+    <rect width="900" height="250" fill="url(#grid_dark_games_900x250_16117)"/>
+    <rect width="900" height="250" fill="url(#glow1_dark_games_900x250_16117)"/>
+    <rect x="0" y="0" width="6" height="250" fill="#10B981"/>
     
-    <text x="64" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="2.4" fill="#10B981">INTERACTIVE SIMULATION · RUST &amp; UNITY 6</text>
-    <text x="64" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-1.0" fill="#F8FAFC">World Simulator</text>
-    <text x="64" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#CBD5E1">Continuous-scale Earth simulation from a Bay Ridge block to the solar system</text>
-  <rect x="64" y="198" width="240" height="32" rx="8" fill="#10B981" fill-opacity="0.16" stroke="#10B981" stroke-opacity="0.50"/>
-  <text x="80" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.8" fill="#10B981">Rust FFI · Unity 6 · WebGL</text>
-  <g transform="translate(1010,130)" opacity="0.96">
-    <circle cx="0" cy="0" r="64" fill="#10B981" fill-opacity="0.09" stroke="#10B981" stroke-width="2"/>
-    <circle cx="0" cy="0" r="44" fill="#34D399" fill-opacity="0.06" stroke="#34D399" stroke-width="1.3" stroke-dasharray="5 4"/>
-    <ellipse cx="0" cy="0" rx="84" ry="24" fill="none" stroke="#10B981" stroke-width="1.8" transform="rotate(-18)"/>
-    <ellipse cx="0" cy="0" rx="26" ry="64" fill="none" stroke="#34D399" stroke-width="1.2" stroke-opacity="0.65"/>
-    <circle cx="54" cy="-32" r="6" fill="#10B981"/>
-    <circle cx="-42" cy="28" r="4.5" fill="#34D399"/>
+    <text x="52" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.0" fill="#10B981">INTERACTIVE 3D WORLD · PLAY LIVE</text>
+    <text x="52" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8" fill="#F8FAFC">World Simulator</text>
+    <text x="52" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#CBD5E1"><tspan x="52" dy="0">Explore a living 3D Earth — zoom from a</tspan><tspan x="52" dy="25">Brooklyn block to the solar system</tspan></text>
+  <rect x="52" y="198" width="286" height="30" rx="8" fill="#10B981" fill-opacity="0.16" stroke="#10B981" stroke-opacity="0.50"/>
+  <text x="67" y="217" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.6" fill="#10B981">Play in Browser · Unity 6 · Rust</text>
+  <g transform="translate(755,125)" opacity="0.96">
+    <circle cx="0" cy="0" r="60" fill="#10B981" fill-opacity="0.10" stroke="#10B981" stroke-width="2"/>
+    <circle cx="0" cy="0" r="40" fill="#34D399" fill-opacity="0.06" stroke="#34D399" stroke-width="1.3" stroke-dasharray="5 4"/>
+    <ellipse cx="0" cy="0" rx="78" ry="22" fill="none" stroke="#10B981" stroke-width="1.8" transform="rotate(-18)"/>
+    <circle cx="50" cy="-28" r="5.5" fill="#10B981"/>
     <rect x="-24" y="-14" width="48" height="28" rx="6" fill="#0B1220" stroke="#10B981" stroke-width="1.5"/>
-    <text x="0" y="4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#10B981">1:1</text>
+    <text x="0" y="4" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#10B981">1:1</text>
   </g>
   </g>
-  <rect x="0.5" y="0.5" width="1199" height="259" rx="18" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <rect x="0.5" y="0.5" width="899" height="249" rx="18" stroke="#FFFFFF" stroke-opacity="0.14"/>
 </svg>
