@@ -142,13 +142,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ndabney562/colorfigures">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/colorfigures-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/colorfigures-light.svg">
-      <img alt="Colorfigures" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/colorfigures-dark.svg" width="32%">
-    </picture>
-  </a>
   <a href="https://ndabney562.github.io/hivemind-studio/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/hivemind-studio-dark.svg">
@@ -163,9 +156,6 @@
       <img alt="HiveMind Legal" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/hivemind-studio-legal-dark.svg" width="32%">
     </picture>
   </a>
-</p>
-
-<p align="center">
   <a href="https://ndabney562.github.io/eugeneicks/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/eugeneicks-dark.svg">
@@ -173,6 +163,9 @@
       <img alt="EUGENEICKS" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/eugeneicks-dark.svg" width="32%">
     </picture>
   </a>
+</p>
+
+<p align="center">
   <a href="https://ndabney562.github.io/cozy-weighted-guide/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/cozy-weighted-guide-dark.svg">
