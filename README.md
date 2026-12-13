@@ -10,7 +10,7 @@
 
 Hi! I'm **Noah Dabney**. I build everyday iPhone and Mac apps, interactive 3D worlds, and practical AI tools that run privately and affordably.
 
-[Featured Projects](#featured-projects) · [See Them in Action](#see-them-in-action) · [How Everything Connects](#how-everything-connects) · [More AI & Mac Tools](#more-ai--mac-tools)
+[Featured Projects](#featured-projects) · [How Everything Connects](#how-everything-connects) · [More AI & Mac Tools](#more-ai--mac-tools)
 
 </div>
 
@@ -23,14 +23,14 @@ Hi! I'm **Noah Dabney**. I build everyday iPhone and Mac apps, interactive 3D wo
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/world-simulator-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/world-simulator-light.svg">
-      <img alt="World Simulator — Zoom smoothly from a Brooklyn street block out to the solar system" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/world-simulator-dark.svg" width="420">
+      <img alt="World Simulator — Screenshots of a Brooklyn street block, Planet Earth and the solar system from the live 3D world" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/world-simulator-dark.svg" width="420">
     </picture>
   </a>
   <a href="https://ndabney562.github.io/hivemind-app/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivemind-app-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivemind-app-light.svg">
-      <img alt="HiveMind Phone App — Ask Apple Intelligence, Claude, and ChatGPT from one iPhone screen" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivemind-app-dark.svg" width="420">
+      <img alt="HiveMind — iPhone web app and Shortcut that asks Apple Intelligence, Claude, and ChatGPT from one screen, with a real answer shown" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivemind-app-dark.svg" width="420">
     </picture>
   </a>
   <a href="https://ndabney562.github.io/hivetempo-site/">
@@ -44,7 +44,7 @@ Hi! I'm **Noah Dabney**. I build everyday iPhone and Mac apps, interactive 3D wo
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/agent-builder-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/agent-builder-light.svg">
-      <img alt="Agent Builder — Hatch and customize your own friendly AI helper in 9 easy steps" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/agent-builder-dark.svg" width="420">
+      <img alt="Agent Builder — Hatch and customize your own friendly AI helper in about 10 minutes" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/agent-builder-dark.svg" width="420">
     </picture>
   </a>
   <a href="https://github.com/ndabney562/hive-design">
@@ -61,32 +61,6 @@ Hi! I'm **Noah Dabney**. I build everyday iPhone and Mac apps, interactive 3D wo
       <img alt="HiveKit — The behind-the-scenes sync and sign-in engine shared by Hive apps" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hive-kit-dark.svg" width="420">
     </picture>
   </a>
-</p>
-
-<br/>
-
-## See Them in Action
-
-<p align="center">
-  <a href="https://ndabney562.github.io/world-simulator/">
-    <img src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/previews/world-simulator.png" alt="World Simulator Preview" width="280">
-  </a>
-  <a href="https://ndabney562.github.io/hivetempo-site/">
-    <img src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/previews/hivetempo-site.png" alt="HiveTempo Studio Preview" width="280">
-  </a>
-  <a href="https://ndabney562.github.io/hivemind-app/">
-    <img src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/previews/hivemind-app.png" alt="HiveMind Phone App Preview" width="280">
-  </a>
-</p>
-
-<p align="center">
-  <sub>
-    <b>World Simulator</b> (<a href="https://ndabney562.github.io/world-simulator/">Try it live</a> · <a href="https://github.com/ndabney562/world-simulator">About</a>)
-    &nbsp;·&nbsp;
-    <b>HiveTempo Studio</b> (<a href="https://ndabney562.github.io/hivetempo-site/">Visit site</a> · <a href="https://github.com/ndabney562/hivetempo-site">About</a>)
-    &nbsp;·&nbsp;
-    <b>HiveMind Phone App</b> (<a href="https://ndabney562.github.io/hivemind-app/">Open app</a> · <a href="https://github.com/ndabney562/hivemind-app">About</a>)
-  </sub>
 </p>
 
 <br/>
