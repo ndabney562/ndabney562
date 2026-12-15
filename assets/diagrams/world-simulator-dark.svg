@@ -39,43 +39,42 @@
     <circle cx="38" cy="34" r="3.5" fill="#10B981"/>
     <text x="50" y="38" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.5" fill="#10B981">HOW IT WORKS · CONTINUOUS SCALE</text>
 
-    <!-- Flow connectors: 01 -> 02, 02 -> 03, 03 -> 04 -->
     <line x1="444" y1="103" x2="470" y2="103" stroke="#10B981" stroke-width="1.8" marker-end="url(#wfarr_wf_world-simulator_dark)"/>
     <path d="M 684 146 L 684 156 L 236 156 L 236 162" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="4 3" fill="none" marker-end="url(#wfarr_wf_world-simulator_dark)"/>
     <line x1="444" y1="209" x2="470" y2="209" stroke="#10B981" stroke-width="1.8" marker-end="url(#wfarr_wf_world-simulator_dark)"/>
 
     
     <g>
-      <rect x="28" y="60" width="416" height="86" rx="14" fill="#0E172A" fill-opacity="0.86" stroke="#10B981" stroke-opacity="0.42" stroke-width="1.3"/>
+      <rect x="28" y="60" width="416" height="86" rx="14" fill="#0E172A" fill-opacity="0.88" stroke="#10B981" stroke-opacity="0.42" stroke-width="1.3"/>
       <rect x="42" y="76" width="32" height="32" rx="9" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.38"/>
       <text x="58" y="97" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="800" fill="#10B981">01</text>
-      <text x="86" y="86" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#10B981">STEP 01 · ZOOM</text>
-      <text x="86" y="110" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="800" fill="#F8FAFC">Street to Space</text>
-      <text x="86" y="131" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">One smooth camera from Brooklyn to orbit</text>
+      <text x="86" y="86" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#10B981">STEP 01 · CELL TO STREET</text>
+      <text x="86" y="110" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="800" fill="#F8FAFC">63 µm to Brooklyn</text>
+      <text x="86" y="131" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Dive inside a human cell or walk a city block</text>
     </g>
     <g>
-      <rect x="476" y="60" width="416" height="86" rx="14" fill="#0E172A" fill-opacity="0.86" stroke="#34D399" stroke-opacity="0.42" stroke-width="1.3"/>
+      <rect x="476" y="60" width="416" height="86" rx="14" fill="#0E172A" fill-opacity="0.88" stroke="#34D399" stroke-opacity="0.42" stroke-width="1.3"/>
       <rect x="490" y="76" width="32" height="32" rx="9" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.38"/>
       <text x="506" y="97" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="800" fill="#34D399">02</text>
       <text x="534" y="86" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#34D399">STEP 02 · SIMULATE</text>
-      <text x="534" y="110" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="800" fill="#F8FAFC">Living Residents</text>
-      <text x="534" y="131" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Daily routines, homes, and neighborhoods</text>
+      <text x="534" y="110" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="800" fill="#F8FAFC">Living Earth</text>
+      <text x="534" y="131" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Authoritative Rust simulation compiled to WASM</text>
     </g>
     <g>
-      <rect x="28" y="166" width="416" height="86" rx="14" fill="#0E172A" fill-opacity="0.86" stroke="#10B981" stroke-opacity="0.42" stroke-width="1.3"/>
+      <rect x="28" y="166" width="416" height="86" rx="14" fill="#0E172A" fill-opacity="0.88" stroke="#10B981" stroke-opacity="0.42" stroke-width="1.3"/>
       <rect x="42" y="182" width="32" height="32" rx="9" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.38"/>
       <text x="58" y="203" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="800" fill="#10B981">03</text>
-      <text x="86" y="192" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#10B981">STEP 03 · INSPECT</text>
-      <text x="86" y="216" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="800" fill="#F8FAFC">Click Any Building</text>
-      <text x="86" y="237" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">See real occupancy and live activity</text>
+      <text x="86" y="192" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#10B981">STEP 03 · POWERS</text>
+      <text x="86" y="216" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="800" fill="#F8FAFC">Outbreak, Disaster, Aid</text>
+      <text x="86" y="237" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Trigger storms, vaccines, or cell-level antibodies</text>
     </g>
     <g>
-      <rect x="476" y="166" width="416" height="86" rx="14" fill="#0E172A" fill-opacity="0.86" stroke="#34D399" stroke-opacity="0.42" stroke-width="1.3"/>
+      <rect x="476" y="166" width="416" height="86" rx="14" fill="#0E172A" fill-opacity="0.88" stroke="#34D399" stroke-opacity="0.42" stroke-width="1.3"/>
       <rect x="490" y="182" width="32" height="32" rx="9" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.38"/>
       <text x="506" y="203" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="800" fill="#34D399">04</text>
-      <text x="534" y="192" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#34D399">STEP 04 · PLAY</text>
-      <text x="534" y="216" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="800" fill="#F8FAFC">Browser &amp; WASM</text>
-      <text x="534" y="237" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Authoritative Rust simulation in the browser</text>
+      <text x="534" y="192" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#34D399">STEP 04 · ORBIT</text>
+      <text x="534" y="216" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="800" fill="#F8FAFC">11 AU Solar System</text>
+      <text x="534" y="237" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Zoom seamlessly out to Mars, Jupiter, and asteroids</text>
     </g>
   </g>
   <rect x="0.5" y="0.5" width="919" height="277" rx="18" stroke="#FFFFFF" stroke-opacity="0.11"/>

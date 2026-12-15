@@ -39,7 +39,6 @@
     <circle cx="38" cy="34" r="3.5" fill="#0284C7"/>
     <text x="50" y="38" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.5" fill="#0284C7">HOW IT WORKS · SAFE AI CODING</text>
 
-    <!-- Flow connectors: 01 -> 02, 02 -> 03, 03 -> 04 -->
     <line x1="444" y1="103" x2="470" y2="103" stroke="#0284C7" stroke-width="1.8" marker-end="url(#wfarr_wf_auto-ai-gen_light)"/>
     <path d="M 684 146 L 684 156 L 236 156 L 236 162" stroke="#0284C7" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="4 3" fill="none" marker-end="url(#wfarr_wf_auto-ai-gen_light)"/>
     <line x1="444" y1="209" x2="470" y2="209" stroke="#0284C7" stroke-width="1.8" marker-end="url(#wfarr_wf_auto-ai-gen_light)"/>

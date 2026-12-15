@@ -49,20 +49,19 @@
     <g>
       <rect x="42" y="68" width="388" height="66" rx="12" fill="#F8FAFC" stroke="#D97706" stroke-opacity="0.45" stroke-width="1.3"/>
       <rect x="42" y="78" width="3.5" height="46" rx="1.75" fill="#D97706"/>
-      <text x="58" y="96" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#0F172A">HiveTempo Studio</text>
-      <text x="58" y="116" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748B">iPhone social publishing &amp; AI performance coach</text>
-      <rect x="346" y="80" width="72" height="18" rx="5" fill="#D97706" fill-opacity="0.10" stroke="#D97706" stroke-opacity="0.30"/><text x="382" y="92" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" fill="#D97706">LIVE SITE</text>
+      <text x="58" y="96" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">HiveTempo Studio</text>
+      <text x="58" y="116" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">Native iPhone social publishing &amp; AI coach</text>
+      <rect x="359" y="80" width="59" height="18" rx="5" fill="#D97706" fill-opacity="0.10" stroke="#D97706" stroke-opacity="0.30"/><text x="389" y="92" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" fill="#D97706">IOS APP</text>
     </g>
     
     <g>
       <rect x="42" y="146" width="388" height="66" rx="12" fill="#F8FAFC" stroke="#D97706" stroke-opacity="0.45" stroke-width="1.3"/>
       <rect x="42" y="156" width="3.5" height="46" rx="1.75" fill="#D97706"/>
-      <text x="58" y="174" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#0F172A">HiveMind</text>
-      <text x="58" y="194" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748B">iPhone web app + Shortcut for Apple, Claude &amp; ChatGPT</text>
+      <text x="58" y="174" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">HiveMind</text>
+      <text x="58" y="194" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">iPhone web app + Shortcut for Apple, Claude &amp; ChatGPT</text>
       <rect x="353" y="158" width="65" height="18" rx="5" fill="#D97706" fill-opacity="0.10" stroke="#D97706" stroke-opacity="0.30"/><text x="385" y="170" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" fill="#D97706">FREE WEB</text>
     </g>
 
-    <!-- Upward foundation connectors: HiveDesign & HiveKit -> Hive Apps -->
     <path d="M 134 272 L 134 218" stroke="#D97706" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_amber_light)"/>
     <path d="M 336 272 L 336 218" stroke="#D97706" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_amber_light)"/>
     <rect x="172" y="232" width="128" height="20" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.45"/>
@@ -72,39 +71,47 @@
     <g>
       <rect x="42" y="274" width="186" height="72" rx="12" fill="#F8FAFC" stroke="#D97706" stroke-opacity="0.45" stroke-width="1.3"/>
       <rect x="42" y="284" width="3.5" height="52" rx="1.75" fill="#D97706"/>
-      <text x="58" y="302" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#0F172A">HiveDesign</text>
-      <text x="58" y="322" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748B">Shared Look A UI &amp; tokens</text>
+      <text x="58" y="302" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">HiveDesign</text>
+      <text x="58" y="322" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">Shared Look A UI &amp; tokens</text>
       
     </g>
     
     <g>
       <rect x="244" y="274" width="186" height="72" rx="12" fill="#F8FAFC" stroke="#D97706" stroke-opacity="0.45" stroke-width="1.3"/>
       <rect x="244" y="284" width="3.5" height="52" rx="1.75" fill="#D97706"/>
-      <text x="260" y="302" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#0F172A">HiveKit</text>
-      <text x="260" y="322" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748B">Shared Keychain &amp; sync</text>
+      <text x="260" y="302" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">HiveKit</text>
+      <text x="260" y="322" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">Shared Keychain &amp; sync</text>
       
     </g>
 
-    <!-- Zone 2: Interactive Worlds & Web (Top Right) -->
+    <!-- Zone 2: Interactive Worlds, Games & Web (Top Right) -->
     <rect x="472" y="24" width="424" height="148" rx="16" fill="#FFFFFF" fill-opacity="0.72" stroke="#059669" stroke-opacity="0.32"/>
     <circle cx="492" cy="48" r="3.5" fill="#059669"/>
-    <text x="503" y="52" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.5" fill="#059669">INTERACTIVE WORLDS &amp; WEB</text>
+    <text x="503" y="52" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.5" fill="#059669">WORLDS, GAMES &amp; INTERACTIVE WEB</text>
 
     
     <g>
-      <rect x="490" y="68" width="188" height="84" rx="12" fill="#F8FAFC" stroke="#059669" stroke-opacity="0.45" stroke-width="1.3"/>
+      <rect x="490" y="68" width="122" height="84" rx="12" fill="#F8FAFC" stroke="#059669" stroke-opacity="0.45" stroke-width="1.3"/>
       <rect x="490" y="78" width="3.5" height="64" rx="1.75" fill="#059669"/>
-      <text x="506" y="96" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#0F172A">World Simulator</text>
-      <text x="506" y="116" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748B">Living 3D Earth in WASM</text>
-      <rect x="639" y="80" width="27" height="18" rx="5" fill="#059669" fill-opacity="0.10" stroke="#059669" stroke-opacity="0.30"/><text x="653" y="92" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" fill="#059669">3D</text>
+      <text x="506" y="96" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">World Sim</text>
+      <text x="506" y="116" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">Cell → Orbit</text>
+      
     </g>
     
     <g>
-      <rect x="692" y="68" width="186" height="84" rx="12" fill="#F8FAFC" stroke="#7C3AED" stroke-opacity="0.45" stroke-width="1.3"/>
-      <rect x="692" y="78" width="3.5" height="64" rx="1.75" fill="#7C3AED"/>
-      <text x="708" y="96" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#0F172A">Agent Builder</text>
-      <text x="708" y="116" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748B">Hatch an AI helper</text>
-      <rect x="833" y="80" width="33" height="18" rx="5" fill="#7C3AED" fill-opacity="0.10" stroke="#7C3AED" stroke-opacity="0.30"/><text x="849" y="92" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" fill="#7C3AED">WEB</text>
+      <rect x="623" y="68" width="122" height="84" rx="12" fill="#F8FAFC" stroke="#E11D48" stroke-opacity="0.45" stroke-width="1.3"/>
+      <rect x="623" y="78" width="3.5" height="64" rx="1.75" fill="#E11D48"/>
+      <text x="639" y="96" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">EUGENEICKS</text>
+      <text x="639" y="116" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">iOS Arcade</text>
+      
+    </g>
+    
+    <g>
+      <rect x="756" y="68" width="122" height="84" rx="12" fill="#F8FAFC" stroke="#7C3AED" stroke-opacity="0.45" stroke-width="1.3"/>
+      <rect x="756" y="78" width="3.5" height="64" rx="1.75" fill="#7C3AED"/>
+      <text x="772" y="96" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">Agent Build</text>
+      <text x="772" y="116" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">AI Creatures</text>
+      
     </g>
 
     <!-- Zone 3: Private Mac & AI Backbone (Bottom Right) -->
@@ -116,28 +123,27 @@
     <g>
       <rect x="490" y="264" width="122" height="82" rx="12" fill="#F8FAFC" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1.3"/>
       <rect x="490" y="274" width="3.5" height="62" rx="1.75" fill="#0284C7"/>
-      <text x="506" y="292" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#0F172A">Auto AI Gen</text>
-      <text x="506" y="312" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748B">Code &amp; review</text>
+      <text x="506" y="292" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">Auto AI Gen</text>
+      <text x="506" y="312" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">Code &amp; review</text>
       
     </g>
     
     <g>
       <rect x="623" y="264" width="122" height="82" rx="12" fill="#F8FAFC" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1.3"/>
       <rect x="623" y="274" width="3.5" height="62" rx="1.75" fill="#0284C7"/>
-      <text x="639" y="292" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#0F172A">Local Trainer</text>
-      <text x="639" y="312" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748B">Mac AI models</text>
+      <text x="639" y="292" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">Local Trainer</text>
+      <text x="639" y="312" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">Apple MLX</text>
       
     </g>
     
     <g>
       <rect x="756" y="264" width="122" height="82" rx="12" fill="#F8FAFC" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1.3"/>
       <rect x="756" y="274" width="3.5" height="62" rx="1.75" fill="#0284C7"/>
-      <text x="772" y="292" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#0F172A">Weekly Check</text>
-      <text x="772" y="312" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748B">Backups &amp; audit</text>
+      <text x="772" y="292" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0F172A">Weekly Check</text>
+      <text x="772" y="312" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748B">Mac audit</text>
       
     </g>
 
-    <!-- Cross-zone connectors: Mac Backbone -> Interactive Web & Hive Ecosystem -->
     <path d="M 684 218 L 684 178" stroke="#0284C7" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_sky_light)"/>
     <path d="M 472 292 C 458 292, 460 179, 452 179" stroke="#0284C7" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_sky_light)"/>
     <rect x="598" y="185" width="172" height="20" rx="10" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.45"/>

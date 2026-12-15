@@ -32,18 +32,14 @@
     <rect width="920" height="256" fill="url(#glow_ban_hivemind-app_light)"/>
     <rect x="0" y="0" width="920" height="2.5" fill="url(#topedge_ban_hivemind-app_light)"/>
 
-    <!-- Left Copy -->
     <circle cx="52" cy="48" r="4" fill="#D97706"/>
     <text x="65" y="52" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#D97706">IPHONE WEB APP · FREE</text>
-
     <text x="48" y="112" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1.2" fill="#0F172A">HiveMind</text>
-
     <text x="48" y="148" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#334155">Use Apple Intelligence, Claude, and ChatGPT together from one iPhone screen</text>
 
     <rect x="48" y="186" width="270" height="32" rx="9" fill="#D97706" fill-opacity="0.10" stroke="#D97706" stroke-opacity="0.30"/>
     <text x="65" y="206" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#D97706">iPhone Safari · Apple Shortcuts</text>
 
-    <!-- Right Domain Showcase Frame -->
     <g transform="translate(652, 34)">
       <rect x="0" y="0" width="224" height="188" rx="16" fill="#FFFFFF" fill-opacity="0.94" stroke="#D97706" stroke-opacity="0.34"/>
       

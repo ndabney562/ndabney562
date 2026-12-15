@@ -32,27 +32,28 @@
     <rect width="920" height="256" fill="url(#glow_ban_eugeneicks_dark)"/>
     <rect x="0" y="0" width="920" height="2.5" fill="url(#topedge_ban_eugeneicks_dark)"/>
 
-    <!-- Left Copy -->
     <circle cx="52" cy="48" r="4" fill="#FB7185"/>
-    <text x="65" y="52" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#FB7185">ARCADE GAME · IPHONE &amp; WEB</text>
-
+    <text x="65" y="52" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#FB7185">ARCADE GAME · IPHONE, IPAD &amp; WEB</text>
     <text x="48" y="112" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1.2" fill="#F8FAFC">EUGENEICKS</text>
-
-    <text x="48" y="148" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#CBD5E1">Fast-paced urgent-care arcade game for iPhone, iPad, and the web</text>
+    <text x="48" y="148" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#CBD5E1">Comedic urgent-care wave-survival arcade game built with Phaser &amp; SwiftUI</text>
 
     <rect x="48" y="186" width="194" height="32" rx="9" fill="#FB7185" fill-opacity="0.14" stroke="#FB7185" stroke-opacity="0.38"/>
     <text x="65" y="206" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#FB7185">Play Live · iOS &amp; Web</text>
 
-    <!-- Right Domain Showcase Frame -->
     <g transform="translate(652, 34)">
-      <rect x="0" y="0" width="224" height="188" rx="16" fill="#0E172A" fill-opacity="0.86" stroke="#FB7185" stroke-opacity="0.34"/>
+      <rect x="0" y="0" width="224" height="188" rx="16" fill="#0E172A" fill-opacity="0.88" stroke="#FB7185" stroke-opacity="0.34"/>
       
-      <g transform="translate(112, 86)">
-        <circle cx="0" cy="0" r="38" fill="#FB7185" fill-opacity="0.14" stroke="#FB7185" stroke-width="2"/>
-        <circle cx="0" cy="0" r="18" fill="#070B14" stroke="#FDA4AF" stroke-width="1.5"/>
-        <circle cx="0" cy="0" r="5" fill="#FB7185"/>
+      <g transform="translate(22, 26)">
+        <rect x="0" y="0" width="180" height="36" rx="9" fill="#FB7185" fill-opacity="0.16" stroke="#FB7185" stroke-opacity="0.6"/>
+        <text x="90" y="23" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="800" fill="#FB7185">START SHIFT →</text>
+        <rect x="0" y="48" width="84" height="38" rx="8" fill="#070B14" stroke="#10B981" stroke-opacity="0.5"/>
+        <text x="42" y="71" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#10B981">SPRAY 70%</text>
+        <rect x="96" y="48" width="84" height="38" rx="8" fill="#070B14" stroke="#F59E0B" stroke-opacity="0.5"/>
+        <text x="138" y="71" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#F59E0B">BOSS WAVE</text>
+        <rect x="0" y="96" width="180" height="28" rx="8" fill="#070B14" stroke="#FFFFFF" stroke-opacity="0.11"/>
+        <text x="90" y="114" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#CBD5E1">PHASER · SWIFTUI · WEB</text>
       </g>
-      <text x="112" y="166" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#94A3B8">NOAH DABNEY</text>
+      <text x="112" y="168" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#94A3B8">URGENT-CARE ARCADE</text>
     </g>
   </g>
   <rect x="0.5" y="0.5" width="919" height="255" rx="20" stroke="#FFFFFF" stroke-opacity="0.11"/>
