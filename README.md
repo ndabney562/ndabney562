@@ -8,7 +8,15 @@
 
 <br/><br/>
 
-Hi! I'm **Noah Dabney**. I build native iPhone & Mac apps, continuous-scale 3D worlds, arcade games, and practical AI tools that run privately and affordably.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/metrics-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/metrics-light.svg">
+  <img alt="6 Flagship Builds · 63 µm to 11 AU · $0 Cloud AI · Swift, Rust, TypeScript, Python" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/metrics-dark.svg" width="100%">
+</picture>
+
+<br/><br/>
+
+**Try live in your browser:** [World Simulator ↗](https://ndabney562.github.io/world-simulator/) · [EUGENEICKS ↗](https://ndabney562.github.io/eugeneicks/) · [HiveMind ↗](https://ndabney562.github.io/hivemind-app/) · [Agent Builder ↗](https://agent-builder.drapery-21-land.workers.dev) · [HiveTempo Studio ↗](https://ndabney562.github.io/hivetempo-site/)
 
 [Featured Projects](#featured-projects) · [How Everything Connects](#how-everything-connects) · [Packages & Mac Tools](#packages--mac-tools)
 

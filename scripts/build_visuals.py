@@ -130,23 +130,50 @@ def base_defs(uid: str, w: int, h: int, rx: int, theme: str, accent: str, accent
 
 
 # ---------------------------------------------------------------------------
-# 1. PROFILE HERO BANNER (960 x 300)
+# 1. PROFILE HERO BANNER (960 x 320) — LIVE SHOWCASE BENTO + MICRO-ANIMATION
 # ---------------------------------------------------------------------------
 def build_profile_hero(theme: str) -> str:
     t = THEMES[theme]
-    amber, _ = t["accents"]["hive"]
+    amber, amber2 = t["accents"]["hive"]
     emerald, emerald2 = t["accents"]["world"]
-    sky, _ = t["accents"]["ai"]
+    sky, sky2 = t["accents"]["ai"]
     rose, _ = t["accents"]["arcade"]
-    violet, _ = t["accents"]["web"]
     uid = f"hero_{theme}"
-    w, h = 960, 300
+    w, h = 960, 320
     tile_bg = "#0C1426" if theme == "dark" else "#FFFFFF"
     tile_bd = "#FFFFFF" if theme == "dark" else "#0F172A"
-    tile_bd_op = "0.12" if theme == "dark" else "0.10"
+    tile_bd_op = "0.13" if theme == "dark" else "0.10"
+    earth_img = b64_img("world-earth.jpg")
+    eug_img = b64_img("eugeneicks-title.jpg")
+    title_grad_0 = "#FFFFFF" if theme == "dark" else "#0F172A"
+    title_grad_1 = "#CBD5E1" if theme == "dark" else "#334155"
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none">
-{base_defs(uid, w, h, 20, theme, amber, sky, 740, 150)}
+  <style>
+    @keyframes pulse_{uid} {{
+      0%, 100% {{ opacity: 1; transform: scale(1); }}
+      50% {{ opacity: 0.45; transform: scale(0.85); }}
+    }}
+    @keyframes flow_{uid} {{
+      from {{ stroke-dashoffset: 24; }}
+      to {{ stroke-dashoffset: 0; }}
+    }}
+    .pulse_{uid} {{ transform-box: fill-box; transform-origin: center; animation: pulse_{uid} 2.8s ease-in-out infinite; }}
+    .flow_{uid} {{ animation: flow_{uid} 2.2s linear infinite; }}
+  </style>
+{base_defs(uid, w, h, 22, theme, amber, sky, 740, 160)}
+  <defs>
+    <linearGradient id="name_{uid}" x1="48" y1="78" x2="460" y2="142" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="{title_grad_0}"/>
+      <stop offset="100%" stop-color="{title_grad_1}"/>
+    </linearGradient>
+    <clipPath id="bento_earth_{uid}"><rect x="0" y="0" width="152" height="118" rx="12"/></clipPath>
+    <clipPath id="bento_eug_{uid}"><rect x="0" y="0" width="152" height="118" rx="12"/></clipPath>
+    <linearGradient id="bento_fade_{uid}" x1="0" y1="45" x2="0" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0.88"/>
+    </linearGradient>
+  </defs>
   <g clip-path="url(#clip_{uid})">
     <rect width="{w}" height="{h}" fill="url(#bg_{uid})"/>
     <rect width="{w}" height="{h}" fill="url(#dots_{uid})"/>
@@ -156,92 +183,124 @@ def build_profile_hero(theme: str) -> str:
 
     <!-- Left Editorial Column -->
     <g>
-      <rect x="48" y="40" width="246" height="26" rx="13" fill="{emerald}" fill-opacity="{t['pill_bg_op']}" stroke="{emerald}" stroke-opacity="{t['pill_bd_op']}"/>
-      <circle cx="64" cy="53" r="4" fill="{emerald}"/>
-      <text x="76" y="57" font-family="{MONO}" font-size="11" font-weight="700" letter-spacing="1.4" fill="{emerald}">NOAH DABNEY · BROOKLYN, NY</text>
+      <rect x="48" y="38" width="268" height="28" rx="14" fill="{emerald}" fill-opacity="{t['pill_bg_op']}" stroke="{emerald}" stroke-opacity="{t['pill_bd_op']}"/>
+      <circle class="pulse_{uid}" cx="65" cy="52" r="4.2" fill="{emerald}"/>
+      <text x="78" y="56" font-family="{MONO}" font-size="11" font-weight="700" letter-spacing="1.4" fill="{emerald}">NOAH DABNEY · BROOKLYN, NY</text>
 
-      <text x="48" y="122" font-family="{SANS}" font-size="52" font-weight="800" letter-spacing="-1.6" fill="{t['ink']}">Noah Dabney</text>
+      <text x="48" y="128" font-family="{SANS}" font-size="56" font-weight="800" letter-spacing="-1.9" fill="url(#name_{uid})">Noah Dabney</text>
 
-      <text x="48" y="158" font-family="{SANS}" font-size="18" font-weight="400" fill="{t['sub']}">
-        <tspan x="48" dy="0">Building native iPhone &amp; Mac apps, living 3D</tspan>
-        <tspan x="48" dy="26">worlds, arcade games, and private AI tools.</tspan>
+      <text x="48" y="166" font-family="{SANS}" font-size="18" font-weight="400" fill="{t['sub']}">
+        <tspan x="48" dy="0">Independent builder crafting native iOS &amp; Mac apps,</tspan>
+        <tspan x="48" dy="27">continuous-scale 3D worlds, arcade games &amp; private AI.</tspan>
       </text>
 
       <!-- Four refined capability pills -->
-      <g transform="translate(48, 224)">
-        <rect x="0" y="0" width="114" height="30" rx="9" fill="{emerald}" fill-opacity="{t['pill_bg_op']}" stroke="{emerald}" stroke-opacity="{t['pill_bd_op']}"/>
-        <circle cx="15" cy="15" r="3.5" fill="{emerald}"/>
-        <text x="26" y="19" font-family="{MONO}" font-size="11" font-weight="600" fill="{emerald}">3D Worlds</text>
+      <g transform="translate(48, 240)">
+        <rect x="0" y="0" width="114" height="32" rx="10" fill="{emerald}" fill-opacity="{t['pill_bg_op']}" stroke="{emerald}" stroke-opacity="{t['pill_bd_op']}"/>
+        <circle cx="15" cy="16" r="3.5" fill="{emerald}"/>
+        <text x="26" y="20" font-family="{MONO}" font-size="11" font-weight="600" fill="{emerald}">3D Worlds</text>
 
-        <rect x="122" y="0" width="102" height="30" rx="9" fill="{rose}" fill-opacity="{t['pill_bg_op']}" stroke="{rose}" stroke-opacity="{t['pill_bd_op']}"/>
-        <circle cx="137" cy="15" r="3.5" fill="{rose}"/>
-        <text x="148" y="19" font-family="{MONO}" font-size="11" font-weight="600" fill="{rose}">iOS Games</text>
+        <rect x="122" y="0" width="104" height="32" rx="10" fill="{rose}" fill-opacity="{t['pill_bg_op']}" stroke="{rose}" stroke-opacity="{t['pill_bd_op']}"/>
+        <circle cx="137" cy="16" r="3.5" fill="{rose}"/>
+        <text x="148" y="20" font-family="{MONO}" font-size="11" font-weight="600" fill="{rose}">iOS Games</text>
 
-        <rect x="232" y="0" width="118" height="30" rx="9" fill="{amber}" fill-opacity="{t['pill_bg_op']}" stroke="{amber}" stroke-opacity="{t['pill_bd_op']}"/>
-        <circle cx="247" cy="15" r="3.5" fill="{amber}"/>
-        <text x="258" y="19" font-family="{MONO}" font-size="11" font-weight="600" fill="{amber}">SwiftUI Apps</text>
+        <rect x="234" y="0" width="120" height="32" rx="10" fill="{amber}" fill-opacity="{t['pill_bg_op']}" stroke="{amber}" stroke-opacity="{t['pill_bd_op']}"/>
+        <circle cx="249" cy="16" r="3.5" fill="{amber}"/>
+        <text x="260" y="20" font-family="{MONO}" font-size="11" font-weight="600" fill="{amber}">SwiftUI Apps</text>
 
-        <rect x="358" y="0" width="110" height="30" rx="9" fill="{sky}" fill-opacity="{t['pill_bg_op']}" stroke="{sky}" stroke-opacity="{t['pill_bd_op']}"/>
-        <circle cx="373" cy="15" r="3.5" fill="{sky}"/>
-        <text x="384" y="19" font-family="{MONO}" font-size="11" font-weight="600" fill="{sky}">Private AI</text>
+        <rect x="362" y="0" width="110" height="32" rx="10" fill="{sky}" fill-opacity="{t['pill_bg_op']}" stroke="{sky}" stroke-opacity="{t['pill_bd_op']}"/>
+        <circle cx="377" cy="16" r="3.5" fill="{sky}"/>
+        <text x="388" y="20" font-family="{MONO}" font-size="11" font-weight="600" fill="{sky}">Private AI</text>
       </g>
     </g>
 
-    <!-- Right Studio Bento Glass Cluster -->
-    <g transform="translate(572, 34)">
-      <rect x="0" y="0" width="340" height="232" rx="18" fill="{tile_bg}" fill-opacity="0.72" stroke="{tile_bd}" stroke-opacity="{tile_bd_op}"/>
+    <!-- Right Live Studio Showcase Bento -->
+    <g transform="translate(566, 32)">
+      <rect x="0" y="0" width="346" height="256" rx="20" fill="{tile_bg}" fill-opacity="0.78" stroke="{tile_bd}" stroke-opacity="{tile_bd_op}"/>
 
-      <!-- Tile 1: Apple Apps (top-left) -->
+      <!-- Tile 1: World Simulator Real Earth Preview -->
       <g transform="translate(14, 14)">
-        <rect x="0" y="0" width="150" height="106" rx="12" fill="{t['surface2']}" fill-opacity="{t['surface_op']}" stroke="{amber}" stroke-opacity="0.34"/>
-        <text x="14" y="23" font-family="{MONO}" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="{amber}">HIVE APPS</text>
-        <rect x="16" y="34" width="44" height="58" rx="9" fill="{t['bg0']}" stroke="{amber}" stroke-width="1.4"/>
-        <rect x="31" y="39" width="14" height="3" rx="1.5" fill="{t['muted']}" fill-opacity="0.5"/>
-        <rect x="22" y="48" width="32" height="14" rx="3.5" fill="{amber}" fill-opacity="0.22" stroke="{amber}" stroke-opacity="0.6" stroke-width="0.9"/>
-        <rect x="22" y="66" width="14" height="16" rx="3.5" fill="{violet}" fill-opacity="0.28"/>
-        <rect x="40" y="66" width="14" height="16" rx="3.5" fill="{sky}" fill-opacity="0.25"/>
-        <text x="72" y="54" font-family="{SANS}" font-size="13" font-weight="700" fill="{t['ink']}">SwiftUI</text>
-        <text x="72" y="70" font-family="{SANS}" font-size="10.5" fill="{t['muted']}">Design +</text>
-        <text x="72" y="84" font-family="{SANS}" font-size="10.5" fill="{t['muted']}">Sync Kit</text>
-      </g>
-
-      <!-- Tile 2: 3D Earth (top-right) -->
-      <g transform="translate(176, 14)">
-        <rect x="0" y="0" width="150" height="106" rx="12" fill="{t['surface2']}" fill-opacity="{t['surface_op']}" stroke="{emerald}" stroke-opacity="0.34"/>
-        <text x="14" y="23" font-family="{MONO}" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="{emerald}">CELL → ORBIT</text>
-        <g transform="translate(75, 65)">
-          <circle cx="0" cy="0" r="26" fill="{emerald}" fill-opacity="0.10" stroke="{emerald}" stroke-width="1.6"/>
-          <ellipse cx="0" cy="0" rx="26" ry="9" fill="none" stroke="{emerald}" stroke-opacity="0.55" stroke-width="1.1"/>
-          <ellipse cx="0" cy="0" rx="12" ry="26" fill="none" stroke="{emerald}" stroke-opacity="0.40" stroke-width="1.1"/>
-          <ellipse cx="0" cy="0" rx="36" ry="12" fill="none" stroke="{emerald2}" stroke-width="1.3" stroke-dasharray="3 3" transform="rotate(-20)"/>
-          <circle cx="29" cy="-12" r="3.5" fill="{emerald2}"/>
-          <circle cx="-6" cy="-7" r="2.8" fill="{amber}"/>
+        <g clip-path="url(#bento_earth_{uid})">
+          <image x="0" y="0" width="152" height="118" preserveAspectRatio="xMidYMid slice" href="{earth_img}"/>
+          <rect x="0" y="0" width="152" height="118" fill="url(#bento_fade_{uid})"/>
         </g>
+        <rect x="0.5" y="0.5" width="151" height="117" rx="12" stroke="{emerald}" stroke-opacity="0.48"/>
+        <rect x="8" y="8" width="84" height="18" rx="5" fill="#070B14" fill-opacity="0.82" stroke="{emerald}" stroke-opacity="0.6"/>
+        <text x="50" y="20" text-anchor="middle" font-family="{MONO}" font-size="8.5" font-weight="700" fill="{emerald2}">63µm → 11 AU</text>
+        <text x="10" y="96" font-family="{SANS}" font-size="12.5" font-weight="800" fill="#F8FAFC">World Simulator</text>
+        <text x="10" y="110" font-family="{MONO}" font-size="8.5" fill="#CBD5E1">RUST / WASM · 3D</text>
       </g>
 
-      <!-- Tile 3: Private AI Backbone (bottom-wide) -->
-      <g transform="translate(14, 132)">
-        <rect x="0" y="0" width="312" height="86" rx="12" fill="{t['surface2']}" fill-opacity="{t['surface_op']}" stroke="{sky}" stroke-opacity="0.34"/>
-        <text x="14" y="23" font-family="{MONO}" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="{sky}">PRIVATE AI · $0 CLOUD LOOP</text>
-        <path d="M 82 44 C 122 44, 132 54, 166 54" stroke="{amber}" stroke-width="1.5" stroke-opacity="0.75" fill="none"/>
-        <path d="M 82 66 C 122 66, 132 54, 166 54" stroke="{sky}" stroke-width="1.5" stroke-opacity="0.75" fill="none"/>
-        <path d="M 218 54 L 244 54" stroke="{emerald}" stroke-width="1.6" fill="none"/>
+      <!-- Tile 2: EUGENEICKS Real Art Preview -->
+      <g transform="translate(180, 14)">
+        <g clip-path="url(#bento_eug_{uid})">
+          <image x="0" y="0" width="152" height="118" preserveAspectRatio="xMidYMid slice" href="{eug_img}"/>
+          <rect x="0" y="0" width="152" height="118" fill="url(#bento_fade_{uid})"/>
+        </g>
+        <rect x="0.5" y="0.5" width="151" height="117" rx="12" stroke="{rose}" stroke-opacity="0.48"/>
 
-        <rect x="14" y="34" width="68" height="20" rx="6" fill="{amber}" fill-opacity="0.15" stroke="{amber}" stroke-opacity="0.5"/>
-        <text x="48" y="48" text-anchor="middle" font-family="{MONO}" font-size="9.5" font-weight="600" fill="{amber}">APPLE</text>
+        <text x="10" y="96" font-family="{SANS}" font-size="12.5" font-weight="800" fill="#F8FAFC">EUGENEICKS</text>
+        <text x="10" y="110" font-family="{MONO}" font-size="8.5" fill="#CBD5E1">PHASER · SWIFTUI</text>
+      </g>
 
-        <rect x="14" y="57" width="68" height="20" rx="6" fill="{sky}" fill-opacity="0.15" stroke="{sky}" stroke-opacity="0.5"/>
-        <text x="48" y="71" text-anchor="middle" font-family="{MONO}" font-size="9.5" font-weight="600" fill="{sky}">MODELS</text>
+      <!-- Tile 3: Animated Hive & Private AI Loop -->
+      <g transform="translate(14, 144)">
+        <rect x="0" y="0" width="318" height="98" rx="13" fill="{t['surface2']}" fill-opacity="{t['surface_op']}" stroke="{sky}" stroke-opacity="0.34"/>
+        <text x="14" y="23" font-family="{MONO}" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="{sky}">HIVE APPLE + $0 CLOUD AI LOOP</text>
 
-        <rect x="166" y="40" width="52" height="28" rx="8" fill="{t['bg0']}" stroke="{sky}" stroke-width="1.4"/>
-        <text x="192" y="58" text-anchor="middle" font-family="{MONO}" font-size="10" font-weight="700" fill="{t['ink']}">HIVE</text>
+        <path class="flow_{uid}" d="M 88 49 C 122 49, 128 60, 158 60" stroke="{amber}" stroke-width="1.6" stroke-dasharray="4 4" fill="none"/>
+        <path class="flow_{uid}" d="M 88 73 C 122 73, 128 60, 158 60" stroke="{sky}" stroke-width="1.6" stroke-dasharray="4 4" fill="none"/>
+        <path class="flow_{uid}" d="M 218 60 L 244 60" stroke="{emerald}" stroke-width="1.7" stroke-dasharray="4 4" fill="none"/>
 
-        <rect x="244" y="40" width="54" height="28" rx="8" fill="{emerald}" fill-opacity="0.16" stroke="{emerald}" stroke-opacity="0.55"/>
-        <text x="271" y="58" text-anchor="middle" font-family="{MONO}" font-size="10" font-weight="700" fill="{emerald}">LOCAL</text>
+        <rect x="14" y="38" width="74" height="22" rx="6" fill="{amber}" fill-opacity="0.16" stroke="{amber}" stroke-opacity="0.5"/>
+        <text x="51" y="53" text-anchor="middle" font-family="{MONO}" font-size="9.5" font-weight="700" fill="{amber}">SWIFTUI</text>
+
+        <rect x="14" y="64" width="74" height="22" rx="6" fill="{sky}" fill-opacity="0.16" stroke="{sky}" stroke-opacity="0.5"/>
+        <text x="51" y="79" text-anchor="middle" font-family="{MONO}" font-size="9.5" font-weight="700" fill="{sky}">MLX / AI</text>
+
+        <rect x="158" y="45" width="60" height="30" rx="8" fill="{t['bg0']}" stroke="{sky}" stroke-width="1.5"/>
+        <text x="188" y="64" text-anchor="middle" font-family="{MONO}" font-size="10.5" font-weight="800" fill="{t['ink']}">HIVE</text>
+
+        <rect x="244" y="45" width="60" height="30" rx="8" fill="{emerald}" fill-opacity="0.16" stroke="{emerald}" stroke-opacity="0.55"/>
+        <text x="274" y="64" text-anchor="middle" font-family="{MONO}" font-size="10" font-weight="800" fill="{emerald}">LOCAL</text>
       </g>
     </g>
   </g>
-  <rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="20" stroke="{t['border']}" stroke-opacity="{t['border_op']}"/>
+  <rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="22" stroke="{t['border']}" stroke-opacity="{t['border_op']}"/>
+</svg>"""
+
+
+# ---------------------------------------------------------------------------
+# 1B. TELEMETRY & HIGHLIGHTS STRIP (920 x 88)
+# ---------------------------------------------------------------------------
+def build_metrics_strip(theme: str) -> str:
+    t = THEMES[theme]
+    amber, _ = t["accents"]["hive"]
+    emerald, _ = t["accents"]["world"]
+    sky, _ = t["accents"]["ai"]
+    violet, _ = t["accents"]["web"]
+    uid = f"metrics_{theme}"
+    w, h = 920, 88
+    card_bg = "#0C1426" if theme == "dark" else "#FFFFFF"
+
+    items = [
+        (0, emerald, "6 Flagship Builds", "Live on iPhone, Mac & Web"),
+        (233, amber, "63 µm → 11 AU", "Continuous 3D world scale"),
+        (466, sky, "$0 Cloud AI", "On-device & Apple Silicon MLX"),
+        (699, violet, "Swift · Rust · TS · Py", "Native, WASM & edge stack"),
+    ]
+    blocks = []
+    for x, col, big, sub in items:
+        blocks.append(f"""
+    <g transform="translate({x}, 0)">
+      <rect x="0.5" y="0.5" width="220" height="{h-1}" rx="14" fill="{card_bg}" fill-opacity="{t['surface_op']}" stroke="{t['border']}" stroke-opacity="{t['border_op']}"/>
+      <rect x="16" y="16" width="3.5" height="56" rx="1.75" fill="{col}"/>
+      <text x="30" y="41" font-family="{SANS}" font-size="18.5" font-weight="800" letter-spacing="-0.4" fill="{t['ink']}">{esc(big)}</text>
+      <text x="30" y="63" font-family="{SANS}" font-size="12" fill="{t['muted']}">{esc(sub)}</text>
+    </g>""")
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none">
+  {''.join(blocks)}
 </svg>"""
 
 
@@ -260,14 +319,16 @@ def build_card_shell(
     cta: str,
     preview_svg: str,
     use_fade: bool = True,
+    extra_style: str = "",
 ) -> str:
     t = THEMES[theme]
     acc, acc2 = t["accents"][domain]
     w, h = 440, 430
     fade_c = t["fade_color"]
     fade_rect = f'<rect x="12" y="196" width="416" height="42" fill="url(#fade_{uid})"/>' if use_fade else ""
+    style_block = f"  <style>{extra_style}</style>\n" if extra_style else ""
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none">
-{base_defs(uid, w, h, 18, theme, acc, acc2, 360, 320)}
+{style_block}{base_defs(uid, w, h, 18, theme, acc, acc2, 360, 320)}
   <defs>
     <linearGradient id="fade_{uid}" x1="0" y1="196" x2="0" y2="240" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="{fade_c}" stop-opacity="0"/>
@@ -312,7 +373,7 @@ def build_card_shell(
 
 
 def preview_world_simulator() -> str:
-    """3-panel real live triptych: Cell (63 um) | Planet Earth (Night) | Solar System (11 AU)"""
+    """3-panel real live triptych + bottom continuous scale ruler."""
     c1 = b64_img("world-cell.jpg")
     c2 = b64_img("world-earth.jpg")
     c3 = b64_img("world-solar.jpg")
@@ -330,97 +391,139 @@ def preview_world_simulator() -> str:
       <text x="207" y="33" text-anchor="middle" font-family="{MONO}" font-size="9" font-weight="700" letter-spacing="0.7" fill="#FBBF24">PLANET EARTH</text>
 
       <rect x="298" y="20" width="90" height="20" rx="6" fill="#070B14" fill-opacity="0.82" stroke="#38BDF8" stroke-opacity="0.65"/>
-      <text x="343" y="33" text-anchor="middle" font-family="{MONO}" font-size="9" font-weight="700" letter-spacing="0.7" fill="#7DD3FC">11 AU ORBIT</text>"""
+      <text x="343" y="33" text-anchor="middle" font-family="{MONO}" font-size="9" font-weight="700" letter-spacing="0.7" fill="#7DD3FC">11 AU ORBIT</text>
+
+      <!-- Bottom continuous scale ruler bar -->
+      <rect x="20" y="206" width="400" height="24" rx="7" fill="#070B14" fill-opacity="0.84" stroke="#FFFFFF" stroke-opacity="0.16"/>
+      <line x1="36" y1="218" x2="404" y2="218" stroke="#34D399" stroke-opacity="0.35" stroke-width="1"/>
+      <circle cx="48" cy="218" r="2.8" fill="#34D399"/>
+      <text x="56" y="221" font-family="{MONO}" font-size="8.5" font-weight="700" fill="#E2E8F0">63 µm</text>
+      <circle cx="136" cy="218" r="2.8" fill="#FBBF24"/>
+      <text x="144" y="221" font-family="{MONO}" font-size="8.5" font-weight="700" fill="#E2E8F0">Brooklyn</text>
+      <circle cx="242" cy="218" r="2.8" fill="#F59E0B"/>
+      <text x="250" y="221" font-family="{MONO}" font-size="8.5" font-weight="700" fill="#E2E8F0">12,742 km</text>
+      <circle cx="348" cy="218" r="2.8" fill="#38BDF8"/>
+      <text x="356" y="221" font-family="{MONO}" font-size="8.5" font-weight="700" fill="#E2E8F0">11 AU</text>"""
 
 
 def preview_eugeneicks() -> str:
-    """Full-bleed vibrant App Store title showcase."""
+    """Full-bleed vibrant App Store title showcase with frosted platform badge."""
     img = b64_img("eugeneicks-title.jpg")
     return f"""
-      <image x="12" y="12" width="416" height="226" preserveAspectRatio="xMidYMid slice" href="{img}"/>"""
+      <image x="12" y="12" width="416" height="226" preserveAspectRatio="xMidYMid slice" href="{img}"/>
+      <rect x="22" y="208" width="138" height="21" rx="6" fill="#070B14" fill-opacity="0.88" stroke="#FB7185" stroke-opacity="0.72"/>
+      <circle cx="33" cy="218.5" r="3" fill="#FB7185"/>
+      <text x="43" y="222" font-family="{MONO}" font-size="9" font-weight="700" letter-spacing="0.8" fill="#FDA4AF">IPHONE · IPAD · WEB</text>"""
 
 
 def preview_hivetempo_ios(theme: str) -> str:
-    """Real native SwiftUI iOS screenshot framed inside a sleek iPhone mockup."""
+    """Real native SwiftUI iOS screenshot framed inside a titanium iPhone 16 Pro bezel."""
     img = b64_img("hivetempo-ios.jpg")
     t = THEMES[theme]
     amber, _ = t["accents"]["hive"]
     violet, _ = t["accents"]["web"]
-    stage_bg = "#0C1324" if theme == "dark" else "#F1F5F9"
+    stage_bg = "#0B1222" if theme == "dark" else "#F1F5F9"
     pill_bg = "#111B33" if theme == "dark" else "#FFFFFF"
+    bezel_stroke = "#475569" if theme == "dark" else "#334155"
     return f"""
-      <rect x="12" y="12" width="416" height="226" fill="{stage_bg}"/>
-      <!-- Left callout stack -->
-      <text x="30" y="54" font-family="{MONO}" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="{amber}">NATIVE SWIFTUI</text>
-      <text x="30" y="80" font-family="{SANS}" font-size="18" font-weight="800" fill="{t['ink']}">Daily Tempo</text>
-      <text x="30" y="100" font-family="{SANS}" font-size="12" fill="{t['sub']}">Plan, coach &amp; publish</text>
-      <text x="30" y="116" font-family="{SANS}" font-size="12" fill="{t['sub']}">every channel on iOS.</text>
-      <rect x="30" y="136" width="128" height="24" rx="7" fill="{pill_bg}" stroke="{amber}" stroke-opacity="0.45"/>
-      <circle cx="42" cy="148" r="3" fill="#10B981"/>
-      <text x="51" y="152" font-family="{MONO}" font-size="9.5" font-weight="700" fill="{t['ink']}">OFFICIAL OAUTH</text>
-      <rect x="30" y="168" width="128" height="24" rx="7" fill="{pill_bg}" stroke="{violet}" stroke-opacity="0.45"/>
-      <circle cx="42" cy="180" r="3" fill="{violet}"/>
-      <text x="51" y="184" font-family="{MONO}" font-size="9.5" font-weight="700" fill="{t['ink']}">AI COACH LOOP</text>
-
-      <!-- Right sleek iPhone bezel with real iOS screenshot -->
       <defs>
-        <clipPath id="ht_phone_{theme}"><rect x="206" y="24" width="198" height="214" rx="22"/></clipPath>
+        <clipPath id="ht_phone_{theme}"><rect x="206" y="24" width="198" height="216" rx="24"/></clipPath>
+        <radialGradient id="ht_glow_{theme}" cx="305" cy="130" r="120" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="{amber}" stop-opacity="0.24"/>
+          <stop offset="100%" stop-color="{amber}" stop-opacity="0"/>
+        </radialGradient>
       </defs>
-      <rect x="202" y="20" width="206" height="224" rx="26" fill="#0F172A" stroke="{amber}" stroke-opacity="0.55" stroke-width="2"/>
+      <rect x="12" y="12" width="416" height="226" fill="{stage_bg}"/>
+      <rect x="12" y="12" width="416" height="226" fill="url(#ht_glow_{theme})"/>
+
+      <!-- Left callout stack -->
+      <text x="30" y="52" font-family="{MONO}" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="{amber}">NATIVE SWIFTUI</text>
+      <text x="30" y="78" font-family="{SANS}" font-size="18.5" font-weight="800" fill="{t['ink']}">Daily Tempo</text>
+      <text x="30" y="99" font-family="{SANS}" font-size="12" fill="{t['sub']}">Plan, coach &amp; publish</text>
+      <text x="30" y="115" font-family="{SANS}" font-size="12" fill="{t['sub']}">every channel on iOS.</text>
+      <rect x="30" y="136" width="134" height="25" rx="7" fill="{pill_bg}" stroke="{amber}" stroke-opacity="0.45"/>
+      <circle cx="43" cy="148.5" r="3" fill="#10B981"/>
+      <text x="53" y="152" font-family="{MONO}" font-size="9.5" font-weight="700" fill="{t['ink']}">OFFICIAL OAUTH</text>
+      <rect x="30" y="169" width="134" height="25" rx="7" fill="{pill_bg}" stroke="{violet}" stroke-opacity="0.45"/>
+      <circle cx="43" cy="181.5" r="3" fill="{violet}"/>
+      <text x="53" y="185" font-family="{MONO}" font-size="9.5" font-weight="700" fill="{t['ink']}">AI COACH LOOP</text>
+
+      <!-- Right titanium iPhone 16 Pro bezel + Dynamic Island -->
+      <rect x="200" y="18" width="210" height="228" rx="30" fill="#090D16" stroke="{bezel_stroke}" stroke-width="2.2"/>
+      <rect x="202.5" y="20.5" width="205" height="223" rx="28" stroke="{amber}" stroke-opacity="0.38" stroke-width="1"/>
       <g clip-path="url(#ht_phone_{theme})">
         <image x="206" y="24" width="198" height="226" preserveAspectRatio="xMidYMin slice" href="{img}"/>
+        <rect x="281" y="30" width="48" height="11" rx="5.5" fill="#090D16"/>
       </g>"""
 
 
 def preview_hivemind_app(theme: str) -> str:
-    """Real dark-mode HiveMind iPhone app UI framed inside a sleek iPhone mockup."""
+    """Real dark-mode HiveMind iPhone app UI framed inside a titanium iPhone 16 Pro bezel."""
     img = b64_img("hivemind-iphone-ui.jpg")
     t = THEMES[theme]
     amber, _ = t["accents"]["hive"]
     sky, _ = t["accents"]["ai"]
     emerald, _ = t["accents"]["world"]
-    stage_bg = "#0C1324" if theme == "dark" else "#F1F5F9"
+    stage_bg = "#0B1222" if theme == "dark" else "#F1F5F9"
     pill_bg = "#111B33" if theme == "dark" else "#FFFFFF"
+    bezel_stroke = "#475569" if theme == "dark" else "#334155"
     return f"""
-      <rect x="12" y="12" width="416" height="226" fill="{stage_bg}"/>
-      <!-- Left model router pills -->
-      <text x="30" y="50" font-family="{MONO}" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="{amber}">ONE IPHONE SCREEN</text>
-      <rect x="30" y="64" width="146" height="28" rx="8" fill="{pill_bg}" stroke="{amber}" stroke-opacity="0.5"/>
-      <circle cx="44" cy="78" r="3.5" fill="{amber}"/>
-      <text x="54" y="82" font-family="{SANS}" font-size="11.5" font-weight="700" fill="{t['ink']}">Apple Intelligence</text>
-
-      <rect x="30" y="100" width="146" height="28" rx="8" fill="{pill_bg}" stroke="{sky}" stroke-opacity="0.5"/>
-      <circle cx="44" cy="114" r="3.5" fill="{sky}"/>
-      <text x="54" y="118" font-family="{SANS}" font-size="11.5" font-weight="700" fill="{t['ink']}">Claude &amp; ChatGPT</text>
-
-      <rect x="30" y="136" width="146" height="28" rx="8" fill="{pill_bg}" stroke="{emerald}" stroke-opacity="0.5"/>
-      <circle cx="44" cy="150" r="3.5" fill="{emerald}"/>
-      <text x="54" y="154" font-family="{SANS}" font-size="11.5" font-weight="700" fill="{t['ink']}">100% On-Device</text>
-
-      <text x="30" y="190" font-family="{MONO}" font-size="9.5" fill="{t['muted']}">ZERO API MIDDLEMAN</text>
-
-      <!-- Right sleek iPhone bezel with real HiveMind dark UI -->
       <defs>
-        <clipPath id="hm_phone_{theme}"><rect x="206" y="24" width="198" height="214" rx="22"/></clipPath>
+        <clipPath id="hm_phone_{theme}"><rect x="206" y="24" width="198" height="216" rx="24"/></clipPath>
+        <radialGradient id="hm_glow_{theme}" cx="305" cy="130" r="120" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="{sky}" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="{sky}" stop-opacity="0"/>
+        </radialGradient>
       </defs>
-      <rect x="202" y="20" width="206" height="224" rx="26" fill="#090D16" stroke="{amber}" stroke-opacity="0.55" stroke-width="2"/>
+      <rect x="12" y="12" width="416" height="226" fill="{stage_bg}"/>
+      <rect x="12" y="12" width="416" height="226" fill="url(#hm_glow_{theme})"/>
+
+      <!-- Left model router pills -->
+      <text x="30" y="48" font-family="{MONO}" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="{amber}">ONE IPHONE SCREEN</text>
+      <rect x="30" y="62" width="148" height="28" rx="8" fill="{pill_bg}" stroke="{amber}" stroke-opacity="0.5"/>
+      <circle cx="44" cy="76" r="3.5" fill="{amber}"/>
+      <text x="54" y="80" font-family="{SANS}" font-size="11.5" font-weight="700" fill="{t['ink']}">Apple Intelligence</text>
+
+      <rect x="30" y="98" width="148" height="28" rx="8" fill="{pill_bg}" stroke="{sky}" stroke-opacity="0.5"/>
+      <circle cx="44" cy="112" r="3.5" fill="{sky}"/>
+      <text x="54" y="116" font-family="{SANS}" font-size="11.5" font-weight="700" fill="{t['ink']}">Claude &amp; ChatGPT</text>
+
+      <rect x="30" y="134" width="148" height="28" rx="8" fill="{pill_bg}" stroke="{emerald}" stroke-opacity="0.5"/>
+      <circle cx="44" cy="148" r="3.5" fill="{emerald}"/>
+      <text x="54" y="152" font-family="{SANS}" font-size="11.5" font-weight="700" fill="{t['ink']}">100% On-Device</text>
+
+      <text x="30" y="188" font-family="{MONO}" font-size="9.5" fill="{t['muted']}">ZERO API MIDDLEMAN</text>
+
+      <!-- Right titanium iPhone 16 Pro bezel + Dynamic Island -->
+      <rect x="200" y="18" width="210" height="228" rx="30" fill="#090D16" stroke="{bezel_stroke}" stroke-width="2.2"/>
+      <rect x="202.5" y="20.5" width="205" height="223" rx="28" stroke="{amber}" stroke-opacity="0.38" stroke-width="1"/>
       <g clip-path="url(#hm_phone_{theme})">
         <image x="206" y="24" width="198" height="226" preserveAspectRatio="xMidYMin slice" href="{img}"/>
+        <rect x="281" y="30" width="48" height="11" rx="5.5" fill="#090D16"/>
       </g>"""
 
 
-def preview_agent_builder() -> str:
-    """Adorable 5-stage hatching creature evolution art."""
+def preview_agent_builder(theme: str) -> str:
+    """5-stage hatching creature evolution art inside a soft studio showcase frame."""
     img = b64_img("agent-builder-creatures.jpg")
+    stage_bg = "#130F26" if theme == "dark" else "#F3EEFF"
     return f"""
-      <rect x="12" y="12" width="416" height="226" fill="#FAF7FF"/>
-      <image x="12" y="12" width="416" height="226" preserveAspectRatio="xMidYMid meet" href="{img}"/>
-      <rect x="22" y="20" width="118" height="20" rx="6" fill="#1E1B4B" fill-opacity="0.88" stroke="#A78BFA" stroke-opacity="0.65"/>
-      <text x="81" y="33" text-anchor="middle" font-family="{MONO}" font-size="9" font-weight="700" letter-spacing="0.8" fill="#E9D5FF">HATCH &amp; EVOLVE</text>"""
+      <defs>
+        <clipPath id="ab_art_{theme}"><rect x="24" y="24" width="392" height="202" rx="12"/></clipPath>
+      </defs>
+      <rect x="12" y="12" width="416" height="226" fill="{stage_bg}"/>
+      <rect x="23" y="23" width="394" height="204" rx="13" fill="#FAF7FF" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1.2"/>
+      <g clip-path="url(#ab_art_{theme})">
+        <image x="28" y="34" width="384" height="186" preserveAspectRatio="xMidYMid meet" href="{img}"/>
+      </g>
+      <rect x="32" y="32" width="114" height="20" rx="6" fill="#1E1B4B" fill-opacity="0.90" stroke="#A78BFA" stroke-opacity="0.65"/>
+      <text x="89" y="45" text-anchor="middle" font-family="{MONO}" font-size="9" font-weight="700" letter-spacing="0.8" fill="#E9D5FF">HATCH &amp; EVOLVE</text>
+      <rect x="332" y="32" width="76" height="20" rx="6" fill="#1E1B4B" fill-opacity="0.84" stroke="#C4B5FD" stroke-opacity="0.5"/>
+      <text x="370" y="45" text-anchor="middle" font-family="{MONO}" font-size="8.5" font-weight="700" fill="#DDD6FE">5 STAGES</text>"""
 
 
 def preview_auto_ai_gen(theme: str) -> str:
-    """Crisp macOS terminal & autonomous multi-model PR pipeline visual."""
+    """Crisp macOS terminal with animated cursor & autonomous multi-model PR pipeline."""
     t = THEMES[theme]
     sky, _ = t["accents"]["ai"]
     emerald, _ = t["accents"]["world"]
@@ -440,17 +543,28 @@ def preview_auto_ai_gen(theme: str) -> str:
       <text x="26" y="64" font-family="{MONO}" font-size="11" fill="{sky}">[plan]</text>
       <text x="86" y="64" font-family="{MONO}" font-size="11" fill="#E2E8F0">Scoped task → 3 atomic file edits</text>
 
-      <text x="26" y="90" font-family="{MONO}" font-size="11" fill="{violet}">[write]</text>
-      <text x="86" y="90" font-family="{MONO}" font-size="11" fill="#E2E8F0">Claude branch patch (+142 / -28)</text>
+      <text x="26" y="88" font-family="{MONO}" font-size="11" fill="{violet}">[write]</text>
+      <text x="86" y="88" font-family="{MONO}" font-size="11" fill="#E2E8F0">Claude branch patch (+142 / -28)</text>
 
-      <text x="26" y="116" font-family="{MONO}" font-size="11" fill="{amber}">[review]</text>
-      <text x="86" y="116" font-family="{MONO}" font-size="11" fill="#E2E8F0">Cross-model audit (OpenAI) · 0 P1</text>
+      <text x="26" y="112" font-family="{MONO}" font-size="11" fill="{amber}">[review]</text>
+      <text x="86" y="112" font-family="{MONO}" font-size="11" fill="#E2E8F0">Cross-model audit (OpenAI) · 0 P1</text>
 
-      <text x="26" y="142" font-family="{MONO}" font-size="11" fill="{emerald}">[tests]</text>
-      <text x="86" y="142" font-family="{MONO}" font-size="11" fill="#34D399">42 / 42 unit &amp; E2E checks passed</text>
+      <text x="26" y="136" font-family="{MONO}" font-size="11" fill="{emerald}">[tests]</text>
+      <text x="86" y="136" font-family="{MONO}" font-size="11" fill="#34D399">42 / 42 unit &amp; E2E checks passed</text>
 
-      <rect x="26" y="164" width="388" height="36" rx="8" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.5"/>
-      <text x="40" y="186" font-family="{MONO}" font-size="11.5" font-weight="700" fill="#34D399">✓ PR #48 opened &amp; verified — ready to merge</text>"""
+      <rect x="26" y="154" width="388" height="34" rx="8" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.5"/>
+      <text x="40" y="175" font-family="{MONO}" font-size="11.5" font-weight="700" fill="#34D399">✓ PR #48 opened &amp; verified</text>
+      <rect class="blink_cur" x="242" y="164" width="7" height="14" rx="1.5" fill="#34D399"/>
+
+      <!-- Pipeline status strip -->
+      <rect x="26" y="198" width="90" height="22" rx="6" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.4"/>
+      <text x="71" y="212" text-anchor="middle" font-family="{MONO}" font-size="9" font-weight="700" fill="#7DD3FC">PLAN ✓</text>
+      <rect x="125" y="198" width="90" height="22" rx="6" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.4"/>
+      <text x="170" y="212" text-anchor="middle" font-family="{MONO}" font-size="9" font-weight="700" fill="#C4B5FD">WRITE ✓</text>
+      <rect x="224" y="198" width="90" height="22" rx="6" fill="#F59E0B" fill-opacity="0.12" stroke="#F59E0B" stroke-opacity="0.4"/>
+      <text x="269" y="212" text-anchor="middle" font-family="{MONO}" font-size="9" font-weight="700" fill="#FBBF24">AUDIT ✓</text>
+      <rect x="323" y="198" width="91" height="22" rx="6" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.5"/>
+      <text x="368" y="212" text-anchor="middle" font-family="{MONO}" font-size="9" font-weight="700" fill="#34D399">MERGE ✓</text>"""
 
 
 def preview_hive_design(theme: str) -> str:
@@ -517,7 +631,7 @@ def preview_hive_kit(theme: str) -> str:
 
 
 # ---------------------------------------------------------------------------
-# 3. ARCHITECTURE DIAGRAM — INCLUDING EUGENEICKS (920 x 390)
+# 3. ARCHITECTURE DIAGRAM — ANIMATED FLOW CONNECTORS (920 x 390)
 # ---------------------------------------------------------------------------
 def build_architecture(theme: str) -> str:
     t = THEMES[theme]
@@ -550,6 +664,13 @@ def build_architecture(theme: str) -> str:
     </g>"""
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none">
+  <style>
+    @keyframes archflow_{uid} {{
+      from {{ stroke-dashoffset: 28; }}
+      to {{ stroke-dashoffset: 0; }}
+    }}
+    .archflow_{uid} {{ animation: archflow_{uid} 2.4s linear infinite; }}
+  </style>
 {base_defs(uid, w, h, 20, theme, amber, sky, 460, 195)}
   <defs>
     <marker id="arr_amber_{theme}" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
@@ -573,8 +694,8 @@ def build_architecture(theme: str) -> str:
     {node(42, 68, 388, 66, amber, "HiveTempo Studio", "Native iPhone social publishing & AI coach", "IOS APP")}
     {node(42, 146, 388, 66, amber, "HiveMind", "iPhone web app + Shortcut for Apple, Claude & ChatGPT", "FREE WEB")}
 
-    <path d="M 134 272 L 134 218" stroke="{amber}" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_amber_{theme})"/>
-    <path d="M 336 272 L 336 218" stroke="{amber}" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_amber_{theme})"/>
+    <path class="archflow_{uid}" d="M 134 272 L 134 218" stroke="{amber}" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_amber_{theme})"/>
+    <path class="archflow_{uid}" d="M 336 272 L 336 218" stroke="{amber}" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_amber_{theme})"/>
     <rect x="172" y="232" width="128" height="20" rx="10" fill="{t['bg0']}" stroke="{amber}" stroke-opacity="0.45"/>
     <text x="236" y="245" text-anchor="middle" font-family="{MONO}" font-size="9" font-weight="700" letter-spacing="0.8" fill="{amber}">POWERS ALL APPS</text>
 
@@ -599,8 +720,8 @@ def build_architecture(theme: str) -> str:
     {node(623, 264, 122, 82, sky, "Local Trainer", "Apple MLX")}
     {node(756, 264, 122, 82, sky, "Weekly Check", "Mac audit")}
 
-    <path d="M 684 218 L 684 178" stroke="{sky}" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_sky_{theme})"/>
-    <path d="M 472 292 C 458 292, 460 179, 452 179" stroke="{sky}" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_sky_{theme})"/>
+    <path class="archflow_{uid}" d="M 684 218 L 684 178" stroke="{sky}" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_sky_{theme})"/>
+    <path class="archflow_{uid}" d="M 472 292 C 458 292, 460 179, 452 179" stroke="{sky}" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_sky_{theme})"/>
     <rect x="598" y="185" width="172" height="20" rx="10" fill="{t['bg0']}" stroke="{sky}" stroke-opacity="0.45"/>
     <text x="684" y="198" text-anchor="middle" font-family="{MONO}" font-size="9" font-weight="700" letter-spacing="0.8" fill="{sky}">BUILDS, TESTS &amp; AUDITS</text>
   </g>
@@ -882,56 +1003,62 @@ def main() -> None:
     for theme in ("dark", "light"):
         t = THEMES[theme]
         write_svg(f"profile-{theme}.svg", build_profile_hero(theme))
+        write_svg(f"metrics-{theme}.svg", build_metrics_strip(theme))
         write_svg(f"architecture-{theme}.svg", build_architecture(theme))
         write_svg(f"dividers/rule-{theme}.svg", build_divider(theme))
+
+        blink_css = (
+            "@keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } } "
+            ".blink_cur { animation: blink 1.1s steps(1, end) infinite; }"
+        )
 
         # Featured Cards (all uniform 440x430) — top 6 showcase Noah's best work!
         cards = [
             (
                 "world-simulator", "world", "LIVE 3D WORLD · RUST / WASM", "World Simulator",
                 "Zoom continuously from a 63 µm human", "cell to Planet Earth and the solar system.",
-                "Play in Browser", "Play Live ↗", preview_world_simulator(), True,
+                "Play in Browser", "Play Live ↗", preview_world_simulator(), False, "",
             ),
             (
                 "eugeneicks", "arcade", "LIVE ARCADE GAME · IOS & WEB", "EUGENEICKS",
                 "Comedic urgent-care wave-survival game", "for iPhone, iPad, and the web.",
-                "TypeScript · Phaser", "Play Live ↗", preview_eugeneicks(), False,
+                "TypeScript · Phaser", "Play Live ↗", preview_eugeneicks(), True, "",
             ),
             (
                 "hivetempo-site", "hive", "NATIVE IOS STUDIO", "HiveTempo Studio",
                 "One iPhone studio to plan, coach, and", "publish every social channel you run.",
-                "SwiftUI · iOS", "Visit Site ↗", preview_hivetempo_ios(theme), False,
+                "SwiftUI · iOS", "Visit Site ↗", preview_hivetempo_ios(theme), False, "",
             ),
             (
                 "hivemind-app", "hive", "IPHONE WEB APP · FREE", "HiveMind",
                 "Ask Apple Intelligence, Claude, and", "ChatGPT from one private iPhone screen.",
-                "Safari + Shortcut", "Try Live ↗", preview_hivemind_app(theme), False,
+                "Safari + Shortcut", "Try Live ↗", preview_hivemind_app(theme), False, "",
             ),
             (
                 "agent-builder", "web", "FREE WEB APP · NO CODE", "Agent Builder",
                 "Hatch and evolve your own friendly AI", "companion for ChatGPT in ~10 minutes.",
-                "Cloudflare Workers", "Try Live ↗", preview_agent_builder(), False,
+                "Cloudflare Workers", "Try Live ↗", preview_agent_builder(theme), False, "",
             ),
             (
                 "auto-ai-gen", "ai", "MULTI-MODEL CONTROL PLANE", "Auto AI Gen",
                 "Autonomous AI engineering loop that", "plans, writes, cross-reviews & ships PRs.",
-                "Python · Multi-Model", "View Repo ↗", preview_auto_ai_gen(theme), False,
+                "Python · Multi-Model", "View Repo ↗", preview_auto_ai_gen(theme), False, blink_css,
             ),
             (
                 "hive-design", "hive", "APPLE DESIGN SYSTEM", "HiveDesign",
                 "The shared colors, typography, and", "menus powering all Hive Apple apps.",
-                "SwiftUI · iOS & Mac", "Explore ↗", preview_hive_design(theme), False,
+                "SwiftUI · iOS & Mac", "Explore ↗", preview_hive_design(theme), False, "",
             ),
             (
                 "hive-kit", "hive", "SHARED APP ENGINE", "HiveKit",
                 "The behind-the-scenes sync and", "sign-in engine shared by Hive apps.",
-                "Swift Package", "Explore ↗", preview_hive_kit(theme), False,
+                "Swift Package", "Explore ↗", preview_hive_kit(theme), False, "",
             ),
         ]
-        for slug, dom, eye, title, l1, l2, pill, cta, prev, use_fade in cards:
+        for slug, dom, eye, title, l1, l2, pill, cta, prev, use_fade, css in cards:
             write_svg(
                 f"cards/{slug}-{theme}.svg",
-                build_card_shell(f"card_{slug}_{theme}", theme, dom, eye, title, l1, l2, pill, cta, prev, use_fade),
+                build_card_shell(f"card_{slug}_{theme}", theme, dom, eye, title, l1, l2, pill, cta, prev, use_fade, css),
             )
 
         # Mini Cards (balanced 2x2 grid: HiveDesign, HiveKit, Local Trainer, Weekly Cleanup)

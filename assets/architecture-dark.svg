@@ -1,4 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="390" viewBox="0 0 920 390" fill="none">
+  <style>
+    @keyframes archflow_arch_dark {
+      from { stroke-dashoffset: 28; }
+      to { stroke-dashoffset: 0; }
+    }
+    .archflow_arch_dark { animation: archflow_arch_dark 2.4s linear infinite; }
+  </style>
 
   <defs>
     <linearGradient id="bg_arch_dark" x1="0" y1="0" x2="920" y2="390" gradientUnits="userSpaceOnUse">
@@ -62,8 +69,8 @@
       <rect x="353" y="158" width="65" height="18" rx="5" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-opacity="0.38"/><text x="385" y="170" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="700" fill="#F59E0B">FREE WEB</text>
     </g>
 
-    <path d="M 134 272 L 134 218" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_amber_dark)"/>
-    <path d="M 336 272 L 336 218" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_amber_dark)"/>
+    <path class="archflow_arch_dark" d="M 134 272 L 134 218" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_amber_dark)"/>
+    <path class="archflow_arch_dark" d="M 336 272 L 336 218" stroke="#F59E0B" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_amber_dark)"/>
     <rect x="172" y="232" width="128" height="20" rx="10" fill="#070B14" stroke="#F59E0B" stroke-opacity="0.45"/>
     <text x="236" y="245" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="0.8" fill="#F59E0B">POWERS ALL APPS</text>
 
@@ -144,8 +151,8 @@
       
     </g>
 
-    <path d="M 684 218 L 684 178" stroke="#38BDF8" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_sky_dark)"/>
-    <path d="M 472 292 C 458 292, 460 179, 452 179" stroke="#38BDF8" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_sky_dark)"/>
+    <path class="archflow_arch_dark" d="M 684 218 L 684 178" stroke="#38BDF8" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_sky_dark)"/>
+    <path class="archflow_arch_dark" d="M 472 292 C 458 292, 460 179, 452 179" stroke="#38BDF8" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_sky_dark)"/>
     <rect x="598" y="185" width="172" height="20" rx="10" fill="#070B14" stroke="#38BDF8" stroke-opacity="0.45"/>
     <text x="684" y="198" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="0.8" fill="#38BDF8">BUILDS, TESTS &amp; AUDITS</text>
   </g>
