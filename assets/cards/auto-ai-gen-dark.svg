@@ -1,42 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="220" viewBox="0 0 580 220" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="430" viewBox="0 0 440 430" fill="none">
+
   <defs>
-    <linearGradient id="bg_card_dark_ai-systems_11263" x1="0" y1="0" x2="580" y2="220" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#090D16"/>
-      <stop offset="100%" stop-color="#111827"/>
+    <linearGradient id="bg_card_auto-ai-gen_dark" x1="0" y1="0" x2="440" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0D1526"/>
     </linearGradient>
-    <radialGradient id="glow_card_dark_ai-systems_11263" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(488 102) rotate(90) scale(130 160)">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+    <radialGradient id="glow_card_auto-ai-gen_dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(360 320) rotate(90) scale(408 184)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
     </radialGradient>
-    <clipPath id="clip_card_dark_ai-systems_11263">
-      <rect x="0.5" y="0.5" width="579" height="219" rx="16"/>
+    <radialGradient id="glow2_card_auto-ai-gen_dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(79 51) rotate(90) scale(301 132)">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topedge_card_auto-ai-gen_dark" x1="0" y1="0" x2="440" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#7DD3FC" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots_card_auto-ai-gen_dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#FFFFFF" fill-opacity="0.065"/>
+    </pattern>
+    <clipPath id="clip_card_auto-ai-gen_dark">
+      <rect x="0.5" y="0.5" width="439" height="429" rx="18"/>
     </clipPath>
   </defs>
-  <g clip-path="url(#clip_card_dark_ai-systems_11263)">
-    <rect width="580" height="220" fill="url(#bg_card_dark_ai-systems_11263)"/>
-    <rect width="580" height="220" fill="url(#glow_card_dark_ai-systems_11263)"/>
-    <rect x="0" y="0" width="580" height="4" fill="#38BDF8"/>
-    <circle cx="34" cy="36" r="4" fill="#38BDF8"/>
-    <text x="46" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.6" fill="#38BDF8">CONTROL PLANE · PYTHON</text>
-    <text x="30" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.5" fill="#F8FAFC">Auto AI Gen</text>
-    <text x="30" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#CBD5E1">Durable control plane for autonomous</text>
-    <text x="30" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#CBD5E1">multi-model AI engineering workflows.</text>
-    <rect x="30" y="164" width="213" height="28" rx="7" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.40"/>
-    <text x="42" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#38BDF8">Python · OpenAI · Anthropic</text>
-    <text x="550" y="182" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">View Repo →</text>
-    
-  <g transform="translate(488,102) scale(0.7)" opacity="0.96">
-    <line x1="-60" y1="-28" x2="0" y2="0" stroke="#38BDF8" stroke-width="2.2"/>
-    <line x1="-60" y1="28" x2="0" y2="0" stroke="#818CF8" stroke-width="2.2"/>
-    <line x1="0" y1="0" x2="60" y2="-20" stroke="#38BDF8" stroke-width="2.2"/>
-    <line x1="0" y1="0" x2="60" y2="20" stroke="#818CF8" stroke-width="2.2"/>
-    <circle cx="-60" cy="-28" r="9" fill="#090D16" stroke="#38BDF8" stroke-width="2.2"/>
-    <circle cx="-60" cy="28" r="9" fill="#090D16" stroke="#818CF8" stroke-width="2.2"/>
-    <circle cx="0" cy="0" r="15" fill="#38BDF8" fill-opacity="0.24" stroke="#38BDF8" stroke-width="2.4"/>
-    <circle cx="0" cy="0" r="5" fill="#38BDF8"/>
-    <circle cx="60" cy="-20" r="8" fill="#090D16" stroke="#38BDF8" stroke-width="2.2"/>
-    <circle cx="60" cy="20" r="8" fill="#090D16" stroke="#818CF8" stroke-width="2.2"/>
+  <defs>
+    <linearGradient id="fade_card_auto-ai-gen_dark" x1="0" y1="186" x2="0" y2="246" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A101E" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0A101E" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="vp_card_auto-ai-gen_dark">
+      <rect x="12" y="12" width="416" height="226" rx="12"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip_card_auto-ai-gen_dark)">
+    <rect width="440" height="430" fill="url(#bg_card_auto-ai-gen_dark)"/>
+    <rect width="440" height="430" fill="url(#glow_card_auto-ai-gen_dark)"/>
+    <rect x="0" y="0" width="440" height="2.5" fill="url(#topedge_card_auto-ai-gen_dark)"/>
+
+    <!-- Top Showcase Viewport (inset glass frame) -->
+    <g clip-path="url(#vp_card_auto-ai-gen_dark)">
+      <rect x="12" y="12" width="416" height="226" fill="#0B1222"/><rect x="34" y="96" width="76" height="44" rx="10" fill="#111B33" stroke="#38BDF8" stroke-opacity="0.6"/><text x="72" y="122" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#38BDF8">PLAN</text><line x1="110" y1="118" x2="130" y2="118" stroke="#38BDF8" stroke-width="1.6"/><rect x="130" y="96" width="76" height="44" rx="10" fill="#111B33" stroke="#38BDF8" stroke-opacity="0.6"/><text x="168" y="122" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#38BDF8">WRITE</text><line x1="206" y1="118" x2="226" y2="118" stroke="#38BDF8" stroke-width="1.6"/><rect x="226" y="96" width="76" height="44" rx="10" fill="#111B33" stroke="#10B981" stroke-opacity="0.6"/><text x="264" y="122" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#10B981">REVIEW</text><line x1="302" y1="118" x2="322" y2="118" stroke="#10B981" stroke-width="1.6"/><rect x="322" y="96" width="76" height="44" rx="10" fill="#111B33" stroke="#10B981" stroke-opacity="0.6"/><text x="360" y="122" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#10B981">SHIP</text>
+      <rect x="12" y="186" width="416" height="52" fill="url(#fade_card_auto-ai-gen_dark)"/>
+    </g>
+    <rect x="12.5" y="12.5" width="415" height="225" rx="12" stroke="#FFFFFF" stroke-opacity="0.11"/>
+
+    <!-- Card Body -->
+    <g>
+      <circle cx="28" cy="264" r="3.5" fill="#38BDF8"/>
+      <text x="39" y="268" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.3" fill="#38BDF8">CONTROL PLANE · PYTHON</text>
+
+      <text x="24" y="302" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.6" fill="#F8FAFC">Auto AI Gen</text>
+
+      <text x="24" y="330" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#CBD5E1">Durable control plane for autonomous</text>
+      <text x="24" y="351" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#CBD5E1">multi-model AI engineering workflows.</text>
+
+      <!-- Footer row -->
+      <rect x="24" y="376" width="186" height="30" rx="8" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.38"/>
+      <text x="37" y="395" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#38BDF8">Python · Multi-Model</text>
+
+      <rect x="306" y="376" width="110" height="30" rx="8" fill="#F8FAFC" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.18"/>
+      <text x="361" y="395" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">View Repo ↗</text>
+    </g>
   </g>
-  </g>
-  <rect x="0.5" y="0.5" width="579" height="219" rx="16" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <rect x="0.5" y="0.5" width="439" height="429" rx="18" stroke="#FFFFFF" stroke-opacity="0.11"/>
 </svg>

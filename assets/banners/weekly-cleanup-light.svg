@@ -1,39 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="256" viewBox="0 0 920 256" fill="none">
+
   <defs>
-    <linearGradient id="bg_light_ai-systems_900x250_20731" x1="0" y1="0" x2="900" y2="250" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FAFAF9"/>
-      <stop offset="100%" stop-color="#EEF2F6"/>
+    <linearGradient id="bg_ban_weekly-cleanup_light" x1="0" y1="0" x2="920" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F4F7FB"/>
     </linearGradient>
-    <radialGradient id="glow1_light_ai-systems_900x250_20731" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(755 125) rotate(90) scale(220 320)">
-      <stop offset="0%" stop-color="#0369A1" stop-opacity="0.14"/>
+    <radialGradient id="glow_ban_weekly-cleanup_light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(740 128) rotate(90) scale(243 386)">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2_ban_weekly-cleanup_light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(165 30) rotate(90) scale(179 276)">
+      <stop offset="0%" stop-color="#0369A1" stop-opacity="0.07"/>
       <stop offset="100%" stop-color="#0369A1" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid_light_ai-systems_900x250_20731" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#0F172A" stroke-opacity="0.042" stroke-width="1"/>
+    <linearGradient id="topedge_ban_weekly-cleanup_light" x1="0" y1="0" x2="920" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#0284C7" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#0369A1" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#0369A1" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots_ban_weekly-cleanup_light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#0F172A" fill-opacity="0.055"/>
     </pattern>
-    <clipPath id="clip_light_ai-systems_900x250_20731">
-      <rect x="0.5" y="0.5" width="899" height="249" rx="18"/>
+    <clipPath id="clip_ban_weekly-cleanup_light">
+      <rect x="0.5" y="0.5" width="919" height="255" rx="20"/>
     </clipPath>
   </defs>
-  <g clip-path="url(#clip_light_ai-systems_900x250_20731)">
-    <rect width="900" height="250" fill="url(#bg_light_ai-systems_900x250_20731)"/>
-    <rect width="900" height="250" fill="url(#grid_light_ai-systems_900x250_20731)"/>
-    <rect width="900" height="250" fill="url(#glow1_light_ai-systems_900x250_20731)"/>
-    <rect x="0" y="0" width="6" height="250" fill="#0369A1"/>
-    
-    <text x="52" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.0" fill="#0369A1">MAC HEALTH CHECK-UP</text>
-    <text x="52" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8" fill="#0F172A">Weekly Cleanup</text>
-    <text x="52" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#334155"><tspan x="52" dy="0">A 1-minute weekly check-up that keeps your</tspan><tspan x="52" dy="25">Mac backed up and clutter-free</tspan></text>
-  <rect x="52" y="198" width="278" height="30" rx="8" fill="#0369A1" fill-opacity="0.16" stroke="#0369A1" stroke-opacity="0.50"/>
-  <text x="67" y="217" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.6" fill="#0369A1">Backups · Security · Disk Space</text>
-  <g transform="translate(755,125)" opacity="0.96">
-    <rect x="-96" y="-62" width="192" height="124" rx="14" fill="#FFFFFF" fill-opacity="0.92" stroke="#0F172A" stroke-opacity="0.16"/>
-    <line x1="-96" y1="-38" x2="96" y2="-38" stroke="#0F172A" stroke-opacity="0.10"/>
-    <text x="0" y="-46" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#64748B">WEEKLY MAC CHECK</text>
-    <circle cx="-68" cy="-20" r="5.5" fill="#10B981"/><text x="-52" y="-16" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#0F172A">BACKUPS</text><text x="76" y="-16" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#10B981">OK</text>
-<circle cx="-68" cy="8" r="5.5" fill="#0369A1"/><text x="-52" y="12" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#0F172A">SECURITY</text><text x="76" y="12" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#0369A1">OK</text>
-<circle cx="-68" cy="36" r="5.5" fill="#4F46E5"/><text x="-52" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#0F172A">STORAGE</text><text x="76" y="40" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#4F46E5">OK</text>
+  <g clip-path="url(#clip_ban_weekly-cleanup_light)">
+    <rect width="920" height="256" fill="url(#bg_ban_weekly-cleanup_light)"/>
+    <rect width="920" height="256" fill="url(#dots_ban_weekly-cleanup_light)"/>
+    <rect width="920" height="256" fill="url(#glow_ban_weekly-cleanup_light)"/>
+    <rect x="0" y="0" width="920" height="2.5" fill="url(#topedge_ban_weekly-cleanup_light)"/>
+
+    <!-- Left Copy -->
+    <circle cx="52" cy="48" r="4" fill="#0284C7"/>
+    <text x="65" y="52" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#0284C7">MAC HEALTH CHECK-UP</text>
+
+    <text x="48" y="112" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1.2" fill="#0F172A">Weekly Cleanup</text>
+
+    <text x="48" y="148" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#334155">A 1-minute weekly check-up that keeps your Mac backed up and clutter-free</text>
+
+    <rect x="48" y="186" width="270" height="32" rx="9" fill="#0284C7" fill-opacity="0.10" stroke="#0284C7" stroke-opacity="0.30"/>
+    <text x="65" y="206" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#0284C7">Backups · Security · Disk Space</text>
+
+    <!-- Right Domain Showcase Frame -->
+    <g transform="translate(652, 34)">
+      <rect x="0" y="0" width="224" height="188" rx="16" fill="#FFFFFF" fill-opacity="0.94" stroke="#0284C7" stroke-opacity="0.34"/>
+      
+      <g transform="translate(22, 24)">
+        <rect x="0" y="0" width="180" height="32" rx="8" fill="#FFFFFF" stroke="#10B981" stroke-opacity="0.45"/>
+        <text x="14" y="20" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#0F172A">BACKUPS</text>
+        <text x="166" y="20" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="800" fill="#10B981">PASS</text>
+        <rect x="0" y="42" width="180" height="32" rx="8" fill="#FFFFFF" stroke="#10B981" stroke-opacity="0.45"/>
+        <text x="14" y="62" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#0F172A">SECRETS</text>
+        <text x="166" y="62" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="800" fill="#10B981">PASS</text>
+        <rect x="0" y="84" width="180" height="32" rx="8" fill="#FFFFFF" stroke="#0284C7" stroke-opacity="0.45"/>
+        <text x="14" y="104" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#0F172A">STORAGE</text>
+        <text x="166" y="104" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="800" fill="#0284C7">CLEAN</text>
+      </g>
+      <text x="112" y="166" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#64748B">1-MINUTE MAC AUDIT</text>
+    </g>
   </g>
-  </g>
-  <rect x="0.5" y="0.5" width="899" height="249" rx="18" stroke="#0F172A" stroke-opacity="0.14"/>
+  <rect x="0.5" y="0.5" width="919" height="255" rx="20" stroke="#0F172A" stroke-opacity="0.10"/>
 </svg>

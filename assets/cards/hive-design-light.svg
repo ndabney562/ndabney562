@@ -1,34 +1,99 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="210" viewBox="0 0 440 210" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="430" viewBox="0 0 440 430" fill="none">
+
   <defs>
-    <linearGradient id="bg_card_light_hive_27726" x1="0" y1="0" x2="440" y2="210" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FAFAF9"/>
-      <stop offset="100%" stop-color="#EEF2F6"/>
+    <linearGradient id="bg_card_hive-design_light" x1="0" y1="0" x2="440" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F4F7FB"/>
     </linearGradient>
-    <radialGradient id="glow_card_light_hive_27726" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(376 86) rotate(90) scale(110 130)">
-      <stop offset="0%" stop-color="#B45309" stop-opacity="0.14"/>
+    <radialGradient id="glow_card_hive-design_light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(360 320) rotate(90) scale(408 184)">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2_card_hive-design_light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(79 51) rotate(90) scale(301 132)">
+      <stop offset="0%" stop-color="#B45309" stop-opacity="0.07"/>
       <stop offset="100%" stop-color="#B45309" stop-opacity="0"/>
     </radialGradient>
-    <clipPath id="clip_card_light_hive_27726">
-      <rect x="0.5" y="0.5" width="439" height="209" rx="16"/>
+    <linearGradient id="topedge_card_hive-design_light" x1="0" y1="0" x2="440" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#D97706" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#B45309" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#B45309" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots_card_hive-design_light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#0F172A" fill-opacity="0.055"/>
+    </pattern>
+    <clipPath id="clip_card_hive-design_light">
+      <rect x="0.5" y="0.5" width="439" height="429" rx="18"/>
     </clipPath>
   </defs>
-  <g clip-path="url(#clip_card_light_hive_27726)">
-    <rect width="440" height="210" fill="url(#bg_card_light_hive_27726)"/>
-    <rect width="440" height="210" fill="url(#glow_card_light_hive_27726)"/>
-    <rect x="0" y="0" width="440" height="4" fill="#B45309"/>
-    <circle cx="28" cy="34" r="4" fill="#B45309"/>
-    <text x="40" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.3" fill="#B45309">APPLE DESIGN SYSTEM</text>
-    <text x="24" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.4" fill="#0F172A">HiveDesign</text>
-    <text x="24" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#334155">The shared colors, typography, and</text>
-    <text x="24" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#334155">menus powering all Hive Apple apps.</text>
-    <rect x="24" y="156" width="140" height="28" rx="7" fill="#B45309" fill-opacity="0.15" stroke="#B45309" stroke-opacity="0.45"/>
-    <text x="36" y="174" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#B45309">iPhone &amp; Mac</text>
-    <text x="416" y="174" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Explore →</text>
-    
-  <g transform="translate(376,86) scale(0.56)" opacity="0.96">
-    <polygon points="0,-44 38,-22 38,22 0,44 -38,22 -38,-22" fill="#B45309" fill-opacity="0.12" stroke="#B45309" stroke-width="2.2"/>
-    <circle cx="0" cy="0" r="6" fill="#B45309"/>
+  <defs>
+    <linearGradient id="fade_card_hive-design_light" x1="0" y1="186" x2="0" y2="246" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F9FBFD" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#F9FBFD" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="vp_card_hive-design_light">
+      <rect x="12" y="12" width="416" height="226" rx="12"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip_card_hive-design_light)">
+    <rect width="440" height="430" fill="url(#bg_card_hive-design_light)"/>
+    <rect width="440" height="430" fill="url(#glow_card_hive-design_light)"/>
+    <rect x="0" y="0" width="440" height="2.5" fill="url(#topedge_card_hive-design_light)"/>
+
+    <!-- Top Showcase Viewport (inset glass frame) -->
+    <g clip-path="url(#vp_card_hive-design_light)">
+      
+      <rect x="12" y="12" width="416" height="226" fill="#F1F5F9"/>
+      <!-- Typography specimen tile -->
+      <rect x="26" y="26" width="184" height="114" rx="12" fill="#FFFFFF" stroke="#0F172A" stroke-opacity="0.12"/>
+      <text x="42" y="48" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.1" fill="#D97706">TYPOGRAPHY · LOOK A</text>
+      <text x="42" y="96" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2" fill="#0F172A">Aa</text>
+      <text x="108" y="76" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Avenir Next</text>
+      <text x="108" y="94" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">Dynamic Type</text>
+      <text x="42" y="124" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#64748B">iOS · macOS · Dark &amp; Light</text>
+
+      <!-- Color token swatches -->
+      <rect x="222" y="26" width="192" height="114" rx="12" fill="#FFFFFF" stroke="#0F172A" stroke-opacity="0.12"/>
+      <text x="236" y="48" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.1" fill="#64748B">SEMANTIC TOKENS</text>
+      <rect x="236" y="60" width="36" height="36" rx="8" fill="#D97706"/>
+      <rect x="280" y="60" width="36" height="36" rx="8" fill="#7C3AED"/>
+      <rect x="324" y="60" width="36" height="36" rx="8" fill="#059669"/>
+      <rect x="368" y="60" width="36" height="36" rx="8" fill="#0284C7"/>
+      <text x="254" y="114" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#64748B">HIVE</text>
+      <text x="298" y="114" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#64748B">TILE</text>
+      <text x="342" y="114" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#64748B">OK</text>
+      <text x="386" y="114" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" fill="#64748B">SYNC</text>
+
+      <!-- Bottom component bar -->
+      <rect x="26" y="152" width="388" height="58" rx="12" fill="#FFFFFF" stroke="#0F172A" stroke-opacity="0.12"/>
+      <rect x="40" y="167" width="94" height="28" rx="8" fill="#D97706"/>
+      <text x="87" y="185" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#090D16">Primary CTA</text>
+      <rect x="146" y="167" width="100" height="28" rx="8" fill="#7C3AED" fill-opacity="0.18" stroke="#7C3AED" stroke-opacity="0.6"/>
+      <text x="196" y="185" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#7C3AED">Slide Tile</text>
+      <rect x="258" y="167" width="142" height="28" rx="14" fill="#FFFFFF" stroke="#0F172A" stroke-opacity="0.15"/>
+      <circle cx="274" cy="181" r="5" fill="#059669"/>
+      <text x="288" y="185" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#334155">WCAG AA Verified</text>
+      <rect x="12" y="186" width="416" height="52" fill="url(#fade_card_hive-design_light)"/>
+    </g>
+    <rect x="12.5" y="12.5" width="415" height="225" rx="12" stroke="#0F172A" stroke-opacity="0.10"/>
+
+    <!-- Card Body -->
+    <g>
+      <circle cx="28" cy="264" r="3.5" fill="#D97706"/>
+      <text x="39" y="268" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.3" fill="#D97706">APPLE DESIGN SYSTEM</text>
+
+      <text x="24" y="302" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.6" fill="#0F172A">HiveDesign</text>
+
+      <text x="24" y="330" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#334155">The shared colors, typography, and</text>
+      <text x="24" y="351" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#334155">menus powering all Hive Apple apps.</text>
+
+      <!-- Footer row -->
+      <rect x="24" y="376" width="122" height="30" rx="8" fill="#D97706" fill-opacity="0.10" stroke="#D97706" stroke-opacity="0.30"/>
+      <text x="37" y="395" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#D97706">iPhone &amp; Mac</text>
+
+      <rect x="306" y="376" width="110" height="30" rx="8" fill="#0F172A" fill-opacity="0.05" stroke="#0F172A" stroke-opacity="0.14"/>
+      <text x="361" y="395" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Explore ↗</text>
+    </g>
   </g>
-  </g>
-  <rect x="0.5" y="0.5" width="439" height="209" rx="16" stroke="#0F172A" stroke-opacity="0.14"/>
+  <rect x="0.5" y="0.5" width="439" height="429" rx="18" stroke="#0F172A" stroke-opacity="0.10"/>
 </svg>

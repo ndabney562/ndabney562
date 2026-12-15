@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="278" viewBox="0 0 920 278" fill="none">
+
+  <defs>
+    <linearGradient id="bg_wf_hivetempo-site_light" x1="0" y1="0" x2="920" y2="278" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F4F7FB"/>
+    </linearGradient>
+    <radialGradient id="glow_wf_hivetempo-site_light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(740 140) rotate(90) scale(264 386)">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2_wf_hivetempo-site_light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(165 33) rotate(90) scale(194 276)">
+      <stop offset="0%" stop-color="#B45309" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#B45309" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topedge_wf_hivetempo-site_light" x1="0" y1="0" x2="920" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#D97706" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#B45309" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#B45309" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots_wf_hivetempo-site_light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#0F172A" fill-opacity="0.055"/>
+    </pattern>
+    <clipPath id="clip_wf_hivetempo-site_light">
+      <rect x="0.5" y="0.5" width="919" height="277" rx="18"/>
+    </clipPath>
+  </defs>
+  <defs>
+    <marker id="wfarr_wf_hivetempo-site_light" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1 L 8 5 L 1 9 z" fill="#D97706"/>
+    </marker>
+  </defs>
+  <g clip-path="url(#clip_wf_hivetempo-site_light)">
+    <rect width="920" height="278" fill="url(#bg_wf_hivetempo-site_light)"/>
+    <rect width="920" height="278" fill="url(#dots_wf_hivetempo-site_light)"/>
+    <rect x="0" y="0" width="920" height="2" fill="url(#topedge_wf_hivetempo-site_light)"/>
+
+    <circle cx="38" cy="34" r="3.5" fill="#D97706"/>
+    <text x="50" y="38" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.5" fill="#D97706">HOW IT WORKS · ONE IPHONE STUDIO</text>
+
+    <!-- Flow connectors: 01 -> 02, 02 -> 03, 03 -> 04 -->
+    <line x1="444" y1="103" x2="470" y2="103" stroke="#D97706" stroke-width="1.8" marker-end="url(#wfarr_wf_hivetempo-site_light)"/>
+    <path d="M 684 146 L 684 156 L 236 156 L 236 162" stroke="#D97706" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="4 3" fill="none" marker-end="url(#wfarr_wf_hivetempo-site_light)"/>
+    <line x1="444" y1="209" x2="470" y2="209" stroke="#D97706" stroke-width="1.8" marker-end="url(#wfarr_wf_hivetempo-site_light)"/>
+
+    
+    <g>
+      <rect x="28" y="60" width="416" height="86" rx="14" fill="#FFFFFF" fill-opacity="0.94" stroke="#D97706" stroke-opacity="0.42" stroke-width="1.3"/>
+      <rect x="42" y="76" width="32" height="32" rx="9" fill="#D97706" fill-opacity="0.10" stroke="#D97706" stroke-opacity="0.30"/>
+      <text x="58" y="97" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="800" fill="#D97706">01</text>
+      <text x="86" y="86" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#D97706">STEP 01 · CONNECT</text>
+      <text x="86" y="110" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="800" fill="#0F172A">Official OAuth</text>
+      <text x="86" y="131" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#334155">Link YouTube, Instagram, TikTok &amp; Pinterest</text>
+    </g>
+    <g>
+      <rect x="476" y="60" width="416" height="86" rx="14" fill="#FFFFFF" fill-opacity="0.94" stroke="#B45309" stroke-opacity="0.42" stroke-width="1.3"/>
+      <rect x="490" y="76" width="32" height="32" rx="9" fill="#B45309" fill-opacity="0.10" stroke="#B45309" stroke-opacity="0.30"/>
+      <text x="506" y="97" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="800" fill="#B45309">02</text>
+      <text x="534" y="86" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#B45309">STEP 02 · PLAN</text>
+      <text x="534" y="110" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="800" fill="#0F172A">Unified Calendar</text>
+      <text x="534" y="131" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#334155">Queue drafts and schedules from one screen</text>
+    </g>
+    <g>
+      <rect x="28" y="166" width="416" height="86" rx="14" fill="#FFFFFF" fill-opacity="0.94" stroke="#D97706" stroke-opacity="0.42" stroke-width="1.3"/>
+      <rect x="42" y="182" width="32" height="32" rx="9" fill="#D97706" fill-opacity="0.10" stroke="#D97706" stroke-opacity="0.30"/>
+      <text x="58" y="203" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="800" fill="#D97706">03</text>
+      <text x="86" y="192" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#D97706">STEP 03 · COACH</text>
+      <text x="86" y="216" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="800" fill="#0F172A">AI Performance Loop</text>
+      <text x="86" y="237" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#334155">Sharpen hooks and pacing from real metrics</text>
+    </g>
+    <g>
+      <rect x="476" y="166" width="416" height="86" rx="14" fill="#FFFFFF" fill-opacity="0.94" stroke="#B45309" stroke-opacity="0.42" stroke-width="1.3"/>
+      <rect x="490" y="182" width="32" height="32" rx="9" fill="#B45309" fill-opacity="0.10" stroke="#B45309" stroke-opacity="0.30"/>
+      <text x="506" y="203" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="800" fill="#B45309">04</text>
+      <text x="534" y="192" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#B45309">STEP 04 · PUBLISH</text>
+      <text x="534" y="216" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="800" fill="#0F172A">Ship Everywhere</text>
+      <text x="534" y="237" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#334155">Publish cleanly across every active channel</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="919" height="277" rx="18" stroke="#0F172A" stroke-opacity="0.10"/>
+</svg>

@@ -1,42 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="256" viewBox="0 0 920 256" fill="none">
+
   <defs>
-    <linearGradient id="bg_light_hive_900x250_27726" x1="0" y1="0" x2="900" y2="250" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FAFAF9"/>
-      <stop offset="100%" stop-color="#EEF2F6"/>
+    <linearGradient id="bg_ban_hive-design_light" x1="0" y1="0" x2="920" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F4F7FB"/>
     </linearGradient>
-    <radialGradient id="glow1_light_hive_900x250_27726" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(755 125) rotate(90) scale(220 320)">
-      <stop offset="0%" stop-color="#B45309" stop-opacity="0.14"/>
+    <radialGradient id="glow_ban_hive-design_light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(740 128) rotate(90) scale(243 386)">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2_ban_hive-design_light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(165 30) rotate(90) scale(179 276)">
+      <stop offset="0%" stop-color="#B45309" stop-opacity="0.07"/>
       <stop offset="100%" stop-color="#B45309" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid_light_hive_900x250_27726" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#0F172A" stroke-opacity="0.042" stroke-width="1"/>
+    <linearGradient id="topedge_ban_hive-design_light" x1="0" y1="0" x2="920" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#D97706" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#B45309" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#B45309" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots_ban_hive-design_light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#0F172A" fill-opacity="0.055"/>
     </pattern>
-    <clipPath id="clip_light_hive_900x250_27726">
-      <rect x="0.5" y="0.5" width="899" height="249" rx="18"/>
+    <clipPath id="clip_ban_hive-design_light">
+      <rect x="0.5" y="0.5" width="919" height="255" rx="20"/>
     </clipPath>
   </defs>
-  <g clip-path="url(#clip_light_hive_900x250_27726)">
-    <rect width="900" height="250" fill="url(#bg_light_hive_900x250_27726)"/>
-    <rect width="900" height="250" fill="url(#grid_light_hive_900x250_27726)"/>
-    <rect width="900" height="250" fill="url(#glow1_light_hive_900x250_27726)"/>
-    <rect x="0" y="0" width="6" height="250" fill="#B45309"/>
-    
-    <text x="52" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.0" fill="#B45309">DESIGN SYSTEM · APPLE APPS</text>
-    <text x="52" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8" fill="#0F172A">HiveDesign</text>
-    <text x="52" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#334155"><tspan x="52" dy="0">The shared visual look, colors, and feel</tspan><tspan x="52" dy="25">behind every Hive Apple app</tspan></text>
-  <rect x="52" y="198" width="246" height="30" rx="8" fill="#B45309" fill-opacity="0.16" stroke="#B45309" stroke-opacity="0.50"/>
-  <text x="67" y="217" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.6" fill="#B45309">iPhone · Mac · Light &amp; Dark</text>
-  <g transform="translate(755,125)" opacity="0.96">
-    <rect x="-98" y="-64" width="196" height="128" rx="14" fill="#FFFFFF" fill-opacity="0.92" stroke="#0F172A" stroke-opacity="0.16"/>
-    <text x="-80" y="-18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#0F172A">Aa</text>
-    <text x="-80" y="4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#64748B">Colors &amp; Type</text>
-    <circle cx="38" cy="-36" r="12" fill="#B45309"/>
-    <circle cx="68" cy="-36" r="12" fill="#D97706"/>
-    <circle cx="38" cy="-6" r="12" fill="#10B981"/>
-    <circle cx="68" cy="-6" r="12" fill="#38BDF8"/>
-    <rect x="-80" y="22" width="160" height="26" rx="8" fill="#B45309" fill-opacity="0.18" stroke="#B45309" stroke-width="1.4"/>
-    <text x="0" y="39" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#B45309">Light &amp; Dark Theme</text>
+  <g clip-path="url(#clip_ban_hive-design_light)">
+    <rect width="920" height="256" fill="url(#bg_ban_hive-design_light)"/>
+    <rect width="920" height="256" fill="url(#dots_ban_hive-design_light)"/>
+    <rect width="920" height="256" fill="url(#glow_ban_hive-design_light)"/>
+    <rect x="0" y="0" width="920" height="2.5" fill="url(#topedge_ban_hive-design_light)"/>
+
+    <!-- Left Copy -->
+    <circle cx="52" cy="48" r="4" fill="#D97706"/>
+    <text x="65" y="52" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#D97706">DESIGN SYSTEM · APPLE APPS</text>
+
+    <text x="48" y="112" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1.2" fill="#0F172A">HiveDesign</text>
+
+    <text x="48" y="148" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#334155">The shared visual look, colors, and typography behind every Hive Apple app</text>
+
+    <rect x="48" y="186" width="239" height="32" rx="9" fill="#D97706" fill-opacity="0.10" stroke="#D97706" stroke-opacity="0.30"/>
+    <text x="65" y="206" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#D97706">iPhone · Mac · Light &amp; Dark</text>
+
+    <!-- Right Domain Showcase Frame -->
+    <g transform="translate(652, 34)">
+      <rect x="0" y="0" width="224" height="188" rx="16" fill="#FFFFFF" fill-opacity="0.94" stroke="#D97706" stroke-opacity="0.34"/>
+      
+      <g transform="translate(22, 24)">
+        <text x="10" y="54" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="800" fill="#0F172A">Aa</text>
+        <text x="86" y="34" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Avenir Next</text>
+        <text x="86" y="52" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#D97706">LOOK A SYSTEM</text>
+        <rect x="8" y="76" width="36" height="32" rx="7" fill="#D97706"/>
+        <rect x="52" y="76" width="36" height="32" rx="7" fill="#A78BFA"/>
+        <rect x="96" y="76" width="36" height="32" rx="7" fill="#10B981"/>
+        <rect x="140" y="76" width="36" height="32" rx="7" fill="#38BDF8"/>
+      </g>
+      <text x="112" y="166" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#64748B">DARK &amp; LIGHT TOKENS</text>
+    </g>
   </g>
-  </g>
-  <rect x="0.5" y="0.5" width="899" height="249" rx="18" stroke="#0F172A" stroke-opacity="0.14"/>
+  <rect x="0.5" y="0.5" width="919" height="255" rx="20" stroke="#0F172A" stroke-opacity="0.10"/>
 </svg>

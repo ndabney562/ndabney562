@@ -1,51 +1,125 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" fill="none">
+
   <defs>
-    <linearGradient id="bg_dark_studio_900x280_52831" x1="0" y1="0" x2="900" y2="280" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#090D16"/>
-      <stop offset="100%" stop-color="#111827"/>
+    <linearGradient id="bg_hero_dark" x1="0" y1="0" x2="960" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0D1526"/>
     </linearGradient>
-    <radialGradient id="glow1_dark_studio_900x280_52831" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(735 140) rotate(90) scale(220 320)">
-      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.24"/>
+    <radialGradient id="glow_hero_dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(740 150) rotate(90) scale(285 403)">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid_dark_studio_900x280_52831" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.032" stroke-width="1"/>
+    <radialGradient id="glow2_hero_dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(172 36) rotate(90) scale(210 288)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topedge_hero_dark" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#F59E0B" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots_hero_dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#FFFFFF" fill-opacity="0.065"/>
     </pattern>
-    <clipPath id="clip_dark_studio_900x280_52831">
-      <rect x="0.5" y="0.5" width="899" height="279" rx="18"/>
+    <clipPath id="clip_hero_dark">
+      <rect x="0.5" y="0.5" width="959" height="299" rx="20"/>
     </clipPath>
   </defs>
-  <g clip-path="url(#clip_dark_studio_900x280_52831)">
-    <rect width="900" height="280" fill="url(#bg_dark_studio_900x280_52831)"/>
-    <rect width="900" height="280" fill="url(#grid_dark_studio_900x280_52831)"/>
-    <rect width="900" height="280" fill="url(#glow1_dark_studio_900x280_52831)"/>
-    <rect x="0" y="0" width="6" height="280" fill="#F59E0B"/>
-    <circle cx="58" cy="54" r="4.5" fill="#10B981"/>
-    <text x="72" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.0" fill="#F59E0B">NOAH DABNEY · BROOKLYN, NY</text>
-    <text x="52" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-0.8" fill="#F8FAFC">Noah Dabney</text>
-    <text x="52" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#CBD5E1"><tspan x="52" dy="0">Building iPhone &amp; Mac apps, interactive</tspan><tspan x="52" dy="25">worlds, and helpful AI tools.</tspan></text>
-  <rect x="52" y="228" width="334" height="30" rx="8" fill="#F59E0B" fill-opacity="0.16" stroke="#F59E0B" stroke-opacity="0.50"/>
-  <text x="67" y="247" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.6" fill="#F59E0B">iPhone · Mac · Interactive Worlds · AI</text>
-  <g transform="translate(735,140) scale(0.96)" opacity="0.96">
-    <rect x="-135" y="-92" width="270" height="184" rx="16" fill="#0F172A" fill-opacity="0.88" stroke="#FFFFFF" stroke-opacity="0.14"/>
-    <g transform="translate(-78, 0)">
-      <polygon points="0,-30 26,-15 26,15 0,30 -26,15 -26,-15" fill="#F59E0B" fill-opacity="0.10" stroke="#F59E0B" stroke-width="2"/>
-      <circle cx="0" cy="0" r="5" fill="#F59E0B"/>
+  <g clip-path="url(#clip_hero_dark)">
+    <rect width="960" height="300" fill="url(#bg_hero_dark)"/>
+    <rect width="960" height="300" fill="url(#dots_hero_dark)"/>
+    <rect width="960" height="300" fill="url(#glow_hero_dark)"/>
+    <rect width="960" height="300" fill="url(#glow2_hero_dark)"/>
+    <rect x="0" y="0" width="960" height="2.5" fill="url(#topedge_hero_dark)"/>
+
+    <!-- Left Editorial Column -->
+    <g>
+      <rect x="48" y="40" width="246" height="26" rx="13" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.38"/>
+      <circle cx="64" cy="53" r="4" fill="#10B981"/>
+      <text x="76" y="57" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4" fill="#10B981">NOAH DABNEY · BROOKLYN, NY</text>
+
+      <text x="48" y="122" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.6" fill="#F8FAFC">Noah Dabney</text>
+
+      <text x="48" y="158" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#CBD5E1">
+        <tspan x="48" dy="0">Building everyday iPhone &amp; Mac apps, interactive</tspan>
+        <tspan x="48" dy="26">3D worlds, and private, zero-cost AI tools.</tspan>
+      </text>
+
+      <!-- Three refined capability pills -->
+      <g transform="translate(48, 224)">
+        <rect x="0" y="0" width="122" height="30" rx="9" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-opacity="0.38"/>
+        <circle cx="16" cy="15" r="3.5" fill="#F59E0B"/>
+        <text x="27" y="19" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#F59E0B">iPhone &amp; Mac</text>
+
+        <rect x="132" y="0" width="106" height="30" rx="9" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.38"/>
+        <circle cx="148" cy="15" r="3.5" fill="#10B981"/>
+        <text x="159" y="19" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#10B981">3D Worlds</text>
+
+        <rect x="248" y="0" width="114" height="30" rx="9" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.38"/>
+        <circle cx="264" cy="15" r="3.5" fill="#38BDF8"/>
+        <text x="275" y="19" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#38BDF8">Private AI</text>
+      </g>
     </g>
-    <g transform="translate(0, 0)">
-      <circle cx="0" cy="0" r="28" fill="#38BDF8" fill-opacity="0.08" stroke="#38BDF8" stroke-width="2"/>
-      <ellipse cx="0" cy="0" rx="28" ry="11" fill="none" stroke="#38BDF8" stroke-width="1.3" transform="rotate(-22)"/>
-      <circle cx="19" cy="-17" r="4" fill="#38BDF8"/>
+
+    <!-- Right Studio Bento Glass Cluster -->
+    <g transform="translate(572, 34)">
+      <!-- Outer soft container -->
+      <rect x="0" y="0" width="340" height="232" rx="18" fill="#0C1426" fill-opacity="0.72" stroke="#FFFFFF" stroke-opacity="0.12"/>
+
+      <!-- Tile 1: Apple Apps (top-left) -->
+      <g transform="translate(14, 14)">
+        <rect x="0" y="0" width="150" height="106" rx="12" fill="#131F38" fill-opacity="0.86" stroke="#F59E0B" stroke-opacity="0.34"/>
+        <text x="14" y="23" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#F59E0B">HIVE APPS</text>
+        <!-- Mini iPhone device silhouette -->
+        <rect x="16" y="34" width="44" height="58" rx="9" fill="#070B14" stroke="#F59E0B" stroke-width="1.4"/>
+        <rect x="31" y="39" width="14" height="3" rx="1.5" fill="#94A3B8" fill-opacity="0.5"/>
+        <rect x="22" y="48" width="32" height="14" rx="3.5" fill="#F59E0B" fill-opacity="0.22" stroke="#F59E0B" stroke-opacity="0.6" stroke-width="0.9"/>
+        <rect x="22" y="66" width="14" height="16" rx="3.5" fill="#A78BFA" fill-opacity="0.28"/>
+        <rect x="40" y="66" width="14" height="16" rx="3.5" fill="#38BDF8" fill-opacity="0.25"/>
+        <!-- Mini metrics -->
+        <text x="72" y="54" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">SwiftUI</text>
+        <text x="72" y="70" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#94A3B8">Design +</text>
+        <text x="72" y="84" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#94A3B8">Sync Kit</text>
+      </g>
+
+      <!-- Tile 2: 3D Earth (top-right) -->
+      <g transform="translate(176, 14)">
+        <rect x="0" y="0" width="150" height="106" rx="12" fill="#131F38" fill-opacity="0.86" stroke="#10B981" stroke-opacity="0.34"/>
+        <text x="14" y="23" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#10B981">3D EARTH</text>
+        <!-- Orbital globe -->
+        <g transform="translate(75, 65)">
+          <circle cx="0" cy="0" r="26" fill="#10B981" fill-opacity="0.10" stroke="#10B981" stroke-width="1.6"/>
+          <ellipse cx="0" cy="0" rx="26" ry="9" fill="none" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.1"/>
+          <ellipse cx="0" cy="0" rx="12" ry="26" fill="none" stroke="#10B981" stroke-opacity="0.40" stroke-width="1.1"/>
+          <ellipse cx="0" cy="0" rx="36" ry="12" fill="none" stroke="#34D399" stroke-width="1.3" stroke-dasharray="3 3" transform="rotate(-20)"/>
+          <circle cx="29" cy="-12" r="3.5" fill="#34D399"/>
+          <circle cx="-6" cy="-7" r="2.8" fill="#F59E0B"/>
+        </g>
+      </g>
+
+      <!-- Tile 3: Private AI Backbone (bottom-wide) -->
+      <g transform="translate(14, 132)">
+        <rect x="0" y="0" width="312" height="86" rx="12" fill="#131F38" fill-opacity="0.86" stroke="#38BDF8" stroke-opacity="0.34"/>
+        <text x="14" y="23" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#38BDF8">PRIVATE AI · $0 CLOUD LOOP</text>
+        <!-- Node graph: 3 sources -> Hub -->
+        <path d="M 82 44 C 122 44, 132 54, 166 54" stroke="#F59E0B" stroke-width="1.5" stroke-opacity="0.75" fill="none"/>
+        <path d="M 82 66 C 122 66, 132 54, 166 54" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.75" fill="none"/>
+        <path d="M 218 54 L 244 54" stroke="#10B981" stroke-width="1.6" fill="none"/>
+
+        <rect x="14" y="34" width="68" height="20" rx="6" fill="#F59E0B" fill-opacity="0.15" stroke="#F59E0B" stroke-opacity="0.5"/>
+        <text x="48" y="48" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#F59E0B">APPLE</text>
+
+        <rect x="14" y="57" width="68" height="20" rx="6" fill="#38BDF8" fill-opacity="0.15" stroke="#38BDF8" stroke-opacity="0.5"/>
+        <text x="48" y="71" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#38BDF8">MODELS</text>
+
+        <rect x="166" y="40" width="52" height="28" rx="8" fill="#070B14" stroke="#38BDF8" stroke-width="1.4"/>
+        <text x="192" y="58" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#F8FAFC">HIVE</text>
+
+        <rect x="244" y="40" width="54" height="28" rx="8" fill="#10B981" fill-opacity="0.16" stroke="#10B981" stroke-opacity="0.55"/>
+        <text x="271" y="58" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#10B981">LOCAL</text>
+      </g>
     </g>
-    <g transform="translate(78, 0)">
-      <line x1="-18" y1="-18" x2="18" y2="0" stroke="#F59E0B" stroke-width="2"/>
-      <line x1="-18" y1="18" x2="18" y2="0" stroke="#38BDF8" stroke-width="2"/>
-      <circle cx="-18" cy="-18" r="6" fill="#090D16" stroke="#F59E0B" stroke-width="2"/>
-      <circle cx="-18" cy="18" r="6" fill="#090D16" stroke="#38BDF8" stroke-width="2"/>
-      <circle cx="18" cy="0" r="8" fill="#F59E0B" fill-opacity="0.25" stroke="#F59E0B" stroke-width="2"/>
-    </g>
-    <text x="0" y="66" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#94A3B8">APPS · WORLDS · AI TOOLS</text>
   </g>
-  </g>
-  <rect x="0.5" y="0.5" width="899" height="279" rx="18" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <rect x="0.5" y="0.5" width="959" height="299" rx="20" stroke="#FFFFFF" stroke-opacity="0.11"/>
 </svg>
