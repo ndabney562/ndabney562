@@ -130,48 +130,55 @@ def base_defs(uid: str, w: int, h: int, rx: int, theme: str, accent: str, accent
 
 
 # ---------------------------------------------------------------------------
-# 1. PROFILE HERO BANNER (960 x 320) — LIVE SHOWCASE BENTO + MICRO-ANIMATION
+# 1. PROFILE HERO BANNER (960 x 284) — EDITORIAL + REAL SHIPPING VELOCITY HUD
 # ---------------------------------------------------------------------------
 def build_profile_hero(theme: str) -> str:
     t = THEMES[theme]
-    amber, amber2 = t["accents"]["hive"]
+    amber, _ = t["accents"]["hive"]
     emerald, emerald2 = t["accents"]["world"]
-    sky, sky2 = t["accents"]["ai"]
+    sky, _ = t["accents"]["ai"]
     rose, _ = t["accents"]["arcade"]
     uid = f"hero_{theme}"
-    w, h = 960, 320
-    tile_bg = "#0C1426" if theme == "dark" else "#FFFFFF"
-    tile_bd = "#FFFFFF" if theme == "dark" else "#0F172A"
-    tile_bd_op = "0.13" if theme == "dark" else "0.10"
-    earth_img = b64_img("world-earth.jpg")
-    eug_img = b64_img("eugeneicks-title.jpg")
+    w, h = 960, 284
+    hud_bg = "#0A1222" if theme == "dark" else "#FFFFFF"
+    hud_bd = "#FFFFFF" if theme == "dark" else "#0F172A"
+    hud_bd_op = "0.13" if theme == "dark" else "0.10"
     title_grad_0 = "#FFFFFF" if theme == "dark" else "#0F172A"
     title_grad_1 = "#CBD5E1" if theme == "dark" else "#334155"
+
+    # Real 10-week GitHub contribution velocity (ndabney562, verified via GraphQL)
+    weeks = [243, 84, 78, 365, 138, 64, 26, 31, 296, 166]
+    max_w = max(weeks)
+    x0, y_base, sw, sh = 18, 126, 298, 52
+    pts = []
+    for i, val in enumerate(weeks):
+        px = x0 + (sw * i) / (len(weeks) - 1)
+        py = y_base - (val / max_w) * sh
+        pts.append((px, py))
+    line_d = "M " + " L ".join(f"{px:.1f} {py:.1f}" for px, py in pts)
+    area_d = line_d + f" L {x0+sw:.1f} {y_base:.1f} L {x0:.1f} {y_base:.1f} Z"
+    dots_svg = "".join(
+        f'<circle cx="{px:.1f}" cy="{py:.1f}" r="2.8" fill="{emerald2 if i >= len(pts)-2 else emerald}"/>'
+        for i, (px, py) in enumerate(pts)
+    )
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none">
   <style>
     @keyframes pulse_{uid} {{
       0%, 100% {{ opacity: 1; transform: scale(1); }}
-      50% {{ opacity: 0.45; transform: scale(0.85); }}
+      50% {{ opacity: 0.42; transform: scale(0.84); }}
     }}
-    @keyframes flow_{uid} {{
-      from {{ stroke-dashoffset: 24; }}
-      to {{ stroke-dashoffset: 0; }}
-    }}
-    .pulse_{uid} {{ transform-box: fill-box; transform-origin: center; animation: pulse_{uid} 2.8s ease-in-out infinite; }}
-    .flow_{uid} {{ animation: flow_{uid} 2.2s linear infinite; }}
+    .pulse_{uid} {{ transform-box: fill-box; transform-origin: center; animation: pulse_{uid} 2.6s ease-in-out infinite; }}
   </style>
-{base_defs(uid, w, h, 22, theme, amber, sky, 740, 160)}
+{base_defs(uid, w, h, 22, theme, emerald, sky, 760, 140)}
   <defs>
-    <linearGradient id="name_{uid}" x1="48" y1="78" x2="460" y2="142" gradientUnits="userSpaceOnUse">
+    <linearGradient id="name_{uid}" x1="48" y1="68" x2="460" y2="136" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="{title_grad_0}"/>
       <stop offset="100%" stop-color="{title_grad_1}"/>
     </linearGradient>
-    <clipPath id="bento_earth_{uid}"><rect x="0" y="0" width="152" height="118" rx="12"/></clipPath>
-    <clipPath id="bento_eug_{uid}"><rect x="0" y="0" width="152" height="118" rx="12"/></clipPath>
-    <linearGradient id="bento_fade_{uid}" x1="0" y1="45" x2="0" y2="118" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#070B14" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#070B14" stop-opacity="0.88"/>
+    <linearGradient id="spark_{uid}" x1="0" y1="70" x2="0" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="{emerald}" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="{emerald}" stop-opacity="0.0"/>
     </linearGradient>
   </defs>
   <g clip-path="url(#clip_{uid})">
@@ -183,87 +190,74 @@ def build_profile_hero(theme: str) -> str:
 
     <!-- Left Editorial Column -->
     <g>
-      <rect x="48" y="38" width="268" height="28" rx="14" fill="{emerald}" fill-opacity="{t['pill_bg_op']}" stroke="{emerald}" stroke-opacity="{t['pill_bd_op']}"/>
-      <circle class="pulse_{uid}" cx="65" cy="52" r="4.2" fill="{emerald}"/>
-      <text x="78" y="56" font-family="{MONO}" font-size="11" font-weight="700" letter-spacing="1.4" fill="{emerald}">NOAH DABNEY · BROOKLYN, NY</text>
+      <rect x="48" y="34" width="284" height="28" rx="14" fill="{emerald}" fill-opacity="{t['pill_bg_op']}" stroke="{emerald}" stroke-opacity="{t['pill_bd_op']}"/>
+      <circle class="pulse_{uid}" cx="65" cy="48" r="4.2" fill="{emerald}"/>
+      <text x="78" y="52" font-family="{MONO}" font-size="11" font-weight="700" letter-spacing="1.4" fill="{emerald}">BROOKLYN, NY · SHIPPING DAILY</text>
 
-      <text x="48" y="128" font-family="{SANS}" font-size="56" font-weight="800" letter-spacing="-1.9" fill="url(#name_{uid})">Noah Dabney</text>
+      <text x="48" y="122" font-family="{SANS}" font-size="58" font-weight="800" letter-spacing="-2.1" fill="url(#name_{uid})">Noah Dabney</text>
 
-      <text x="48" y="166" font-family="{SANS}" font-size="18" font-weight="400" fill="{t['sub']}">
-        <tspan x="48" dy="0">Independent builder crafting native iOS &amp; Mac apps,</tspan>
-        <tspan x="48" dy="27">continuous-scale 3D worlds, arcade games &amp; private AI.</tspan>
+      <text x="48" y="158" font-family="{SANS}" font-size="17.5" font-weight="400" fill="{t['sub']}">
+        <tspan x="48" dy="0">Building native iOS &amp; Mac apps, continuous-scale</tspan>
+        <tspan x="48" dy="26">3D worlds, arcade games, and $0-cloud private AI.</tspan>
       </text>
 
-      <!-- Four refined capability pills -->
-      <g transform="translate(48, 240)">
-        <rect x="0" y="0" width="114" height="32" rx="10" fill="{emerald}" fill-opacity="{t['pill_bg_op']}" stroke="{emerald}" stroke-opacity="{t['pill_bd_op']}"/>
-        <circle cx="15" cy="16" r="3.5" fill="{emerald}"/>
-        <text x="26" y="20" font-family="{MONO}" font-size="11" font-weight="600" fill="{emerald}">3D Worlds</text>
+      <!-- Four refined domain pills -->
+      <g transform="translate(48, 218)">
+        <rect x="0" y="0" width="112" height="30" rx="9" fill="{emerald}" fill-opacity="{t['pill_bg_op']}" stroke="{emerald}" stroke-opacity="{t['pill_bd_op']}"/>
+        <circle cx="15" cy="15" r="3.3" fill="{emerald}"/>
+        <text x="26" y="19" font-family="{MONO}" font-size="11" font-weight="600" fill="{emerald}">3D Worlds</text>
 
-        <rect x="122" y="0" width="104" height="32" rx="10" fill="{rose}" fill-opacity="{t['pill_bg_op']}" stroke="{rose}" stroke-opacity="{t['pill_bd_op']}"/>
-        <circle cx="137" cy="16" r="3.5" fill="{rose}"/>
-        <text x="148" y="20" font-family="{MONO}" font-size="11" font-weight="600" fill="{rose}">iOS Games</text>
+        <rect x="120" y="0" width="102" height="30" rx="9" fill="{rose}" fill-opacity="{t['pill_bg_op']}" stroke="{rose}" stroke-opacity="{t['pill_bd_op']}"/>
+        <circle cx="135" cy="15" r="3.3" fill="{rose}"/>
+        <text x="146" y="19" font-family="{MONO}" font-size="11" font-weight="600" fill="{rose}">iOS Games</text>
 
-        <rect x="234" y="0" width="120" height="32" rx="10" fill="{amber}" fill-opacity="{t['pill_bg_op']}" stroke="{amber}" stroke-opacity="{t['pill_bd_op']}"/>
-        <circle cx="249" cy="16" r="3.5" fill="{amber}"/>
-        <text x="260" y="20" font-family="{MONO}" font-size="11" font-weight="600" fill="{amber}">SwiftUI Apps</text>
+        <rect x="230" y="0" width="118" height="30" rx="9" fill="{amber}" fill-opacity="{t['pill_bg_op']}" stroke="{amber}" stroke-opacity="{t['pill_bd_op']}"/>
+        <circle cx="245" cy="15" r="3.3" fill="{amber}"/>
+        <text x="256" y="19" font-family="{MONO}" font-size="11" font-weight="600" fill="{amber}">SwiftUI Apps</text>
 
-        <rect x="362" y="0" width="110" height="32" rx="10" fill="{sky}" fill-opacity="{t['pill_bg_op']}" stroke="{sky}" stroke-opacity="{t['pill_bd_op']}"/>
-        <circle cx="377" cy="16" r="3.5" fill="{sky}"/>
-        <text x="388" y="20" font-family="{MONO}" font-size="11" font-weight="600" fill="{sky}">Private AI</text>
+        <rect x="356" y="0" width="108" height="30" rx="9" fill="{sky}" fill-opacity="{t['pill_bg_op']}" stroke="{sky}" stroke-opacity="{t['pill_bd_op']}"/>
+        <circle cx="371" cy="15" r="3.3" fill="{sky}"/>
+        <text x="382" y="19" font-family="{MONO}" font-size="11" font-weight="600" fill="{sky}">Private AI</text>
       </g>
     </g>
 
-    <!-- Right Live Studio Showcase Bento -->
-    <g transform="translate(566, 32)">
-      <rect x="0" y="0" width="346" height="256" rx="20" fill="{tile_bg}" fill-opacity="0.78" stroke="{tile_bd}" stroke-opacity="{tile_bd_op}"/>
+    <!-- Right Real Shipping Velocity Telemetry HUD -->
+    <g transform="translate(578, 30)">
+      <rect x="0" y="0" width="334" height="224" rx="18" fill="{hud_bg}" fill-opacity="0.82" stroke="{hud_bd}" stroke-opacity="{hud_bd_op}"/>
 
-      <!-- Tile 1: World Simulator Real Earth Preview -->
-      <g transform="translate(14, 14)">
-        <g clip-path="url(#bento_earth_{uid})">
-          <image x="0" y="0" width="152" height="118" preserveAspectRatio="xMidYMid slice" href="{earth_img}"/>
-          <rect x="0" y="0" width="152" height="118" fill="url(#bento_fade_{uid})"/>
-        </g>
-        <rect x="0.5" y="0.5" width="151" height="117" rx="12" stroke="{emerald}" stroke-opacity="0.48"/>
-        <rect x="8" y="8" width="84" height="18" rx="5" fill="#070B14" fill-opacity="0.82" stroke="{emerald}" stroke-opacity="0.6"/>
-        <text x="50" y="20" text-anchor="middle" font-family="{MONO}" font-size="8.5" font-weight="700" fill="{emerald2}">63µm → 11 AU</text>
-        <text x="10" y="96" font-family="{SANS}" font-size="12.5" font-weight="800" fill="#F8FAFC">World Simulator</text>
-        <text x="10" y="110" font-family="{MONO}" font-size="8.5" fill="#CBD5E1">RUST / WASM · 3D</text>
-      </g>
+      <!-- Top stat header -->
+      <text x="18" y="26" font-family="{MONO}" font-size="9.5" font-weight="700" letter-spacing="1.3" fill="{t['muted']}">GITHUB SHIPPING VELOCITY</text>
+      <text x="18" y="56" font-family="{SANS}" font-size="28" font-weight="800" letter-spacing="-0.8" fill="{t['ink']}">1,491</text>
+      <text x="98" y="53" font-family="{SANS}" font-size="12" fill="{t['muted']}">contributions / yr</text>
+      <rect x="242" y="34" width="74" height="22" rx="7" fill="{emerald}" fill-opacity="{t['pill_bg_op']}" stroke="{emerald}" stroke-opacity="{t['pill_bd_op']}"/>
+      <text x="279" y="49" text-anchor="middle" font-family="{MONO}" font-size="9.5" font-weight="700" fill="{emerald}">18 REPOS</text>
 
-      <!-- Tile 2: EUGENEICKS Real Art Preview -->
-      <g transform="translate(180, 14)">
-        <g clip-path="url(#bento_eug_{uid})">
-          <image x="0" y="0" width="152" height="118" preserveAspectRatio="xMidYMid slice" href="{eug_img}"/>
-          <rect x="0" y="0" width="152" height="118" fill="url(#bento_fade_{uid})"/>
-        </g>
-        <rect x="0.5" y="0.5" width="151" height="117" rx="12" stroke="{rose}" stroke-opacity="0.48"/>
+      <!-- Real 10-week sparkline -->
+      <line x1="18" y1="126" x2="316" y2="126" stroke="{t['border']}" stroke-opacity="0.10" stroke-width="1"/>
+      <path d="{area_d}" fill="url(#spark_{uid})"/>
+      <path d="{line_d}" stroke="{emerald}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      {dots_svg}
 
-        <text x="10" y="96" font-family="{SANS}" font-size="12.5" font-weight="800" fill="#F8FAFC">EUGENEICKS</text>
-        <text x="10" y="110" font-family="{MONO}" font-size="8.5" fill="#CBD5E1">PHASER · SWIFTUI</text>
-      </g>
+      <!-- Bottom Stack Bar -->
+      <text x="18" y="152" font-family="{MONO}" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="{t['muted']}">CORE STACK</text>
+      <text x="316" y="152" text-anchor="end" font-family="{MONO}" font-size="9.5" font-weight="700" fill="{sky}">$0 CLOUD AI</text>
+      <rect x="18" y="162" width="90" height="7" rx="3.5" fill="{amber}"/>
+      <rect x="112" y="162" width="68" height="7" rx="3.5" fill="{emerald}"/>
+      <rect x="184" y="162" width="68" height="7" rx="3.5" fill="{rose}"/>
+      <rect x="256" y="162" width="60" height="7" rx="3.5" fill="{sky}"/>
 
-      <!-- Tile 3: Animated Hive & Private AI Loop -->
-      <g transform="translate(14, 144)">
-        <rect x="0" y="0" width="318" height="98" rx="13" fill="{t['surface2']}" fill-opacity="{t['surface_op']}" stroke="{sky}" stroke-opacity="0.34"/>
-        <text x="14" y="23" font-family="{MONO}" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="{sky}">HIVE APPLE + $0 CLOUD AI LOOP</text>
+      <!-- Stack legend -->
+      <circle cx="22" cy="188" r="3" fill="{amber}"/>
+      <text x="30" y="191" font-family="{MONO}" font-size="9.5" font-weight="600" fill="{t['sub']}">Swift</text>
+      <circle cx="88" cy="188" r="3" fill="{emerald}"/>
+      <text x="96" y="191" font-family="{MONO}" font-size="9.5" font-weight="600" fill="{t['sub']}">Rust/WASM</text>
+      <circle cx="176" cy="188" r="3" fill="{rose}"/>
+      <text x="184" y="191" font-family="{MONO}" font-size="9.5" font-weight="600" fill="{t['sub']}">TypeScript</text>
+      <circle cx="268" cy="188" r="3" fill="{sky}"/>
+      <text x="276" y="191" font-family="{MONO}" font-size="9.5" font-weight="600" fill="{t['sub']}">Python</text>
 
-        <path class="flow_{uid}" d="M 88 49 C 122 49, 128 60, 158 60" stroke="{amber}" stroke-width="1.6" stroke-dasharray="4 4" fill="none"/>
-        <path class="flow_{uid}" d="M 88 73 C 122 73, 128 60, 158 60" stroke="{sky}" stroke-width="1.6" stroke-dasharray="4 4" fill="none"/>
-        <path class="flow_{uid}" d="M 218 60 L 244 60" stroke="{emerald}" stroke-width="1.7" stroke-dasharray="4 4" fill="none"/>
-
-        <rect x="14" y="38" width="74" height="22" rx="6" fill="{amber}" fill-opacity="0.16" stroke="{amber}" stroke-opacity="0.5"/>
-        <text x="51" y="53" text-anchor="middle" font-family="{MONO}" font-size="9.5" font-weight="700" fill="{amber}">SWIFTUI</text>
-
-        <rect x="14" y="64" width="74" height="22" rx="6" fill="{sky}" fill-opacity="0.16" stroke="{sky}" stroke-opacity="0.5"/>
-        <text x="51" y="79" text-anchor="middle" font-family="{MONO}" font-size="9.5" font-weight="700" fill="{sky}">MLX / AI</text>
-
-        <rect x="158" y="45" width="60" height="30" rx="8" fill="{t['bg0']}" stroke="{sky}" stroke-width="1.5"/>
-        <text x="188" y="64" text-anchor="middle" font-family="{MONO}" font-size="10.5" font-weight="800" fill="{t['ink']}">HIVE</text>
-
-        <rect x="244" y="45" width="60" height="30" rx="8" fill="{emerald}" fill-opacity="0.16" stroke="{emerald}" stroke-opacity="0.55"/>
-        <text x="274" y="64" text-anchor="middle" font-family="{MONO}" font-size="10" font-weight="800" fill="{emerald}">LOCAL</text>
-      </g>
+      <!-- Subtle bottom line -->
+      <text x="18" y="211" font-family="{MONO}" font-size="9" fill="{t['muted']}">63 µm → 11 AU · iOS · macOS · Cloudflare · MLX</text>
     </g>
   </g>
   <rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="22" stroke="{t['border']}" stroke-opacity="{t['border_op']}"/>
@@ -271,36 +265,151 @@ def build_profile_hero(theme: str) -> str:
 
 
 # ---------------------------------------------------------------------------
-# 1B. TELEMETRY & HIGHLIGHTS STRIP (920 x 88)
+# 1B. WIDESCREEN FLAGSHIP SPOTLIGHT #1: WORLD SIMULATOR (920 x 312)
 # ---------------------------------------------------------------------------
-def build_metrics_strip(theme: str) -> str:
+def build_flagship_world_wide(theme: str) -> str:
     t = THEMES[theme]
-    amber, _ = t["accents"]["hive"]
-    emerald, _ = t["accents"]["world"]
-    sky, _ = t["accents"]["ai"]
-    violet, _ = t["accents"]["web"]
-    uid = f"metrics_{theme}"
-    w, h = 920, 88
-    card_bg = "#0C1426" if theme == "dark" else "#FFFFFF"
-
-    items = [
-        (0, emerald, "6 Flagship Builds", "Live on iPhone, Mac & Web"),
-        (233, amber, "63 µm → 11 AU", "Continuous 3D world scale"),
-        (466, sky, "$0 Cloud AI", "On-device & Apple Silicon MLX"),
-        (699, violet, "Swift · Rust · TS · Py", "Native, WASM & edge stack"),
-    ]
-    blocks = []
-    for x, col, big, sub in items:
-        blocks.append(f"""
-    <g transform="translate({x}, 0)">
-      <rect x="0.5" y="0.5" width="220" height="{h-1}" rx="14" fill="{card_bg}" fill-opacity="{t['surface_op']}" stroke="{t['border']}" stroke-opacity="{t['border_op']}"/>
-      <rect x="16" y="16" width="3.5" height="56" rx="1.75" fill="{col}"/>
-      <text x="30" y="41" font-family="{SANS}" font-size="18.5" font-weight="800" letter-spacing="-0.4" fill="{t['ink']}">{esc(big)}</text>
-      <text x="30" y="63" font-family="{SANS}" font-size="12" fill="{t['muted']}">{esc(sub)}</text>
-    </g>""")
+    emerald, emerald2 = t["accents"]["world"]
+    uid = f"flag_world_{theme}"
+    w, h = 920, 312
+    c1 = b64_img("world-cell.jpg")
+    c2 = b64_img("world-earth.jpg")
+    c3 = b64_img("world-solar.jpg")
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none">
-  {''.join(blocks)}
+{base_defs(uid, w, h, 20, theme, emerald, emerald2, 220, 156)}
+  <defs>
+    <clipPath id="fw_vp_{uid}"><rect x="336" y="16" width="568" height="280" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip_{uid})">
+    <rect width="{w}" height="{h}" fill="url(#bg_{uid})"/>
+    <rect width="{w}" height="{h}" fill="url(#glow_{uid})"/>
+    <rect x="0" y="0" width="{w}" height="2.5" fill="url(#topedge_{uid})"/>
+
+    <!-- Left Editorial Column -->
+    <g>
+      <circle cx="34" cy="44" r="3.8" fill="{emerald}"/>
+      <text x="46" y="48" font-family="{MONO}" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="{emerald}">FLAGSHIP 01 · RUST / WASM · 3D</text>
+
+      <text x="28" y="92" font-family="{SANS}" font-size="33" font-weight="800" letter-spacing="-1.0" fill="{t['ink']}">World Simulator</text>
+
+      <text x="28" y="126" font-family="{SANS}" font-size="14.5" fill="{t['sub']}">
+        <tspan x="28" dy="0">Zoom seamlessly from a 63 µm human cell</tspan>
+        <tspan x="28" dy="22">to a Brooklyn block, Planet Earth, and the</tspan>
+        <tspan x="28" dy="22">11 AU solar system right in your browser.</tspan>
+      </text>
+
+      <!-- Spec pills -->
+      <rect x="28" y="196" width="144" height="26" rx="7" fill="{emerald}" fill-opacity="{t['pill_bg_op']}" stroke="{emerald}" stroke-opacity="{t['pill_bd_op']}"/>
+      <text x="100" y="213" text-anchor="middle" font-family="{MONO}" font-size="10.5" font-weight="600" fill="{emerald}">CesiumJS + three.js</text>
+
+      <rect x="180" y="196" width="128" height="26" rx="7" fill="{emerald}" fill-opacity="{t['pill_bg_op']}" stroke="{emerald}" stroke-opacity="{t['pill_bd_op']}"/>
+      <text x="244" y="213" text-anchor="middle" font-family="{MONO}" font-size="10.5" font-weight="600" fill="{emerald}">Rust WASM Core</text>
+
+      <!-- Primary CTA -->
+      <rect x="28" y="244" width="184" height="38" rx="10" fill="{emerald}"/>
+      <text x="120" y="268" text-anchor="middle" font-family="{SANS}" font-size="14" font-weight="800" fill="#04120E">Play Live in Browser ↗</text>
+    </g>
+
+    <!-- Right Widescreen 3-Scale Cinema Strip -->
+    <g clip-path="url(#fw_vp_{uid})">
+      <image x="336" y="16" width="189" height="280" preserveAspectRatio="xMidYMid slice" href="{c1}"/>
+      <image x="526" y="16" width="189" height="280" preserveAspectRatio="xMidYMid slice" href="{c2}"/>
+      <image x="716" y="16" width="188" height="280" preserveAspectRatio="xMidYMid slice" href="{c3}"/>
+      <line x1="525.5" y1="16" x2="525.5" y2="296" stroke="#070B14" stroke-width="2.5"/>
+      <line x1="715.5" y1="16" x2="715.5" y2="296" stroke="#070B14" stroke-width="2.5"/>
+
+      <rect x="346" y="26" width="88" height="22" rx="6" fill="#070B14" fill-opacity="0.84" stroke="#10B981" stroke-opacity="0.7"/>
+      <text x="390" y="40" text-anchor="middle" font-family="{MONO}" font-size="9.5" font-weight="700" fill="#34D399">63 µm CELL</text>
+
+      <rect x="536" y="26" width="102" height="22" rx="6" fill="#070B14" fill-opacity="0.84" stroke="#F59E0B" stroke-opacity="0.7"/>
+      <text x="587" y="40" text-anchor="middle" font-family="{MONO}" font-size="9.5" font-weight="700" fill="#FBBF24">PLANET EARTH</text>
+
+      <rect x="726" y="26" width="96" height="22" rx="6" fill="#070B14" fill-opacity="0.84" stroke="#38BDF8" stroke-opacity="0.7"/>
+      <text x="774" y="40" text-anchor="middle" font-family="{MONO}" font-size="9.5" font-weight="700" fill="#7DD3FC">11 AU ORBIT</text>
+
+      <!-- Continuous Scale Ruler -->
+      <rect x="348" y="260" width="544" height="26" rx="8" fill="#070B14" fill-opacity="0.86" stroke="#FFFFFF" stroke-opacity="0.16"/>
+      <line x1="366" y1="273" x2="874" y2="273" stroke="#34D399" stroke-opacity="0.35" stroke-width="1"/>
+      <circle cx="382" cy="273" r="3" fill="#34D399"/>
+      <text x="392" y="276" font-family="{MONO}" font-size="9.5" font-weight="700" fill="#E2E8F0">63 µm Cell</text>
+      <circle cx="516" cy="273" r="3" fill="#FBBF24"/>
+      <text x="526" y="276" font-family="{MONO}" font-size="9.5" font-weight="700" fill="#E2E8F0">Bay Ridge Block</text>
+      <circle cx="672" cy="273" r="3" fill="#F59E0B"/>
+      <text x="682" y="276" font-family="{MONO}" font-size="9.5" font-weight="700" fill="#E2E8F0">12,742 km Earth</text>
+      <circle cx="818" cy="273" r="3" fill="#38BDF8"/>
+      <text x="828" y="276" font-family="{MONO}" font-size="9.5" font-weight="700" fill="#E2E8F0">11 AU</text>
+    </g>
+    <rect x="336.5" y="16.5" width="567" height="279" rx="14" stroke="{t['border']}" stroke-opacity="{t['border_op']}"/>
+  </g>
+  <rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="20" stroke="{t['border']}" stroke-opacity="{t['border_op']}"/>
+</svg>"""
+
+
+# ---------------------------------------------------------------------------
+# 1C. WIDESCREEN FLAGSHIP SPOTLIGHT #2: EUGENEICKS (920 x 296)
+# ---------------------------------------------------------------------------
+def build_flagship_eugeneicks_wide(theme: str) -> str:
+    t = THEMES[theme]
+    rose, rose2 = t["accents"]["arcade"]
+    uid = f"flag_eug_{theme}"
+    w, h = 920, 296
+    img_title = b64_img("eugeneicks-title.jpg")
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none">
+{base_defs(uid, w, h, 20, theme, rose, rose2, 720, 148)}
+  <defs>
+    <clipPath id="fe_vp_{uid}"><rect x="16" y="16" width="568" height="264" rx="14"/></clipPath>
+    <linearGradient id="fe_fade_{uid}" x1="0" y1="226" x2="0" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0.88"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#clip_{uid})">
+    <rect width="{w}" height="{h}" fill="url(#bg_{uid})"/>
+    <rect width="{w}" height="{h}" fill="url(#glow_{uid})"/>
+    <rect x="0" y="0" width="{w}" height="2.5" fill="url(#topedge_{uid})"/>
+
+    <!-- Left Widescreen Full-Bleed Arcade Hero (exact 2.15:1 aspect match, zero cropping) -->
+    <g clip-path="url(#fe_vp_{uid})">
+      <image x="16" y="16" width="568" height="264" preserveAspectRatio="xMidYMid slice" href="{img_title}"/>
+      <rect x="16" y="226" width="568" height="54" fill="url(#fe_fade_{uid})"/>
+
+      <rect x="26" y="248" width="150" height="22" rx="6" fill="#070B14" fill-opacity="0.86" stroke="#FB7185" stroke-opacity="0.72"/>
+      <circle cx="38" cy="259" r="3" fill="#FB7185"/>
+      <text x="48" y="262.5" font-family="{MONO}" font-size="9" font-weight="700" fill="#FDA4AF">6.9" APP STORE HERO</text>
+
+      <rect x="444" y="248" width="130" height="22" rx="6" fill="#070B14" fill-opacity="0.86" stroke="#F59E0B" stroke-opacity="0.72"/>
+      <text x="509" y="262.5" text-anchor="middle" font-family="{MONO}" font-size="9" font-weight="700" fill="#FBBF24">OFFLINE + GAME CENTER</text>
+    </g>
+    <rect x="16.5" y="16.5" width="567" height="263" rx="14" stroke="{t['border']}" stroke-opacity="{t['border_op']}"/>
+
+    <!-- Right Editorial Column -->
+    <g transform="translate(604, 0)">
+      <circle cx="6" cy="42" r="3.8" fill="{rose}"/>
+      <text x="18" y="46" font-family="{MONO}" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="{rose}">FLAGSHIP 02 · IOS &amp; WEB ARCADE</text>
+
+      <text x="0" y="90" font-family="{SANS}" font-size="33" font-weight="800" letter-spacing="-1.0" fill="{t['ink']}">EUGENEICKS</text>
+
+      <text x="0" y="122" font-family="{SANS}" font-size="14.5" fill="{t['sub']}">
+        <tspan x="0" dy="0">Comedic urgent-care wave-survival</tspan>
+        <tspan x="0" dy="22">game with 4 playable Pals, boss waves,</tspan>
+        <tspan x="0" dy="22">daily shifts, and native Game Center.</tspan>
+      </text>
+
+      <!-- Spec pills -->
+      <rect x="0" y="186" width="146" height="26" rx="7" fill="{rose}" fill-opacity="{t['pill_bg_op']}" stroke="{rose}" stroke-opacity="{t['pill_bd_op']}"/>
+      <text x="73" y="203" text-anchor="middle" font-family="{MONO}" font-size="10.5" font-weight="600" fill="{rose}">Phaser 3.90 · SwiftUI</text>
+
+      <rect x="154" y="186" width="136" height="26" rx="7" fill="{rose}" fill-opacity="{t['pill_bg_op']}" stroke="{rose}" stroke-opacity="{t['pill_bd_op']}"/>
+      <text x="222" y="203" text-anchor="middle" font-family="{MONO}" font-size="10.5" font-weight="600" fill="{rose}">iPhone · iPad · Web</text>
+
+      <!-- Primary CTA -->
+      <rect x="0" y="232" width="170" height="38" rx="10" fill="{rose}"/>
+      <text x="85" y="256" text-anchor="middle" font-family="{SANS}" font-size="14" font-weight="800" fill="#FFFFFF">Play Live Shift ↗</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="20" stroke="{t['border']}" stroke-opacity="{t['border_op']}"/>
 </svg>"""
 
 
@@ -1003,7 +1112,8 @@ def main() -> None:
     for theme in ("dark", "light"):
         t = THEMES[theme]
         write_svg(f"profile-{theme}.svg", build_profile_hero(theme))
-        write_svg(f"metrics-{theme}.svg", build_metrics_strip(theme))
+        write_svg(f"cards/world-simulator-wide-{theme}.svg", build_flagship_world_wide(theme))
+        write_svg(f"cards/eugeneicks-wide-{theme}.svg", build_flagship_eugeneicks_wide(theme))
         write_svg(f"architecture-{theme}.svg", build_architecture(theme))
         write_svg(f"dividers/rule-{theme}.svg", build_divider(theme))
 

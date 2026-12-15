@@ -8,39 +8,41 @@
 
 <br/><br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/metrics-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/metrics-light.svg">
-  <img alt="6 Flagship Builds · 63 µm to 11 AU · $0 Cloud AI · Swift, Rust, TypeScript, Python" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/metrics-dark.svg" width="100%">
-</picture>
-
-<br/><br/>
-
 **Try live in your browser:** [World Simulator ↗](https://ndabney562.github.io/world-simulator/) · [EUGENEICKS ↗](https://ndabney562.github.io/eugeneicks/) · [HiveMind ↗](https://ndabney562.github.io/hivemind-app/) · [Agent Builder ↗](https://agent-builder.drapery-21-land.workers.dev) · [HiveTempo Studio ↗](https://ndabney562.github.io/hivetempo-site/)
 
-[Featured Projects](#featured-projects) · [How Everything Connects](#how-everything-connects) · [Packages & Mac Tools](#packages--mac-tools)
+[Flagship Builds](#flagship-builds) · [Apps & AI](#apps--ai) · [Architecture](#how-everything-connects) · [Packages & Mac Tools](#packages--mac-tools)
 
 </div>
 
 <br/>
 
-## Featured Projects
+## Flagship Builds
 
 <p align="center">
   <a href="https://ndabney562.github.io/world-simulator/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/world-simulator-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/world-simulator-light.svg">
-      <img alt="World Simulator — Continuous-scale 3D world from a 63 µm human cell to Planet Earth and the solar system" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/world-simulator-dark.svg" width="420">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/world-simulator-wide-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/world-simulator-wide-light.svg">
+      <img alt="World Simulator — Continuous-scale 3D world from a 63 µm human cell to Planet Earth and the solar system" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/world-simulator-wide-dark.svg" width="100%">
     </picture>
   </a>
+</p>
+
+<p align="center">
   <a href="https://ndabney562.github.io/eugeneicks/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/eugeneicks-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/eugeneicks-light.svg">
-      <img alt="EUGENEICKS — Comedic urgent-care wave-survival arcade game for iPhone, iPad, and web" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/eugeneicks-dark.svg" width="420">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/eugeneicks-wide-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/eugeneicks-wide-light.svg">
+      <img alt="EUGENEICKS — Comedic urgent-care wave-survival arcade game for iPhone, iPad, and web" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/eugeneicks-wide-dark.svg" width="100%">
     </picture>
   </a>
+</p>
+
+<br/>
+
+## Apps & AI
+
+<p align="center">
   <a href="https://ndabney562.github.io/hivetempo-site/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivetempo-site-dark.svg">
