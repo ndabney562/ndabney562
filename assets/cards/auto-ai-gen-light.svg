@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="430" viewBox="0 0 440 430" fill="none">
+  <style>@keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } } .blink_cur { animation: blink 1.1s steps(1, end) infinite; }</style>
 
   <defs>
     <linearGradient id="bg_card_auto-ai-gen_light" x1="0" y1="0" x2="440" y2="430" gradientUnits="userSpaceOnUse">
@@ -55,17 +56,28 @@
       <text x="26" y="64" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#0284C7">[plan]</text>
       <text x="86" y="64" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#E2E8F0">Scoped task → 3 atomic file edits</text>
 
-      <text x="26" y="90" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#7C3AED">[write]</text>
-      <text x="86" y="90" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#E2E8F0">Claude branch patch (+142 / -28)</text>
+      <text x="26" y="88" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#7C3AED">[write]</text>
+      <text x="86" y="88" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#E2E8F0">Claude branch patch (+142 / -28)</text>
 
-      <text x="26" y="116" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#D97706">[review]</text>
-      <text x="86" y="116" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#E2E8F0">Cross-model audit (OpenAI) · 0 P1</text>
+      <text x="26" y="112" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#D97706">[review]</text>
+      <text x="86" y="112" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#E2E8F0">Cross-model audit (OpenAI) · 0 P1</text>
 
-      <text x="26" y="142" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#059669">[tests]</text>
-      <text x="86" y="142" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#34D399">42 / 42 unit &amp; E2E checks passed</text>
+      <text x="26" y="136" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#059669">[tests]</text>
+      <text x="86" y="136" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#34D399">42 / 42 unit &amp; E2E checks passed</text>
 
-      <rect x="26" y="164" width="388" height="36" rx="8" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.5"/>
-      <text x="40" y="186" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#34D399">✓ PR #48 opened &amp; verified — ready to merge</text>
+      <rect x="26" y="154" width="388" height="34" rx="8" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.5"/>
+      <text x="40" y="175" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#34D399">✓ PR #48 opened &amp; verified</text>
+      <rect class="blink_cur" x="242" y="164" width="7" height="14" rx="1.5" fill="#34D399"/>
+
+      <!-- Pipeline status strip -->
+      <rect x="26" y="198" width="90" height="22" rx="6" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.4"/>
+      <text x="71" y="212" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#7DD3FC">PLAN ✓</text>
+      <rect x="125" y="198" width="90" height="22" rx="6" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.4"/>
+      <text x="170" y="212" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#C4B5FD">WRITE ✓</text>
+      <rect x="224" y="198" width="90" height="22" rx="6" fill="#F59E0B" fill-opacity="0.12" stroke="#F59E0B" stroke-opacity="0.4"/>
+      <text x="269" y="212" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#FBBF24">AUDIT ✓</text>
+      <rect x="323" y="198" width="91" height="22" rx="6" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.5"/>
+      <text x="368" y="212" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="700" fill="#34D399">MERGE ✓</text>
       
     </g>
     <rect x="12.5" y="12.5" width="415" height="225" rx="12" stroke="#0F172A" stroke-opacity="0.10"/>
