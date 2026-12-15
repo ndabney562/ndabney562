@@ -1,39 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="256" viewBox="0 0 920 256" fill="none">
+
   <defs>
-    <linearGradient id="bg_light_hive_900x250_78856" x1="0" y1="0" x2="900" y2="250" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FAFAF9"/>
-      <stop offset="100%" stop-color="#EEF2F6"/>
+    <linearGradient id="bg_ban_hivetempo-site_light" x1="0" y1="0" x2="920" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F4F7FB"/>
     </linearGradient>
-    <radialGradient id="glow1_light_hive_900x250_78856" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(755 125) rotate(90) scale(220 320)">
-      <stop offset="0%" stop-color="#B45309" stop-opacity="0.14"/>
+    <radialGradient id="glow_ban_hivetempo-site_light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(740 128) rotate(90) scale(243 386)">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2_ban_hivetempo-site_light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(165 30) rotate(90) scale(179 276)">
+      <stop offset="0%" stop-color="#B45309" stop-opacity="0.07"/>
       <stop offset="100%" stop-color="#B45309" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid_light_hive_900x250_78856" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#0F172A" stroke-opacity="0.042" stroke-width="1"/>
+    <linearGradient id="topedge_ban_hivetempo-site_light" x1="0" y1="0" x2="920" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#D97706" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#B45309" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#B45309" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots_ban_hivetempo-site_light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#0F172A" fill-opacity="0.055"/>
     </pattern>
-    <clipPath id="clip_light_hive_900x250_78856">
-      <rect x="0.5" y="0.5" width="899" height="249" rx="18"/>
+    <clipPath id="clip_ban_hivetempo-site_light">
+      <rect x="0.5" y="0.5" width="919" height="255" rx="20"/>
     </clipPath>
   </defs>
-  <g clip-path="url(#clip_light_hive_900x250_78856)">
-    <rect width="900" height="250" fill="url(#bg_light_hive_900x250_78856)"/>
-    <rect width="900" height="250" fill="url(#grid_light_hive_900x250_78856)"/>
-    <rect width="900" height="250" fill="url(#glow1_light_hive_900x250_78856)"/>
-    <rect x="0" y="0" width="6" height="250" fill="#B45309"/>
-    
-    <text x="52" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.0" fill="#B45309">IPHONE STUDIO · LIVE SITE</text>
-    <text x="52" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8" fill="#0F172A">HiveTempo Studio</text>
-    <text x="52" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#334155"><tspan x="52" dy="0">One iPhone studio to publish and grow</tspan><tspan x="52" dy="25">every social channel you run</tspan></text>
-  <rect x="52" y="198" width="350" height="30" rx="8" fill="#B45309" fill-opacity="0.16" stroke="#B45309" stroke-opacity="0.50"/>
-  <text x="67" y="217" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.6" fill="#B45309">YouTube · Instagram · TikTok · Pinterest</text>
-  <g transform="translate(755,125)" opacity="0.96">
-    <rect x="-94" y="-60" width="188" height="120" rx="14" fill="#FFFFFF" fill-opacity="0.92" stroke="#B45309" stroke-width="1.8"/>
-    <rect x="-76" y="-40" width="96" height="20" rx="6" fill="#B45309" fill-opacity="0.22"/>
-    <rect x="-76" y="-10" width="152" height="20" rx="6" fill="#D97706" fill-opacity="0.14"/>
-    <rect x="-76" y="20" width="114" height="20" rx="6" fill="#B45309" fill-opacity="0.14"/>
-    <circle cx="56" cy="-28" r="17" fill="none" stroke="#B45309" stroke-width="4" stroke-dasharray="85 30"/>
-    <text x="56" y="-24" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#B45309">LIVE</text>
+  <g clip-path="url(#clip_ban_hivetempo-site_light)">
+    <rect width="920" height="256" fill="url(#bg_ban_hivetempo-site_light)"/>
+    <rect width="920" height="256" fill="url(#dots_ban_hivetempo-site_light)"/>
+    <rect width="920" height="256" fill="url(#glow_ban_hivetempo-site_light)"/>
+    <rect x="0" y="0" width="920" height="2.5" fill="url(#topedge_ban_hivetempo-site_light)"/>
+
+    <!-- Left Copy -->
+    <circle cx="52" cy="48" r="4" fill="#D97706"/>
+    <text x="65" y="52" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#D97706">IPHONE STUDIO · LIVE SITE</text>
+
+    <text x="48" y="112" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1.2" fill="#0F172A">HiveTempo Studio</text>
+
+    <text x="48" y="148" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#334155">One iPhone studio to publish and grow every social channel you run</text>
+
+    <rect x="48" y="186" width="338" height="32" rx="9" fill="#D97706" fill-opacity="0.10" stroke="#D97706" stroke-opacity="0.30"/>
+    <text x="65" y="206" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#D97706">YouTube · Instagram · TikTok · Pinterest</text>
+
+    <!-- Right Domain Showcase Frame -->
+    <g transform="translate(652, 34)">
+      <rect x="0" y="0" width="224" height="188" rx="16" fill="#FFFFFF" fill-opacity="0.94" stroke="#D97706" stroke-opacity="0.34"/>
+      
+      <g transform="translate(22, 24)">
+        <rect x="0" y="0" width="180" height="32" rx="8" fill="#D97706" fill-opacity="0.15" stroke="#D97706" stroke-opacity="0.5"/>
+        <circle cx="16" cy="16" r="4" fill="#10B981"/>
+        <text x="28" y="20" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#0F172A">STUDIO QUEUE · LIVE</text>
+        <rect x="0" y="44" width="84" height="36" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.4"/>
+        <text x="42" y="66" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#D97706">YOUTUBE</text>
+        <rect x="96" y="44" width="84" height="36" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-opacity="0.4"/>
+        <text x="138" y="66" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#D97706">IG · TIKTOK</text>
+        <rect x="0" y="90" width="180" height="30" rx="8" fill="#FFFFFF" stroke="#0F172A" stroke-opacity="0.10"/>
+        <text x="90" y="109" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#334155">AI COACH · OFFICIAL OAUTH</text>
+      </g>
+      <text x="112" y="168" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#64748B">IPHONE PUBLISHING</text>
+    </g>
   </g>
-  </g>
-  <rect x="0.5" y="0.5" width="899" height="249" rx="18" stroke="#0F172A" stroke-opacity="0.14"/>
+  <rect x="0.5" y="0.5" width="919" height="255" rx="20" stroke="#0F172A" stroke-opacity="0.10"/>
 </svg>

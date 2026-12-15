@@ -1,40 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="256" viewBox="0 0 920 256" fill="none">
+
   <defs>
-    <linearGradient id="bg_dark_ai-systems_900x250_23269" x1="0" y1="0" x2="900" y2="250" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#090D16"/>
-      <stop offset="100%" stop-color="#111827"/>
+    <linearGradient id="bg_ban_local-trainer_dark" x1="0" y1="0" x2="920" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0D1526"/>
     </linearGradient>
-    <radialGradient id="glow1_dark_ai-systems_900x250_23269" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(755 125) rotate(90) scale(220 320)">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+    <radialGradient id="glow_ban_local-trainer_dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(740 128) rotate(90) scale(243 386)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid_dark_ai-systems_900x250_23269" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.032" stroke-width="1"/>
+    <radialGradient id="glow2_ban_local-trainer_dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(165 30) rotate(90) scale(179 276)">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topedge_ban_local-trainer_dark" x1="0" y1="0" x2="920" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#7DD3FC" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots_ban_local-trainer_dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#FFFFFF" fill-opacity="0.065"/>
     </pattern>
-    <clipPath id="clip_dark_ai-systems_900x250_23269">
-      <rect x="0.5" y="0.5" width="899" height="249" rx="18"/>
+    <clipPath id="clip_ban_local-trainer_dark">
+      <rect x="0.5" y="0.5" width="919" height="255" rx="20"/>
     </clipPath>
   </defs>
-  <g clip-path="url(#clip_dark_ai-systems_900x250_23269)">
-    <rect width="900" height="250" fill="url(#bg_dark_ai-systems_900x250_23269)"/>
-    <rect width="900" height="250" fill="url(#grid_dark_ai-systems_900x250_23269)"/>
-    <rect width="900" height="250" fill="url(#glow1_dark_ai-systems_900x250_23269)"/>
-    <rect x="0" y="0" width="6" height="250" fill="#38BDF8"/>
-    
-    <text x="52" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.0" fill="#38BDF8">FREE MAC AI TRAINING</text>
-    <text x="52" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8" fill="#F8FAFC">Local Trainer</text>
-    <text x="52" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#CBD5E1"><tspan x="52" dy="0">Train smarter AI models right on your Mac</tspan><tspan x="52" dy="25">— for free, with no cloud fees</tspan></text>
-  <rect x="52" y="198" width="254" height="30" rx="8" fill="#38BDF8" fill-opacity="0.16" stroke="#38BDF8" stroke-opacity="0.50"/>
-  <text x="67" y="217" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.6" fill="#38BDF8">Private · Apple Silicon · $0</text>
-  <g transform="translate(755,125)" opacity="0.96">
-    <rect x="-100" y="-62" width="200" height="124" rx="14" fill="#0F172A" fill-opacity="0.88" stroke="#FFFFFF" stroke-opacity="0.16"/>
-    <line x1="-78" y1="32" x2="78" y2="32" stroke="#94A3B8" stroke-opacity="0.4" stroke-width="1.2"/>
-    <path d="M -78 -22 C -36 -20, -8 10, 78 24" fill="none" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
-    <circle cx="78" cy="24" r="5" fill="#10B981"/>
-    <rect x="-14" y="-44" width="96" height="26" rx="6" fill="#10B981" fill-opacity="0.18" stroke="#10B981" stroke-opacity="0.6"/>
-    <text x="34" y="-27" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#10B981">$0 ON MAC</text>
-    <text x="-78" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#94A3B8">PRIVATE · NO CLOUD FEES</text>
+  <g clip-path="url(#clip_ban_local-trainer_dark)">
+    <rect width="920" height="256" fill="url(#bg_ban_local-trainer_dark)"/>
+    <rect width="920" height="256" fill="url(#dots_ban_local-trainer_dark)"/>
+    <rect width="920" height="256" fill="url(#glow_ban_local-trainer_dark)"/>
+    <rect x="0" y="0" width="920" height="2.5" fill="url(#topedge_ban_local-trainer_dark)"/>
+
+    <!-- Left Copy -->
+    <circle cx="52" cy="48" r="4" fill="#38BDF8"/>
+    <text x="65" y="52" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#38BDF8">FREE MAC AI TRAINING</text>
+
+    <text x="48" y="112" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1.2" fill="#F8FAFC">Local Trainer</text>
+
+    <text x="48" y="148" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#CBD5E1">Train smarter AI models right on your Mac — for free, with no cloud fees</text>
+
+    <rect x="48" y="186" width="247" height="32" rx="9" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.38"/>
+    <text x="65" y="206" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#38BDF8">Private · Apple Silicon · $0</text>
+
+    <!-- Right Domain Showcase Frame -->
+    <g transform="translate(652, 34)">
+      <rect x="0" y="0" width="224" height="188" rx="16" fill="#0E172A" fill-opacity="0.86" stroke="#38BDF8" stroke-opacity="0.34"/>
+      
+      <g transform="translate(112, 84)">
+        <rect x="-38" y="-38" width="76" height="76" rx="14" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-width="2"/>
+        <rect x="-20" y="-20" width="40" height="40" rx="8" fill="#070B14" stroke="#7DD3FC" stroke-width="1.4"/>
+        <text x="0" y="5" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="800" fill="#38BDF8">$0</text>
+        <line x1="-50" y1="-16" x2="-38" y2="-16" stroke="#38BDF8" stroke-width="2"/>
+        <line x1="-50" y1="0" x2="-38" y2="0" stroke="#38BDF8" stroke-width="2"/>
+        <line x1="-50" y1="16" x2="-38" y2="16" stroke="#38BDF8" stroke-width="2"/>
+        <line x1="38" y1="-16" x2="50" y2="-16" stroke="#38BDF8" stroke-width="2"/>
+        <line x1="38" y1="0" x2="50" y2="0" stroke="#38BDF8" stroke-width="2"/>
+        <line x1="38" y1="16" x2="50" y2="16" stroke="#38BDF8" stroke-width="2"/>
+      </g>
+      <text x="112" y="166" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#94A3B8">APPLE SILICON · PRIVATE</text>
+    </g>
   </g>
-  </g>
-  <rect x="0.5" y="0.5" width="899" height="249" rx="18" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <rect x="0.5" y="0.5" width="919" height="255" rx="20" stroke="#FFFFFF" stroke-opacity="0.11"/>
 </svg>

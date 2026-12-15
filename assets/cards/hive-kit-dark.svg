@@ -1,34 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="210" viewBox="0 0 440 210" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="430" viewBox="0 0 440 430" fill="none">
+
   <defs>
-    <linearGradient id="bg_card_dark_hive_24298" x1="0" y1="0" x2="440" y2="210" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#090D16"/>
-      <stop offset="100%" stop-color="#111827"/>
+    <linearGradient id="bg_card_hive-kit_dark" x1="0" y1="0" x2="440" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0D1526"/>
     </linearGradient>
-    <radialGradient id="glow_card_dark_hive_24298" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(376 86) rotate(90) scale(110 130)">
-      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.24"/>
+    <radialGradient id="glow_card_hive-kit_dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(360 320) rotate(90) scale(408 184)">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
     </radialGradient>
-    <clipPath id="clip_card_dark_hive_24298">
-      <rect x="0.5" y="0.5" width="439" height="209" rx="16"/>
+    <radialGradient id="glow2_card_hive-kit_dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(79 51) rotate(90) scale(301 132)">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topedge_card_hive-kit_dark" x1="0" y1="0" x2="440" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#F59E0B" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#FBBF24" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots_card_hive-kit_dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#FFFFFF" fill-opacity="0.065"/>
+    </pattern>
+    <clipPath id="clip_card_hive-kit_dark">
+      <rect x="0.5" y="0.5" width="439" height="429" rx="18"/>
     </clipPath>
   </defs>
-  <g clip-path="url(#clip_card_dark_hive_24298)">
-    <rect width="440" height="210" fill="url(#bg_card_dark_hive_24298)"/>
-    <rect width="440" height="210" fill="url(#glow_card_dark_hive_24298)"/>
-    <rect x="0" y="0" width="440" height="4" fill="#F59E0B"/>
-    <circle cx="28" cy="34" r="4" fill="#F59E0B"/>
-    <text x="40" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.3" fill="#F59E0B">SHARED APP ENGINE</text>
-    <text x="24" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.4" fill="#F8FAFC">HiveKit</text>
-    <text x="24" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#CBD5E1">The behind-the-scenes sync and</text>
-    <text x="24" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#CBD5E1">sign-in engine shared by Hive apps.</text>
-    <rect x="24" y="156" width="140" height="28" rx="7" fill="#F59E0B" fill-opacity="0.15" stroke="#F59E0B" stroke-opacity="0.45"/>
-    <text x="36" y="174" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#F59E0B">iPhone &amp; Mac</text>
-    <text x="416" y="174" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Explore →</text>
-    
-  <g transform="translate(376,86) scale(0.56)" opacity="0.96">
-    <polygon points="0,-44 38,-22 38,22 0,44 -38,22 -38,-22" fill="#F59E0B" fill-opacity="0.12" stroke="#F59E0B" stroke-width="2.2"/>
-    <circle cx="0" cy="0" r="6" fill="#F59E0B"/>
+  <defs>
+    <linearGradient id="fade_card_hive-kit_dark" x1="0" y1="186" x2="0" y2="246" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A101E" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0A101E" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="vp_card_hive-kit_dark">
+      <rect x="12" y="12" width="416" height="226" rx="12"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip_card_hive-kit_dark)">
+    <rect width="440" height="430" fill="url(#bg_card_hive-kit_dark)"/>
+    <rect width="440" height="430" fill="url(#glow_card_hive-kit_dark)"/>
+    <rect x="0" y="0" width="440" height="2.5" fill="url(#topedge_card_hive-kit_dark)"/>
+
+    <!-- Top Showcase Viewport (inset glass frame) -->
+    <g clip-path="url(#vp_card_hive-kit_dark)">
+      
+      <rect x="12" y="12" width="416" height="226" fill="#0B1222"/>
+      <!-- Radiating sync paths -->
+      <path d="M 118 74 C 154 74, 158 118, 178 118" stroke="#F59E0B" stroke-width="1.8" stroke-opacity="0.75" fill="none"/>
+      <path d="M 118 164 C 154 164, 158 118, 178 118" stroke="#38BDF8" stroke-width="1.8" stroke-opacity="0.75" fill="none"/>
+      <path d="M 262 118 C 282 118, 286 74, 322 74" stroke="#10B981" stroke-width="1.8" stroke-opacity="0.75" fill="none"/>
+      <path d="M 262 118 C 282 118, 286 164, 322 164" stroke="#F59E0B" stroke-width="1.8" stroke-opacity="0.75" fill="none"/>
+
+      <!-- Left nodes -->
+      <rect x="30" y="50" width="88" height="48" rx="11" fill="#111B33" stroke="#F59E0B" stroke-opacity="0.5"/>
+      <text x="74" y="71" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Keychain</text>
+      <text x="74" y="87" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#F59E0B">SINGLE SIGN-IN</text>
+
+      <rect x="30" y="140" width="88" height="48" rx="11" fill="#111B33" stroke="#38BDF8" stroke-opacity="0.5"/>
+      <text x="74" y="161" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">iCloud</text>
+      <text x="74" y="177" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#38BDF8">LIVE SYNC</text>
+
+      <!-- Center Hub -->
+      <rect x="178" y="86" width="84" height="64" rx="14" fill="#F59E0B" fill-opacity="0.16" stroke="#F59E0B" stroke-width="1.8"/>
+      <text x="220" y="114" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#F8FAFC">HiveKit</text>
+      <text x="220" y="133" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#F59E0B">SWIFT PKG</text>
+
+      <!-- Right nodes -->
+      <rect x="322" y="50" width="88" height="48" rx="11" fill="#111B33" stroke="#10B981" stroke-opacity="0.5"/>
+      <text x="366" y="71" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">iPhone</text>
+      <text x="366" y="87" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#10B981">HIVE APPS</text>
+
+      <rect x="322" y="140" width="88" height="48" rx="11" fill="#111B33" stroke="#F59E0B" stroke-opacity="0.5"/>
+      <text x="366" y="161" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Mac</text>
+      <text x="366" y="177" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#F59E0B">SHARED CORE</text>
+      <rect x="12" y="186" width="416" height="52" fill="url(#fade_card_hive-kit_dark)"/>
+    </g>
+    <rect x="12.5" y="12.5" width="415" height="225" rx="12" stroke="#FFFFFF" stroke-opacity="0.11"/>
+
+    <!-- Card Body -->
+    <g>
+      <circle cx="28" cy="264" r="3.5" fill="#F59E0B"/>
+      <text x="39" y="268" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.3" fill="#F59E0B">SHARED APP ENGINE</text>
+
+      <text x="24" y="302" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.6" fill="#F8FAFC">HiveKit</text>
+
+      <text x="24" y="330" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#CBD5E1">The behind-the-scenes sync and</text>
+      <text x="24" y="351" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#CBD5E1">sign-in engine shared by Hive apps.</text>
+
+      <!-- Footer row -->
+      <rect x="24" y="376" width="122" height="30" rx="8" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-opacity="0.38"/>
+      <text x="37" y="395" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#F59E0B">iPhone &amp; Mac</text>
+
+      <rect x="306" y="376" width="110" height="30" rx="8" fill="#F8FAFC" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.18"/>
+      <text x="361" y="395" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Explore ↗</text>
+    </g>
   </g>
-  </g>
-  <rect x="0.5" y="0.5" width="439" height="209" rx="16" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <rect x="0.5" y="0.5" width="439" height="429" rx="18" stroke="#FFFFFF" stroke-opacity="0.11"/>
 </svg>

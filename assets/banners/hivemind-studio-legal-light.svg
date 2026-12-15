@@ -1,37 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="256" viewBox="0 0 920 256" fill="none">
+
   <defs>
-    <linearGradient id="bg_light_hive_900x250_28660" x1="0" y1="0" x2="900" y2="250" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FAFAF9"/>
-      <stop offset="100%" stop-color="#EEF2F6"/>
+    <linearGradient id="bg_ban_hivemind-studio-legal_light" x1="0" y1="0" x2="920" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F4F7FB"/>
     </linearGradient>
-    <radialGradient id="glow1_light_hive_900x250_28660" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(755 125) rotate(90) scale(220 320)">
-      <stop offset="0%" stop-color="#B45309" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#B45309" stop-opacity="0"/>
+    <radialGradient id="glow_ban_hivemind-studio-legal_light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(740 128) rotate(90) scale(243 386)">
+      <stop offset="0%" stop-color="#475569" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#475569" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid_light_hive_900x250_28660" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#0F172A" stroke-opacity="0.042" stroke-width="1"/>
+    <radialGradient id="glow2_ban_hivemind-studio-legal_light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(165 30) rotate(90) scale(179 276)">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#334155" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topedge_ban_hivemind-studio-legal_light" x1="0" y1="0" x2="920" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#475569" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#475569" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#334155" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#334155" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots_ban_hivemind-studio-legal_light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#0F172A" fill-opacity="0.055"/>
     </pattern>
-    <clipPath id="clip_light_hive_900x250_28660">
-      <rect x="0.5" y="0.5" width="899" height="249" rx="18"/>
+    <clipPath id="clip_ban_hivemind-studio-legal_light">
+      <rect x="0.5" y="0.5" width="919" height="255" rx="20"/>
     </clipPath>
   </defs>
-  <g clip-path="url(#clip_light_hive_900x250_28660)">
-    <rect width="900" height="250" fill="url(#bg_light_hive_900x250_28660)"/>
-    <rect width="900" height="250" fill="url(#grid_light_hive_900x250_28660)"/>
-    <rect width="900" height="250" fill="url(#glow1_light_hive_900x250_28660)"/>
-    <rect x="0" y="0" width="6" height="250" fill="#B45309"/>
-    
-    <text x="52" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.0" fill="#B45309">LEGAL &amp; PRIVACY</text>
-    <text x="52" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8" fill="#0F172A">HiveMind Legal</text>
-    <text x="52" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#334155"><tspan x="52" dy="0">Terms of service and privacy policies for</tspan><tspan x="52" dy="25">HiveMind apps</tspan></text>
-  <rect x="52" y="198" width="160" height="30" rx="8" fill="#B45309" fill-opacity="0.16" stroke="#B45309" stroke-opacity="0.50"/>
-  <text x="67" y="217" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.6" fill="#B45309">Privacy &amp; Terms</text>
-  <g transform="translate(755,125) scale(0.96)" opacity="0.96">
-    <rect x="-58" y="-36" width="116" height="72" rx="10" fill="#FFFFFF" fill-opacity="0.92" stroke="#B45309" stroke-width="2"/>
-    <rect x="-42" y="-12" width="38" height="32" rx="5" fill="#B45309" fill-opacity="0.22"/>
-    <line x1="6" y1="-4" x2="42" y2="-4" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/>
-    <line x1="6" y1="10" x2="36" y2="10" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/>
+  <g clip-path="url(#clip_ban_hivemind-studio-legal_light)">
+    <rect width="920" height="256" fill="url(#bg_ban_hivemind-studio-legal_light)"/>
+    <rect width="920" height="256" fill="url(#dots_ban_hivemind-studio-legal_light)"/>
+    <rect width="920" height="256" fill="url(#glow_ban_hivemind-studio-legal_light)"/>
+    <rect x="0" y="0" width="920" height="2.5" fill="url(#topedge_ban_hivemind-studio-legal_light)"/>
+
+    <!-- Left Copy -->
+    <circle cx="52" cy="48" r="4" fill="#475569"/>
+    <text x="65" y="52" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#475569">LEGAL &amp; PRIVACY</text>
+
+    <text x="48" y="112" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1.2" fill="#0F172A">HiveMind Legal</text>
+
+    <text x="48" y="148" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#334155">Terms of service and privacy policies for HiveMind apps</text>
+
+    <rect x="48" y="186" width="148" height="32" rx="9" fill="#475569" fill-opacity="0.10" stroke="#475569" stroke-opacity="0.30"/>
+    <text x="65" y="206" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#475569">Privacy &amp; Terms</text>
+
+    <!-- Right Domain Showcase Frame -->
+    <g transform="translate(652, 34)">
+      <rect x="0" y="0" width="224" height="188" rx="16" fill="#FFFFFF" fill-opacity="0.94" stroke="#475569" stroke-opacity="0.34"/>
+      
+      <g transform="translate(112, 86)">
+        <circle cx="0" cy="0" r="38" fill="#475569" fill-opacity="0.14" stroke="#475569" stroke-width="2"/>
+        <circle cx="0" cy="0" r="18" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+        <circle cx="0" cy="0" r="5" fill="#475569"/>
+      </g>
+      <text x="112" y="166" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#64748B">NOAH DABNEY</text>
+    </g>
   </g>
-  </g>
-  <rect x="0.5" y="0.5" width="899" height="249" rx="18" stroke="#0F172A" stroke-opacity="0.14"/>
+  <rect x="0.5" y="0.5" width="919" height="255" rx="20" stroke="#0F172A" stroke-opacity="0.10"/>
 </svg>
