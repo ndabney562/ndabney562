@@ -39,14 +39,13 @@
     <circle cx="38" cy="34" r="3.5" fill="#A78BFA"/>
     <text x="50" y="38" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.5" fill="#A78BFA">HOW IT WORKS · ~10-MINUTE SETUP</text>
 
-    <!-- Flow connectors: 01 -> 02, 02 -> 03, 03 -> 04 -->
     <line x1="444" y1="103" x2="470" y2="103" stroke="#A78BFA" stroke-width="1.8" marker-end="url(#wfarr_wf_agent-builder_dark)"/>
     <path d="M 684 146 L 684 156 L 236 156 L 236 162" stroke="#A78BFA" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="4 3" fill="none" marker-end="url(#wfarr_wf_agent-builder_dark)"/>
     <line x1="444" y1="209" x2="470" y2="209" stroke="#A78BFA" stroke-width="1.8" marker-end="url(#wfarr_wf_agent-builder_dark)"/>
 
     
     <g>
-      <rect x="28" y="60" width="416" height="86" rx="14" fill="#0E172A" fill-opacity="0.86" stroke="#A78BFA" stroke-opacity="0.42" stroke-width="1.3"/>
+      <rect x="28" y="60" width="416" height="86" rx="14" fill="#0E172A" fill-opacity="0.88" stroke="#A78BFA" stroke-opacity="0.42" stroke-width="1.3"/>
       <rect x="42" y="76" width="32" height="32" rx="9" fill="#A78BFA" fill-opacity="0.14" stroke="#A78BFA" stroke-opacity="0.38"/>
       <text x="58" y="97" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="800" fill="#A78BFA">01</text>
       <text x="86" y="86" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#A78BFA">STEP 01 · PICK EGG</text>
@@ -54,7 +53,7 @@
       <text x="86" y="131" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Start right in your browser, no sign-up</text>
     </g>
     <g>
-      <rect x="476" y="60" width="416" height="86" rx="14" fill="#0E172A" fill-opacity="0.86" stroke="#C4B5FD" stroke-opacity="0.42" stroke-width="1.3"/>
+      <rect x="476" y="60" width="416" height="86" rx="14" fill="#0E172A" fill-opacity="0.88" stroke="#C4B5FD" stroke-opacity="0.42" stroke-width="1.3"/>
       <rect x="490" y="76" width="32" height="32" rx="9" fill="#C4B5FD" fill-opacity="0.14" stroke="#C4B5FD" stroke-opacity="0.38"/>
       <text x="506" y="97" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="800" fill="#C4B5FD">02</text>
       <text x="534" y="86" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#C4B5FD">STEP 02 · PERSONALIZE</text>
@@ -62,7 +61,7 @@
       <text x="534" y="131" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Choose how it talks and helps you</text>
     </g>
     <g>
-      <rect x="28" y="166" width="416" height="86" rx="14" fill="#0E172A" fill-opacity="0.86" stroke="#A78BFA" stroke-opacity="0.42" stroke-width="1.3"/>
+      <rect x="28" y="166" width="416" height="86" rx="14" fill="#0E172A" fill-opacity="0.88" stroke="#A78BFA" stroke-opacity="0.42" stroke-width="1.3"/>
       <rect x="42" y="182" width="32" height="32" rx="9" fill="#A78BFA" fill-opacity="0.14" stroke="#A78BFA" stroke-opacity="0.38"/>
       <text x="58" y="203" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="800" fill="#A78BFA">03</text>
       <text x="86" y="192" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#A78BFA">STEP 03 · BUILD</text>
@@ -70,7 +69,7 @@
       <text x="86" y="237" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Turns your choices into clear instructions</text>
     </g>
     <g>
-      <rect x="476" y="166" width="416" height="86" rx="14" fill="#0E172A" fill-opacity="0.86" stroke="#C4B5FD" stroke-opacity="0.42" stroke-width="1.3"/>
+      <rect x="476" y="166" width="416" height="86" rx="14" fill="#0E172A" fill-opacity="0.88" stroke="#C4B5FD" stroke-opacity="0.42" stroke-width="1.3"/>
       <rect x="490" y="182" width="32" height="32" rx="9" fill="#C4B5FD" fill-opacity="0.14" stroke="#C4B5FD" stroke-opacity="0.38"/>
       <text x="506" y="203" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="800" fill="#C4B5FD">04</text>
       <text x="534" y="192" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#C4B5FD">STEP 04 · PASTE</text>
