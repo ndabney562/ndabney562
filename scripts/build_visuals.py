@@ -147,7 +147,7 @@ def build_profile_hero(theme: str) -> str:
     title_grad_1 = "#CBD5E1" if theme == "dark" else "#334155"
 
     # Real 10-week GitHub contribution velocity (ndabney562, verified via GraphQL)
-    weeks = [243, 84, 78, 365, 138, 64, 26, 31, 296, 166]
+    weeks = [243, 84, 78, 365, 138, 64, 26, 31, 296, 179]
     max_w = max(weeks)
     x0, y_base, sw, sh = 18, 126, 298, 52
     pts = []
@@ -227,10 +227,10 @@ def build_profile_hero(theme: str) -> str:
 
       <!-- Top stat header -->
       <text x="18" y="26" font-family="{MONO}" font-size="9.5" font-weight="700" letter-spacing="1.3" fill="{t['muted']}">GITHUB SHIPPING VELOCITY</text>
-      <text x="18" y="56" font-family="{SANS}" font-size="28" font-weight="800" letter-spacing="-0.8" fill="{t['ink']}">1,491</text>
+      <text x="18" y="56" font-family="{SANS}" font-size="28" font-weight="800" letter-spacing="-0.8" fill="{t['ink']}">1,504</text>
       <text x="98" y="53" font-family="{SANS}" font-size="12" fill="{t['muted']}">contributions / yr</text>
       <rect x="242" y="34" width="74" height="22" rx="7" fill="{emerald}" fill-opacity="{t['pill_bg_op']}" stroke="{emerald}" stroke-opacity="{t['pill_bd_op']}"/>
-      <text x="279" y="49" text-anchor="middle" font-family="{MONO}" font-size="9.5" font-weight="700" fill="{emerald}">18 REPOS</text>
+      <text x="279" y="49" text-anchor="middle" font-family="{MONO}" font-size="9.5" font-weight="700" fill="{emerald}">21 REPOS</text>
 
       <!-- Real 10-week sparkline -->
       <line x1="18" y1="126" x2="316" y2="126" stroke="{t['border']}" stroke-opacity="0.10" stroke-width="1"/>
@@ -1183,7 +1183,7 @@ def main() -> None:
             ),
             (
                 "hive-kit", "hive", "SHARED SWIFT ENGINE", "HiveKit",
-                "Keychain sign-in, iCloud sync & CLI shared core",
+                "Keychain, iCloud sync, Hive Drop & CLI shared core",
                 f'<polygon points="0,-13 12,-6 12,6 0,13 -12,6 -12,-6" stroke="{amber}" stroke-width="2" fill="none"/><circle cx="0" cy="0" r="3" fill="{amber}"/>',
             ),
             (
