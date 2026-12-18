@@ -111,7 +111,7 @@ Everything in this portfolio is built on a single 16 GB Apple Silicon MacBook Pr
 
 <br/>
 
-## Packages & Mac Tools
+## Packages, 3D & Mac Tools
 
 <p align="center">
   <a href="https://github.com/ndabney562/hive-design">
@@ -126,6 +126,20 @@ Everything in this portfolio is built on a single 16 GB Apple Silicon MacBook Pr
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/hive-kit-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/hive-kit-light.svg">
       <img alt="HiveKit — Shared Swift Keychain sign-in, iCloud sync, and CLI core" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/hive-kit-dark.svg" width="420">
+    </picture>
+  </a>
+  <a href="https://github.com/ndabney562/local-tripo-3d">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/local-tripo-3d-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/local-tripo-3d-light.svg">
+      <img alt="LocalTripo3D — Zero-disk .GLB studio, Blender 5.3 add-on, and MCP server" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/local-tripo-3d-dark.svg" width="420">
+    </picture>
+  </a>
+  <a href="https://ndabney562.github.io/plane-boarding-sim/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/plane-boarding-sim-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/plane-boarding-sim-light.svg">
+      <img alt="Plane Boarding Sim — 144-passenger Steffen vs. Random boarding simulator" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/plane-boarding-sim-dark.svg" width="420">
     </picture>
   </a>
   <a href="https://github.com/ndabney562/local-trainer">

@@ -52,34 +52,34 @@
 
     <!-- Left Editorial Column -->
     <g>
-      <rect x="48" y="34" width="284" height="28" rx="14" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.38"/>
+      <rect x="48" y="34" width="328" height="28" rx="14" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.38"/>
       <circle class="pulse_hero_dark" cx="65" cy="48" r="4.2" fill="#10B981"/>
-      <text x="78" y="52" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4" fill="#10B981">BROOKLYN, NY · SHIPPING DAILY</text>
+      <text x="78" y="52" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.3" fill="#10B981">BROOKLYN, NY · NDABNEY562.GITHUB.IO</text>
 
       <text x="48" y="122" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="-2.1" fill="url(#name_hero_dark)">Noah Dabney</text>
 
       <text x="48" y="158" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#CBD5E1">
-        <tspan x="48" dy="0">Building native iOS &amp; Mac apps, continuous-scale</tspan>
-        <tspan x="48" dy="26">3D worlds, arcade games, and $0-cloud private AI.</tspan>
+        <tspan x="48" dy="0">Building 6 native Apple apps, continuous-scale 3D</tspan>
+        <tspan x="48" dy="26">worlds, Blender/MCP pipelines &amp; $0-API 5-AI tools.</tspan>
       </text>
 
       <!-- Four refined domain pills -->
       <g transform="translate(48, 218)">
-        <rect x="0" y="0" width="112" height="30" rx="9" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.38"/>
+        <rect x="0" y="0" width="122" height="30" rx="9" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.38"/>
         <circle cx="15" cy="15" r="3.3" fill="#10B981"/>
-        <text x="26" y="19" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#10B981">3D Worlds</text>
+        <text x="26" y="19" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#10B981">3D &amp; Blender</text>
 
-        <rect x="120" y="0" width="102" height="30" rx="9" fill="#FB7185" fill-opacity="0.14" stroke="#FB7185" stroke-opacity="0.38"/>
-        <circle cx="135" cy="15" r="3.3" fill="#FB7185"/>
-        <text x="146" y="19" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#FB7185">iOS Games</text>
+        <rect x="130" y="0" width="118" height="30" rx="9" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-opacity="0.38"/>
+        <circle cx="145" cy="15" r="3.3" fill="#F59E0B"/>
+        <text x="156" y="19" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#F59E0B">6 Hive Apps</text>
 
-        <rect x="230" y="0" width="118" height="30" rx="9" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-opacity="0.38"/>
-        <circle cx="245" cy="15" r="3.3" fill="#F59E0B"/>
-        <text x="256" y="19" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#F59E0B">SwiftUI Apps</text>
+        <rect x="256" y="0" width="104" height="30" rx="9" fill="#FB7185" fill-opacity="0.14" stroke="#FB7185" stroke-opacity="0.38"/>
+        <circle cx="271" cy="15" r="3.3" fill="#FB7185"/>
+        <text x="282" y="19" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#FB7185">iOS Games</text>
 
-        <rect x="356" y="0" width="108" height="30" rx="9" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.38"/>
-        <circle cx="371" cy="15" r="3.3" fill="#38BDF8"/>
-        <text x="382" y="19" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#38BDF8">Private AI</text>
+        <rect x="368" y="0" width="112" height="30" rx="9" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.38"/>
+        <circle cx="383" cy="15" r="3.3" fill="#38BDF8"/>
+        <text x="394" y="19" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#38BDF8">5-AI Stack</text>
       </g>
     </g>
 
@@ -89,20 +89,20 @@
 
       <!-- Top stat header -->
       <text x="18" y="26" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.3" fill="#94A3B8">GITHUB SHIPPING VELOCITY</text>
-      <text x="18" y="56" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.8" fill="#F8FAFC">1,504</text>
+      <text x="18" y="56" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.8" fill="#F8FAFC">1,695</text>
       <text x="98" y="53" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#94A3B8">contributions / yr</text>
-      <rect x="242" y="34" width="74" height="22" rx="7" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.38"/>
-      <text x="279" y="49" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#10B981">21 REPOS</text>
+      <rect x="238" y="34" width="78" height="22" rx="7" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.38"/>
+      <text x="277" y="49" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#10B981">16 BUILDS</text>
 
       <!-- Real 10-week sparkline -->
       <line x1="18" y1="126" x2="316" y2="126" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
-      <path d="M 18.0 91.4 L 51.1 114.0 L 84.2 114.9 L 117.3 74.0 L 150.4 106.3 L 183.6 116.9 L 216.7 122.3 L 249.8 121.6 L 282.9 83.8 L 316.0 100.5 L 316.0 126.0 L 18.0 126.0 Z" fill="url(#spark_hero_dark)"/>
-      <path d="M 18.0 91.4 L 51.1 114.0 L 84.2 114.9 L 117.3 74.0 L 150.4 106.3 L 183.6 116.9 L 216.7 122.3 L 249.8 121.6 L 282.9 83.8 L 316.0 100.5" stroke="#10B981" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-      <circle cx="18.0" cy="91.4" r="2.8" fill="#10B981"/><circle cx="51.1" cy="114.0" r="2.8" fill="#10B981"/><circle cx="84.2" cy="114.9" r="2.8" fill="#10B981"/><circle cx="117.3" cy="74.0" r="2.8" fill="#10B981"/><circle cx="150.4" cy="106.3" r="2.8" fill="#10B981"/><circle cx="183.6" cy="116.9" r="2.8" fill="#10B981"/><circle cx="216.7" cy="122.3" r="2.8" fill="#10B981"/><circle cx="249.8" cy="121.6" r="2.8" fill="#10B981"/><circle cx="282.9" cy="83.8" r="2.8" fill="#34D399"/><circle cx="316.0" cy="100.5" r="2.8" fill="#34D399"/>
+      <path d="M 18.0 91.8 L 51.1 114.2 L 84.2 115.0 L 117.3 74.7 L 150.4 106.6 L 183.6 117.0 L 216.7 122.3 L 249.8 121.6 L 282.9 84.4 L 316.0 74.0 L 316.0 126.0 L 18.0 126.0 Z" fill="url(#spark_hero_dark)"/>
+      <path d="M 18.0 91.8 L 51.1 114.2 L 84.2 115.0 L 117.3 74.7 L 150.4 106.6 L 183.6 117.0 L 216.7 122.3 L 249.8 121.6 L 282.9 84.4 L 316.0 74.0" stroke="#10B981" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <circle cx="18.0" cy="91.8" r="2.8" fill="#10B981"/><circle cx="51.1" cy="114.2" r="2.8" fill="#10B981"/><circle cx="84.2" cy="115.0" r="2.8" fill="#10B981"/><circle cx="117.3" cy="74.7" r="2.8" fill="#10B981"/><circle cx="150.4" cy="106.6" r="2.8" fill="#10B981"/><circle cx="183.6" cy="117.0" r="2.8" fill="#10B981"/><circle cx="216.7" cy="122.3" r="2.8" fill="#10B981"/><circle cx="249.8" cy="121.6" r="2.8" fill="#10B981"/><circle cx="282.9" cy="84.4" r="2.8" fill="#34D399"/><circle cx="316.0" cy="74.0" r="2.8" fill="#34D399"/>
 
       <!-- Bottom Stack Bar -->
       <text x="18" y="152" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#94A3B8">CORE STACK</text>
-      <text x="316" y="152" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#38BDF8">$0 CLOUD AI</text>
+      <text x="316" y="152" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#38BDF8">$0 API · 5-AI</text>
       <rect x="18" y="162" width="90" height="7" rx="3.5" fill="#F59E0B"/>
       <rect x="112" y="162" width="68" height="7" rx="3.5" fill="#10B981"/>
       <rect x="184" y="162" width="68" height="7" rx="3.5" fill="#FB7185"/>
@@ -119,7 +119,7 @@
       <text x="276" y="191" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#CBD5E1">Python</text>
 
       <!-- Subtle bottom line -->
-      <text x="18" y="211" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#94A3B8">63 µm → 11 AU · iOS · macOS · Cloudflare · MLX</text>
+      <text x="18" y="211" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#94A3B8">63 µm → 11 AU · iOS · macOS · Blender/MCP · MLX</text>
     </g>
   </g>
   <rect x="0.5" y="0.5" width="959" height="283" rx="22" stroke="#FFFFFF" stroke-opacity="0.11"/>
