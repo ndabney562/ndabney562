@@ -8,9 +8,11 @@
 
 <br/><br/>
 
-**Try live in your browser:** [World Simulator ↗](https://ndabney562.github.io/world-simulator/) · [EUGENEICKS ↗](https://ndabney562.github.io/eugeneicks/) · [HiveMind ↗](https://ndabney562.github.io/hivemind-app/) · [Agent Builder ↗](https://agent-builder.drapery-21-land.workers.dev) · [HiveTempo Studio ↗](https://ndabney562.github.io/hivetempo-site/)
+**[Interactive Engineering Portfolio & Architecture Case Studies ↗](https://ndabney562.github.io/)**
 
-[Flagship Builds](#flagship-builds) · [Apps & AI](#apps--ai) · [Architecture](#how-everything-connects) · [Packages & Mac Tools](#packages--mac-tools)
+**Try live in your browser:** [World Simulator ↗](https://ndabney562.github.io/world-simulator/) · [EUGENEICKS ↗](https://ndabney562.github.io/eugeneicks/) · [Plane Boarding Sim ↗](https://ndabney562.github.io/plane-boarding-sim/) · [HiveMind ↗](https://ndabney562.github.io/hivemind-app/) · [Agent Builder ↗](https://agent-builder.drapery-21-land.workers.dev)
+
+[Flagship Builds](#flagship-builds) · [Native Apple Ecosystem](#native-apple-ecosystem-hive-family) · [How I Build with AI](#how-i-build-with-ai) · [Full Engineering Index](#full-engineering-index)
 
 </div>
 
@@ -40,7 +42,7 @@
 
 <br/>
 
-## Apps & AI
+## Apps & AI Systems
 
 <p align="center">
   <a href="https://ndabney562.github.io/hivetempo-site/">
@@ -75,6 +77,20 @@
 
 <br/>
 
+## Native Apple Ecosystem (Hive Family)
+
+Six native **Swift 6 / SwiftUI** apps built on top of two open-source Swift packages so design tokens, Keychain sign-in, CloudKit sync, and CLI tooling are written once and shared everywhere ([read the architecture case study on ndabney562.github.io ↗](https://ndabney562.github.io/)):
+
+- **[HiveDesign](https://github.com/ndabney562/hive-design)** *(Open Source)* — Shared SwiftUI Look A design system, typography roles, and UI components.
+- **[HiveKit](https://github.com/ndabney562/hive-kit)** *(Open Source)* — Shared Swift CloudKit sync, Keychain auth, JSON stores, and CLI core.
+- **HiveMind AI / HiveTempo** *(Private · [Site](https://ndabney562.github.io/hivetempo-site/))* — Daily planner, OAuth publishing studio, local Ollama/Claude/Codex router, and 3D MiniMe companion.
+- **HiveBeat** *(Private)* — Musician practice companion with chromatic tuner, metronome, pitch drone, and music theory tools (`AVFoundation`).
+- **HiveScore** *(Private)* — Engineering scorecard tracking repo health, TestFlight readiness, and daily shipping momentum.
+- **HiveRounds** *(Private)* — Clinical evidence-to-social drafting assistant with verified primary-source citations.
+- **HiveWorld** *(Private)* — Interactive SceneKit hexagon project map & 3D MiniMe SwiftUI module embedded inside HiveMind AI.
+
+<br/>
+
 ## How Everything Connects
 
 <picture>
@@ -82,6 +98,16 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/architecture-light.svg">
   <img alt="How the projects connect" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/architecture-dark.svg" width="100%">
 </picture>
+
+<br/>
+
+## How I Build with AI
+
+Everything in this portfolio is built on a single 16 GB Apple Silicon MacBook Pro using a **5-AI local engineering control plane** at **$0 API cost** ([read the full architecture case study on ndabney562.github.io ↗](https://ndabney562.github.io/)):
+
+- **Multi-Agent Coordination:** Lightweight git claim locks (`claim.py`), branch isolation, and cross-model code review prevent collisions across dozens of repos.
+- **3-Lane Native macOS Runner:** A local LaunchAgent serializes heavy builds (`xcodebuild`, `cargo`, `blender`, `pytest`) in a 1-worker `heavy` lane so 16 GB RAM never swaps, while `fast` (`git`, `gh`) and `io` lanes run in parallel.
+- **Stdio MCP Bridge & Local ML:** Zero-dependency Python JSON-RPC 2.0 MCP tooling, Apple MLX fine-tuning ([`local-trainer`](https://github.com/ndabney562/local-trainer)), and a zero-disk hybrid 3D `.GLB` / Blender 5.3 pipeline ([`local-tripo-3d`](https://github.com/ndabney562/local-tripo-3d)).
 
 <br/>
 
@@ -120,6 +146,25 @@
 
 <br/>
 
+## Full Engineering Index
+
+| Project | Domain | Stack | Access |
+|---|---|---|---|
+| **[World Simulator](https://github.com/ndabney562/world-simulator)** | Continuous-scale 3D Earth (63 µm cell → 11 AU solar) | Rust/WASM · CesiumJS · Three.js | [Live ↗](https://ndabney562.github.io/world-simulator/) |
+| **[LocalTripo3D](https://github.com/ndabney562/local-tripo-3d)** | Zero-disk hybrid 3D `.GLB` studio, Blender 5.3 add-on & MCP | Python · Blender · WebGL · MCP | Open Source |
+| **[Plane Boarding Sim](https://github.com/ndabney562/plane-boarding-sim)** | 144-passenger boarding algorithm simulator (Steffen vs. Random) | HTML5 Canvas · JavaScript | [Live ↗](https://ndabney562.github.io/plane-boarding-sim/) |
+| **[EUGENEICKS](https://github.com/ndabney562/eugeneicks)** | Urgent-care wave-survival arcade game (web + iOS) | TypeScript · Phaser · Capacitor | [Play ↗](https://ndabney562.github.io/eugeneicks/) |
+| **[Agent Builder](https://github.com/ndabney562/agent-builder)** | Hatch & evolve a custom AI companion in ~10 minutes | TypeScript · Cloudflare Workers | [Live ↗](https://agent-builder.drapery-21-land.workers.dev) |
+| **[Auto AI Gen](https://github.com/ndabney562/auto-ai-gen)** | Multi-model AI engineering control plane & 5-AI workflow | Python · MCP · launchd | Open Source · [Case Study](https://ndabney562.github.io/) |
+| **[HiveMind App](https://github.com/ndabney562/hivemind-app)** | Multi-AI iPhone PWA & Shortcut (Apple Intelligence, Claude, ChatGPT) | JavaScript · PWA · Shortcuts | [Open ↗](https://ndabney562.github.io/hivemind-app/) |
+| **[HiveDesign](https://github.com/ndabney562/hive-design)** | Shared SwiftUI Look A design system for the Hive family | Swift · SwiftUI · SwiftPM | Open Source |
+| **[HiveKit](https://github.com/ndabney562/hive-kit)** | Shared Swift CloudKit, Keychain, JSON stores & CLI core | Swift · CloudKit · SwiftPM | Open Source |
+| **HiveMind AI / HiveTempo + Suite** | 6 native iOS/macOS apps (Tempo, Beat, Score, Rounds, World) | Swift 6 · SwiftUI · SceneKit | Private · [Case Study](https://ndabney562.github.io/) |
+| **[Local Trainer](https://github.com/ndabney562/local-trainer)** | Apple Silicon MLX LoRA fine-tuning at $0 cloud cost | Python · Apple MLX | Open Source |
+| **[Weekly Cleanup](https://github.com/ndabney562/weekly-cleanup)** | 1-minute Mac audit for backups, leaked secrets & disk space | Shell · HTML · macOS | Open Source |
+
+<br/>
+
 <div align="center">
 
 <picture>
@@ -128,6 +173,6 @@
   <img alt="" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/dividers/rule-dark.svg" width="100%">
 </picture>
 
-<sub>Noah Dabney · Brooklyn, NY</sub>
+<sub>Noah Dabney · Brooklyn, NY · <a href="https://ndabney562.github.io/">ndabney562.github.io</a></sub>
 
 </div>
