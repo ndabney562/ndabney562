@@ -147,7 +147,7 @@ def build_profile_hero(theme: str) -> str:
     title_grad_1 = "#CBD5E1" if theme == "dark" else "#334155"
 
     # Real 10-week GitHub contribution velocity (ndabney562, verified via GraphQL)
-    weeks = [243, 84, 78, 365, 138, 64, 26, 31, 296, 179]
+    weeks = [243, 84, 78, 365, 138, 64, 26, 31, 296, 370]
     max_w = max(weeks)
     x0, y_base, sw, sh = 18, 126, 298, 52
     pts = []
@@ -190,34 +190,34 @@ def build_profile_hero(theme: str) -> str:
 
     <!-- Left Editorial Column -->
     <g>
-      <rect x="48" y="34" width="284" height="28" rx="14" fill="{emerald}" fill-opacity="{t['pill_bg_op']}" stroke="{emerald}" stroke-opacity="{t['pill_bd_op']}"/>
+      <rect x="48" y="34" width="328" height="28" rx="14" fill="{emerald}" fill-opacity="{t['pill_bg_op']}" stroke="{emerald}" stroke-opacity="{t['pill_bd_op']}"/>
       <circle class="pulse_{uid}" cx="65" cy="48" r="4.2" fill="{emerald}"/>
-      <text x="78" y="52" font-family="{MONO}" font-size="11" font-weight="700" letter-spacing="1.4" fill="{emerald}">BROOKLYN, NY · SHIPPING DAILY</text>
+      <text x="78" y="52" font-family="{MONO}" font-size="11" font-weight="700" letter-spacing="1.3" fill="{emerald}">BROOKLYN, NY · NDABNEY562.GITHUB.IO</text>
 
       <text x="48" y="122" font-family="{SANS}" font-size="58" font-weight="800" letter-spacing="-2.1" fill="url(#name_{uid})">Noah Dabney</text>
 
       <text x="48" y="158" font-family="{SANS}" font-size="17.5" font-weight="400" fill="{t['sub']}">
-        <tspan x="48" dy="0">Building native iOS &amp; Mac apps, continuous-scale</tspan>
-        <tspan x="48" dy="26">3D worlds, arcade games, and $0-cloud private AI.</tspan>
+        <tspan x="48" dy="0">Building 6 native Apple apps, continuous-scale 3D</tspan>
+        <tspan x="48" dy="26">worlds, Blender/MCP pipelines &amp; $0-API 5-AI tools.</tspan>
       </text>
 
       <!-- Four refined domain pills -->
       <g transform="translate(48, 218)">
-        <rect x="0" y="0" width="112" height="30" rx="9" fill="{emerald}" fill-opacity="{t['pill_bg_op']}" stroke="{emerald}" stroke-opacity="{t['pill_bd_op']}"/>
+        <rect x="0" y="0" width="122" height="30" rx="9" fill="{emerald}" fill-opacity="{t['pill_bg_op']}" stroke="{emerald}" stroke-opacity="{t['pill_bd_op']}"/>
         <circle cx="15" cy="15" r="3.3" fill="{emerald}"/>
-        <text x="26" y="19" font-family="{MONO}" font-size="11" font-weight="600" fill="{emerald}">3D Worlds</text>
+        <text x="26" y="19" font-family="{MONO}" font-size="11" font-weight="600" fill="{emerald}">3D &amp; Blender</text>
 
-        <rect x="120" y="0" width="102" height="30" rx="9" fill="{rose}" fill-opacity="{t['pill_bg_op']}" stroke="{rose}" stroke-opacity="{t['pill_bd_op']}"/>
-        <circle cx="135" cy="15" r="3.3" fill="{rose}"/>
-        <text x="146" y="19" font-family="{MONO}" font-size="11" font-weight="600" fill="{rose}">iOS Games</text>
+        <rect x="130" y="0" width="118" height="30" rx="9" fill="{amber}" fill-opacity="{t['pill_bg_op']}" stroke="{amber}" stroke-opacity="{t['pill_bd_op']}"/>
+        <circle cx="145" cy="15" r="3.3" fill="{amber}"/>
+        <text x="156" y="19" font-family="{MONO}" font-size="11" font-weight="600" fill="{amber}">6 Hive Apps</text>
 
-        <rect x="230" y="0" width="118" height="30" rx="9" fill="{amber}" fill-opacity="{t['pill_bg_op']}" stroke="{amber}" stroke-opacity="{t['pill_bd_op']}"/>
-        <circle cx="245" cy="15" r="3.3" fill="{amber}"/>
-        <text x="256" y="19" font-family="{MONO}" font-size="11" font-weight="600" fill="{amber}">SwiftUI Apps</text>
+        <rect x="256" y="0" width="104" height="30" rx="9" fill="{rose}" fill-opacity="{t['pill_bg_op']}" stroke="{rose}" stroke-opacity="{t['pill_bd_op']}"/>
+        <circle cx="271" cy="15" r="3.3" fill="{rose}"/>
+        <text x="282" y="19" font-family="{MONO}" font-size="11" font-weight="600" fill="{rose}">iOS Games</text>
 
-        <rect x="356" y="0" width="108" height="30" rx="9" fill="{sky}" fill-opacity="{t['pill_bg_op']}" stroke="{sky}" stroke-opacity="{t['pill_bd_op']}"/>
-        <circle cx="371" cy="15" r="3.3" fill="{sky}"/>
-        <text x="382" y="19" font-family="{MONO}" font-size="11" font-weight="600" fill="{sky}">Private AI</text>
+        <rect x="368" y="0" width="112" height="30" rx="9" fill="{sky}" fill-opacity="{t['pill_bg_op']}" stroke="{sky}" stroke-opacity="{t['pill_bd_op']}"/>
+        <circle cx="383" cy="15" r="3.3" fill="{sky}"/>
+        <text x="394" y="19" font-family="{MONO}" font-size="11" font-weight="600" fill="{sky}">5-AI Stack</text>
       </g>
     </g>
 
@@ -227,10 +227,10 @@ def build_profile_hero(theme: str) -> str:
 
       <!-- Top stat header -->
       <text x="18" y="26" font-family="{MONO}" font-size="9.5" font-weight="700" letter-spacing="1.3" fill="{t['muted']}">GITHUB SHIPPING VELOCITY</text>
-      <text x="18" y="56" font-family="{SANS}" font-size="28" font-weight="800" letter-spacing="-0.8" fill="{t['ink']}">1,504</text>
+      <text x="18" y="56" font-family="{SANS}" font-size="28" font-weight="800" letter-spacing="-0.8" fill="{t['ink']}">1,695</text>
       <text x="98" y="53" font-family="{SANS}" font-size="12" fill="{t['muted']}">contributions / yr</text>
-      <rect x="242" y="34" width="74" height="22" rx="7" fill="{emerald}" fill-opacity="{t['pill_bg_op']}" stroke="{emerald}" stroke-opacity="{t['pill_bd_op']}"/>
-      <text x="279" y="49" text-anchor="middle" font-family="{MONO}" font-size="9.5" font-weight="700" fill="{emerald}">21 REPOS</text>
+      <rect x="238" y="34" width="78" height="22" rx="7" fill="{emerald}" fill-opacity="{t['pill_bg_op']}" stroke="{emerald}" stroke-opacity="{t['pill_bd_op']}"/>
+      <text x="277" y="49" text-anchor="middle" font-family="{MONO}" font-size="9.5" font-weight="700" fill="{emerald}">16 BUILDS</text>
 
       <!-- Real 10-week sparkline -->
       <line x1="18" y1="126" x2="316" y2="126" stroke="{t['border']}" stroke-opacity="0.10" stroke-width="1"/>
@@ -240,7 +240,7 @@ def build_profile_hero(theme: str) -> str:
 
       <!-- Bottom Stack Bar -->
       <text x="18" y="152" font-family="{MONO}" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="{t['muted']}">CORE STACK</text>
-      <text x="316" y="152" text-anchor="end" font-family="{MONO}" font-size="9.5" font-weight="700" fill="{sky}">$0 CLOUD AI</text>
+      <text x="316" y="152" text-anchor="end" font-family="{MONO}" font-size="9.5" font-weight="700" fill="{sky}">$0 API · 5-AI</text>
       <rect x="18" y="162" width="90" height="7" rx="3.5" fill="{amber}"/>
       <rect x="112" y="162" width="68" height="7" rx="3.5" fill="{emerald}"/>
       <rect x="184" y="162" width="68" height="7" rx="3.5" fill="{rose}"/>
@@ -257,7 +257,7 @@ def build_profile_hero(theme: str) -> str:
       <text x="276" y="191" font-family="{MONO}" font-size="9.5" font-weight="600" fill="{t['sub']}">Python</text>
 
       <!-- Subtle bottom line -->
-      <text x="18" y="211" font-family="{MONO}" font-size="9" fill="{t['muted']}">63 µm → 11 AU · iOS · macOS · Cloudflare · MLX</text>
+      <text x="18" y="211" font-family="{MONO}" font-size="9" fill="{t['muted']}">63 µm → 11 AU · iOS · macOS · Blender/MCP · MLX</text>
     </g>
   </g>
   <rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="22" stroke="{t['border']}" stroke-opacity="{t['border_op']}"/>
@@ -740,7 +740,7 @@ def preview_hive_kit(theme: str) -> str:
 
 
 # ---------------------------------------------------------------------------
-# 3. ARCHITECTURE DIAGRAM — ANIMATED FLOW CONNECTORS (920 x 390)
+# 3. ARCHITECTURE DIAGRAM — ANIMATED FLOW CONNECTORS (920 x 416)
 # ---------------------------------------------------------------------------
 def build_architecture(theme: str) -> str:
     t = THEMES[theme]
@@ -750,7 +750,7 @@ def build_architecture(theme: str) -> str:
     rose, _ = t["accents"]["arcade"]
     violet, _ = t["accents"]["web"]
     uid = f"arch_{theme}"
-    w, h = 920, 390
+    w, h = 920, 416
     zone_bg = "#0C1426" if theme == "dark" else "#FFFFFF"
     node_bg = "#0F1A30" if theme == "dark" else "#F8FAFC"
 
@@ -759,16 +759,16 @@ def build_architecture(theme: str) -> str:
         if badge:
             bw = len(badge) * 6.4 + 14
             b_svg = (
-                f'<rect x="{x+nw-bw-12:.0f}" y="{y+12}" width="{bw:.0f}" height="18" rx="5" '
+                f'<rect x="{x+nw-bw-12:.0f}" y="{y+10}" width="{bw:.0f}" height="18" rx="5" '
                 f'fill="{col}" fill-opacity="{t["pill_bg_op"]}" stroke="{col}" stroke-opacity="{t["pill_bd_op"]}"/>'
-                f'<text x="{x+nw-bw/2-12:.0f}" y="{y+24}" text-anchor="middle" font-family="{MONO}" font-size="8.5" font-weight="700" fill="{col}">{esc(badge)}</text>'
+                f'<text x="{x+nw-bw/2-12:.0f}" y="{y+22}" text-anchor="middle" font-family="{MONO}" font-size="8.5" font-weight="700" fill="{col}">{esc(badge)}</text>'
             )
         return f"""
     <g>
       <rect x="{x}" y="{y}" width="{nw}" height="{nh}" rx="12" fill="{node_bg}" stroke="{col}" stroke-opacity="0.45" stroke-width="1.3"/>
-      <rect x="{x}" y="{y+10}" width="3.5" height="{nh-20}" rx="1.75" fill="{col}"/>
-      <text x="{x+16}" y="{y+28}" font-family="{SANS}" font-size="14.5" font-weight="800" fill="{t['ink']}">{esc(title)}</text>
-      <text x="{x+16}" y="{y+48}" font-family="{SANS}" font-size="11.5" fill="{t['muted']}">{esc(sub)}</text>
+      <rect x="{x}" y="{y+9}" width="3.5" height="{nh-18}" rx="1.75" fill="{col}"/>
+      <text x="{x+15}" y="{y+25}" font-family="{SANS}" font-size="14" font-weight="800" fill="{t['ink']}">{esc(title)}</text>
+      <text x="{x+15}" y="{y+44}" font-family="{SANS}" font-size="11" fill="{t['muted']}">{esc(sub)}</text>
       {b_svg}
     </g>"""
 
@@ -780,7 +780,7 @@ def build_architecture(theme: str) -> str:
     }}
     .archflow_{uid} {{ animation: archflow_{uid} 2.4s linear infinite; }}
   </style>
-{base_defs(uid, w, h, 20, theme, amber, sky, 460, 195)}
+{base_defs(uid, w, h, 20, theme, amber, sky, 460, 208)}
   <defs>
     <marker id="arr_amber_{theme}" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M 1 1 L 8 5 L 1 9 z" fill="{amber}"/>
@@ -796,43 +796,45 @@ def build_architecture(theme: str) -> str:
     <rect x="0" y="0" width="{w}" height="2.5" fill="url(#topedge_{uid})"/>
 
     <!-- Zone 1: Hive Apple Apps (Left) -->
-    <rect x="24" y="24" width="424" height="342" rx="16" fill="{zone_bg}" fill-opacity="0.72" stroke="{amber}" stroke-opacity="0.32"/>
-    <circle cx="44" cy="48" r="3.5" fill="{amber}"/>
-    <text x="55" y="52" font-family="{MONO}" font-size="11" font-weight="700" letter-spacing="1.5" fill="{amber}">HIVE APPLE ECOSYSTEM</text>
+    <rect x="24" y="24" width="424" height="368" rx="16" fill="{zone_bg}" fill-opacity="0.72" stroke="{amber}" stroke-opacity="0.32"/>
+    <circle cx="44" cy="46" r="3.5" fill="{amber}"/>
+    <text x="55" y="50" font-family="{MONO}" font-size="11" font-weight="700" letter-spacing="1.4" fill="{amber}">HIVE APPLE ECOSYSTEM · 6 NATIVE APPS</text>
 
-    {node(42, 68, 388, 66, amber, "HiveTempo Studio", "Native iPhone social publishing & AI coach", "IOS APP")}
-    {node(42, 146, 388, 66, amber, "HiveMind", "iPhone web app + Shortcut for Apple, Claude & ChatGPT", "FREE WEB")}
+    {node(42, 66, 388, 58, amber, "HiveMind AI / HiveTempo", "Daily planner, OAuth studio & 3D MiniMe", "IOS · MAC")}
+    {node(42, 132, 388, 58, amber, "HiveBeat · Score · Rounds · World", "Tuner, repo scorecard, clinical & SceneKit", "4 APPS")}
+    {node(42, 198, 388, 58, amber, "HiveMind App", "iPhone PWA + Shortcut for Apple, Claude & GPT", "FREE WEB")}
 
-    <path class="archflow_{uid}" d="M 134 272 L 134 218" stroke="{amber}" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_amber_{theme})"/>
-    <path class="archflow_{uid}" d="M 336 272 L 336 218" stroke="{amber}" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_amber_{theme})"/>
-    <rect x="172" y="232" width="128" height="20" rx="10" fill="{t['bg0']}" stroke="{amber}" stroke-opacity="0.45"/>
-    <text x="236" y="245" text-anchor="middle" font-family="{MONO}" font-size="9" font-weight="700" letter-spacing="0.8" fill="{amber}">POWERS ALL APPS</text>
+    <path class="archflow_{uid}" d="M 134 308 L 134 261" stroke="{amber}" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_amber_{theme})"/>
+    <path class="archflow_{uid}" d="M 336 308 L 336 261" stroke="{amber}" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_amber_{theme})"/>
+    <rect x="164" y="273" width="144" height="20" rx="10" fill="{t['bg0']}" stroke="{amber}" stroke-opacity="0.45"/>
+    <text x="236" y="286" text-anchor="middle" font-family="{MONO}" font-size="9" font-weight="700" letter-spacing="0.8" fill="{amber}">POWERS ALL 6 APPS</text>
 
-    {node(42, 274, 186, 72, amber, "HiveDesign", "Shared Look A UI & tokens")}
-    {node(244, 274, 186, 72, amber, "HiveKit", "Shared Keychain & sync")}
+    {node(42, 310, 186, 66, amber, "HiveDesign", "Shared Look A UI & tokens")}
+    {node(244, 310, 186, 66, amber, "HiveKit", "Keychain & CloudKit core")}
 
-    <!-- Zone 2: Interactive Worlds, Games & Web (Top Right) -->
-    <rect x="472" y="24" width="424" height="148" rx="16" fill="{zone_bg}" fill-opacity="0.72" stroke="{emerald}" stroke-opacity="0.32"/>
-    <circle cx="492" cy="48" r="3.5" fill="{emerald}"/>
-    <text x="503" y="52" font-family="{MONO}" font-size="11" font-weight="700" letter-spacing="1.5" fill="{emerald}">WORLDS, GAMES &amp; INTERACTIVE WEB</text>
+    <!-- Zone 2: 3D Worlds, Games & Web (Top Right) -->
+    <rect x="472" y="24" width="424" height="178" rx="16" fill="{zone_bg}" fill-opacity="0.72" stroke="{emerald}" stroke-opacity="0.32"/>
+    <circle cx="492" cy="46" r="3.5" fill="{emerald}"/>
+    <text x="503" y="50" font-family="{MONO}" font-size="11" font-weight="700" letter-spacing="1.4" fill="{emerald}">3D WORLDS, GAMES &amp; INTERACTIVE WEB</text>
 
-    {node(490, 68, 122, 84, emerald, "World Sim", "Cell → Orbit")}
-    {node(623, 68, 122, 84, rose, "EUGENEICKS", "iOS Arcade")}
-    {node(756, 68, 122, 84, violet, "Agent Build", "AI Creatures")}
+    {node(490, 66, 189, 56, emerald, "World Simulator", "63 µm Cell → 11 AU Orbit")}
+    {node(689, 66, 189, 56, emerald, "LocalTripo3D", "Blender 5.3 · MCP · .GLB")}
+    {node(490, 130, 189, 56, rose, "EUGENEICKS", "iOS & Web Arcade Game")}
+    {node(689, 130, 189, 56, violet, "Plane Sim · Agents", "Canvas Sim & Workers")}
 
-    <!-- Zone 3: Private Mac & AI Backbone (Bottom Right) -->
-    <rect x="472" y="218" width="424" height="148" rx="16" fill="{zone_bg}" fill-opacity="0.72" stroke="{sky}" stroke-opacity="0.32"/>
-    <circle cx="492" cy="242" r="3.5" fill="{sky}"/>
-    <text x="503" y="246" font-family="{MONO}" font-size="11" font-weight="700" letter-spacing="1.5" fill="{sky}">PRIVATE MAC &amp; AI BACKBONE · $0 CLOUD</text>
+    <!-- Zone 3: 5-AI Local Control Plane (Bottom Right) -->
+    <rect x="472" y="240" width="424" height="152" rx="16" fill="{zone_bg}" fill-opacity="0.72" stroke="{sky}" stroke-opacity="0.32"/>
+    <circle cx="492" cy="262" r="3.5" fill="{sky}"/>
+    <text x="503" y="266" font-family="{MONO}" font-size="11" font-weight="700" letter-spacing="1.4" fill="{sky}">5-AI LOCAL CONTROL PLANE · $0 API</text>
 
-    {node(490, 264, 122, 82, sky, "Auto AI Gen", "Code & review")}
-    {node(623, 264, 122, 82, sky, "Local Trainer", "Apple MLX")}
-    {node(756, 264, 122, 82, sky, "Weekly Check", "Mac audit")}
+    {node(490, 286, 122, 86, sky, "Auto AI Gen", "5-AI · 3-Lane")}
+    {node(623, 286, 122, 86, sky, "Local Trainer", "Apple MLX")}
+    {node(756, 286, 122, 86, sky, "Weekly Check", "Mac audit")}
 
-    <path class="archflow_{uid}" d="M 684 218 L 684 178" stroke="{sky}" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_sky_{theme})"/>
-    <path class="archflow_{uid}" d="M 472 292 C 458 292, 460 179, 452 179" stroke="{sky}" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_sky_{theme})"/>
-    <rect x="598" y="185" width="172" height="20" rx="10" fill="{t['bg0']}" stroke="{sky}" stroke-opacity="0.45"/>
-    <text x="684" y="198" text-anchor="middle" font-family="{MONO}" font-size="9" font-weight="700" letter-spacing="0.8" fill="{sky}">BUILDS, TESTS &amp; AUDITS</text>
+    <path class="archflow_{uid}" d="M 684 240 L 684 207" stroke="{sky}" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_sky_{theme})"/>
+    <path class="archflow_{uid}" d="M 472 316 C 458 316, 460 198, 452 198" stroke="{sky}" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr_sky_{theme})"/>
+    <rect x="598" y="211" width="172" height="20" rx="10" fill="{t['bg0']}" stroke="{sky}" stroke-opacity="0.45"/>
+    <text x="684" y="224" text-anchor="middle" font-family="{MONO}" font-size="9" font-weight="700" letter-spacing="0.8" fill="{sky}">BUILDS, TESTS &amp; AUDITS</text>
   </g>
   <rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="20" stroke="{t['border']}" stroke-opacity="{t['border_op']}"/>
 </svg>"""
@@ -1171,8 +1173,9 @@ def main() -> None:
                 build_card_shell(f"card_{slug}_{theme}", theme, dom, eye, title, l1, l2, pill, cta, prev, use_fade, css),
             )
 
-        # Mini Cards (balanced 2x2 grid: HiveDesign, HiveKit, Local Trainer, Weekly Cleanup)
+        # Mini Cards (balanced 2x3 grid: HiveDesign, HiveKit, LocalTripo3D, Plane Boarding Sim, Local Trainer, Weekly Cleanup)
         amber, _ = t["accents"]["hive"]
+        emerald, _ = t["accents"]["world"]
         sky, _ = t["accents"]["ai"]
         violet, _ = t["accents"]["web"]
         minis = [
@@ -1185,6 +1188,16 @@ def main() -> None:
                 "hive-kit", "hive", "SHARED SWIFT ENGINE", "HiveKit",
                 "Keychain, iCloud sync, Hive Drop & CLI shared core",
                 f'<polygon points="0,-13 12,-6 12,6 0,13 -12,6 -12,-6" stroke="{amber}" stroke-width="2" fill="none"/><circle cx="0" cy="0" r="3" fill="{amber}"/>',
+            ),
+            (
+                "local-tripo-3d", "world", "3D PIPELINE · BLENDER & MCP", "LocalTripo3D",
+                "Zero-disk .GLB studio, Blender 5.3 add-on & MCP",
+                f'<polygon points="0,-14 13,-7 13,7 0,14 -13,7 -13,-7" stroke="{emerald}" stroke-width="1.9" fill="none"/><path d="M0 -14 L0 0 M0 0 L13 -7 M0 0 L-13 -7 M0 0 L0 14" stroke="{emerald}" stroke-width="1.6" stroke-linecap="round"/>',
+            ),
+            (
+                "plane-boarding-sim", "web", "INTERACTIVE SIM · CANVAS", "Plane Boarding Sim",
+                "144-passenger Steffen vs. Random boarding sim",
+                f'<path d="M0 -14 L3 -4 L13 2 L13 5 L3 2 L3 9 L7 12 L7 14 L0 12 L-7 14 L-7 12 L-3 9 L-3 2 L-13 5 L-13 2 L-3 -4 Z" stroke="{violet}" stroke-width="1.7" stroke-linejoin="round" fill="none"/>',
             ),
             (
                 "local-trainer", "ai", "APPLE MLX · $0 CLOUD", "Local Trainer",
