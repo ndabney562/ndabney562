@@ -10,88 +10,57 @@
 
 **[Interactive Engineering Portfolio & Architecture Case Studies ↗](https://ndabney562.github.io/)**
 
-**Try live in your browser:** [World Simulator ↗](https://ndabney562.github.io/world-simulator/) · [EUGENEICKS ↗](https://ndabney562.github.io/eugeneicks/) · [Plane Boarding Sim ↗](https://ndabney562.github.io/plane-boarding-sim/) · [HiveMind ↗](https://ndabney562.github.io/hivemind-app/) · [Agent Builder ↗](https://agent-builder.drapery-21-land.workers.dev)
+**Try live:** [World Simulator ↗](https://ndabney562.github.io/world-simulator/) · [EUGENEICKS 3D ↗](https://ndabney562.github.io/eugeneicks/) · [Plane Boarding Sim ↗](https://ndabney562.github.io/plane-boarding-sim/) · [Dr. TestTube ↗](https://dr-testtube.eugeneicks.workers.dev) · [HiveMind ↗](https://ndabney562.github.io/hivemind-app/) · [Agent Builder ↗](https://agent-builder.drapery-21-land.workers.dev)
 
-[Flagship Builds](#flagship-builds) · [Native Apple Ecosystem](#native-apple-ecosystem-hive-family) · [How I Build with AI](#how-i-build-with-ai) · [Full Engineering Index](#full-engineering-index)
+[Flagship 3D & Games](#flagship-3d--interactive-worlds) · [Native Apple Ecosystem](#native-apple-ecosystem) · [AI & 3D Tooling](#ai-control-plane-local-ml--3d-tooling) · [Web Apps & 20+ Free Tools](#web-apps-saas--free-interactive-tools)
 
 </div>
 
-<br/>
+---
 
-## Flagship Builds
+## Flagship 3D & Interactive Worlds
 
-<p align="center">
-  <a href="https://ndabney562.github.io/world-simulator/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/world-simulator-wide-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/world-simulator-wide-light.svg">
-      <img alt="World Simulator — Continuous-scale 3D world from a 63 µm human cell to Planet Earth and the solar system" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/world-simulator-wide-dark.svg" width="100%">
-    </picture>
-  </a>
-</p>
+| Project | What it is | Stack | Access |
+|---|---|---|---|
+| **[World Simulator](https://github.com/ndabney562/world-simulator)** | Continuous-scale 3D simulation from a `63 µm` human cell to Brooklyn PBR streets, Planet Earth, and the solar system | Rust/WASM · CesiumJS · Three.js | [Live ↗](https://ndabney562.github.io/world-simulator/) |
+| **[EUGENEICKS](https://github.com/ndabney562/eugeneicks)** | Comedic urgent-care **3D wave-survival FPS** for iPhone, iPad, and web (Three.js PBR clinic, Wave 16, Game Center; Classic 2D via `?mode=2d`) | TypeScript · Three.js · Phaser · Capacitor · SwiftUI | [Play 3D ↗](https://ndabney562.github.io/eugeneicks/) |
+| **[Plane Boarding Sim](https://github.com/ndabney562/plane-boarding-sim)** | Interactive 144-passenger airplane boarding simulator comparing Back-to-Front, Random, and Steffen Optimal | HTML5 Canvas · JavaScript | [Live ↗](https://ndabney562.github.io/plane-boarding-sim/) |
+| **Pokemon: Bay Ridge Version** | Custom Pokemon FireRed decompilation ROM hack set in Brooklyn, NY | C · GBA Decomp | Private |
 
-<p align="center">
-  <a href="https://ndabney562.github.io/eugeneicks/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/eugeneicks-wide-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/eugeneicks-wide-light.svg">
-      <img alt="EUGENEICKS — Comedic urgent-care wave-survival arcade game for iPhone, iPad, and web" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/eugeneicks-wide-dark.svg" width="100%">
-    </picture>
-  </a>
-</p>
+---
 
-<br/>
+## Native Apple Ecosystem
 
-## Apps & AI Systems
+### Open-Source Swift Packages & Hive Family
+Six native **Swift 6 / SwiftUI** apps built on two shared open-source packages so design tokens, Keychain auth, CloudKit sync, and CLI tooling are written once ([architecture case study ↗](https://ndabney562.github.io/)).
 
-<p align="center">
-  <a href="https://ndabney562.github.io/hivetempo-site/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivetempo-site-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivetempo-site-light.svg">
-      <img alt="HiveTempo Studio — Native iPhone studio to plan, coach, and publish every social channel you run" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivetempo-site-dark.svg" width="420">
-    </picture>
-  </a>
-  <a href="https://ndabney562.github.io/hivemind-app/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivemind-app-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivemind-app-light.svg">
-      <img alt="HiveMind — Ask Apple Intelligence, Claude, and ChatGPT from one private iPhone screen" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/hivemind-app-dark.svg" width="420">
-    </picture>
-  </a>
-  <a href="https://agent-builder.drapery-21-land.workers.dev">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/agent-builder-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/agent-builder-light.svg">
-      <img alt="Agent Builder — Hatch and evolve your own friendly AI companion in about 10 minutes" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/agent-builder-dark.svg" width="420">
-    </picture>
-  </a>
-  <a href="https://github.com/ndabney562/auto-ai-gen">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/auto-ai-gen-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/auto-ai-gen-light.svg">
-      <img alt="Auto AI Gen — Autonomous multi-model AI engineering control plane" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/cards/auto-ai-gen-dark.svg" width="420">
-    </picture>
-  </a>
-</p>
+| Project | Role | Stack | Access |
+|---|---|---|---|
+| **[HiveDesign](https://github.com/ndabney562/hive-design)** | Shared SwiftUI design tokens, typography roles, and UI components | Swift · SwiftUI · SwiftPM | Open Source |
+| **[HiveKit](https://github.com/ndabney562/hive-kit)** | Shared Swift CloudKit sync, Keychain auth, JSON stores, and CLI core | Swift · CloudKit · SwiftPM | Open Source |
+| **HiveMind AI / HiveTempo** | Daily planner, OAuth publishing studio, local/cloud AI router, and 3D MiniMe companion | Swift 6 · SwiftUI · SceneKit | Private · [Site ↗](https://ndabney562.github.io/hivetempo-site/) |
+| **HiveWorld** | Interactive SceneKit hexagon project map & 3D MiniMe module embedded in HiveMind AI | Swift · SceneKit · USDZ | Private |
+| **HiveBeat** | Musician practice companion with chromatic tuner, metronome, drone, and theory tools | Swift 6 · AVFoundation | Private |
+| **HiveScore** | Engineering scorecard tracking repo health, TestFlight readiness, and shipping momentum | Swift 6 · SwiftUI | Private |
+| **HiveRounds** | Clinical evidence-to-social drafting assistant with verified primary-source citations | Swift 6 · SwiftUI | Private |
+| **HiveShare** | Read-only static web view of Hive Today and Score via opaque share tokens | Web · Cloudflare Pages | Private · [Live ↗](https://hive-share.pages.dev) |
+| **HiveWeb** | Python web surface and MCP-ready gateway serving Hive feed views on LAN | Python · MCP | Private |
+| **HiveMenuData** | Zero-cost nutrition data pipeline compiling verified restaurant chain menus | Python | Private |
 
-<br/>
+### Standalone iOS, macOS & Spatial Apps
 
-## Native Apple Ecosystem (Hive Family)
+| Project | Role | Stack | Access |
+|---|---|---|---|
+| **DueCheck** | iOS garage and vehicle upkeep tracker for legal inspections and maintenance logs | Swift · SwiftUI | Private · [Privacy ↗](https://ndabney562.github.io/duecheck-privacy/) |
+| **FoldRoast** | Playful iPhone app for foldable and standard phones: unfold or swipe to crack roasts & fortunes | Swift · SwiftUI | Private |
+| **ParlorBox** | Two-player pass-and-play iPhone tabletop box (Chess, Checkers, Four-in-a-Row, Air Hockey) | Swift · SwiftUI | Private |
+| **AIWidget** | macOS menu-bar app and WidgetKit `StatusWidget` showing live AI service status | Swift · WidgetKit | Private |
+| **Session Queue Widget** | macOS desktop widget surfacing next steps across pinned AI coding sessions | Swift · WidgetKit | Private |
+| **PICO Space App** | Spatial app prototype targeting PICO OS 6 and the PICO Space Program | Spatial / Unity | Private |
 
-Six native **Swift 6 / SwiftUI** apps built on top of two open-source Swift packages so design tokens, Keychain sign-in, CloudKit sync, and CLI tooling are written once and shared everywhere ([read the architecture case study on ndabney562.github.io ↗](https://ndabney562.github.io/)):
+---
 
-- **[HiveDesign](https://github.com/ndabney562/hive-design)** *(Open Source)* — Shared SwiftUI Look A design system, typography roles, and UI components.
-- **[HiveKit](https://github.com/ndabney562/hive-kit)** *(Open Source)* — Shared Swift CloudKit sync, Keychain auth, JSON stores, and CLI core.
-- **HiveMind AI / HiveTempo** *(Private · [Site](https://ndabney562.github.io/hivetempo-site/))* — Daily planner, OAuth publishing studio, local Ollama/Claude/Codex router, and 3D MiniMe companion.
-- **HiveBeat** *(Private)* — Musician practice companion with chromatic tuner, metronome, pitch drone, and music theory tools (`AVFoundation`).
-- **HiveScore** *(Private)* — Engineering scorecard tracking repo health, TestFlight readiness, and daily shipping momentum.
-- **HiveRounds** *(Private)* — Clinical evidence-to-social drafting assistant with verified primary-source citations.
-- **HiveWorld** *(Private)* — Interactive SceneKit hexagon project map & 3D MiniMe SwiftUI module embedded inside HiveMind AI.
-
-<br/>
-
-## How Everything Connects
+## AI Control Plane, Local ML & 3D Tooling
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/architecture-dark.svg">
@@ -99,85 +68,38 @@ Six native **Swift 6 / SwiftUI** apps built on top of two open-source Swift pack
   <img alt="How the projects connect" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/architecture-dark.svg" width="100%">
 </picture>
 
-<br/>
-
-## How I Build with AI
-
-Everything in this portfolio is built on a single 16 GB Apple Silicon MacBook Pro using a **5-AI local engineering control plane** at **$0 API cost** ([read the full architecture case study on ndabney562.github.io ↗](https://ndabney562.github.io/)):
-
-- **Multi-Agent Coordination:** Lightweight git claim locks (`claim.py`), branch isolation, and cross-model code review prevent collisions across dozens of repos.
-- **3-Lane Native macOS Runner:** A local LaunchAgent serializes heavy builds (`xcodebuild`, `cargo`, `blender`, `pytest`) in a 1-worker `heavy` lane so 16 GB RAM never swaps, while `fast` (`git`, `gh`) and `io` lanes run in parallel.
-- **Stdio MCP Bridge & Local ML:** Zero-dependency Python JSON-RPC 2.0 MCP tooling, Apple MLX fine-tuning ([`local-trainer`](https://github.com/ndabney562/local-trainer)), and a zero-disk hybrid 3D `.GLB` / Blender 5.3 pipeline ([`local-tripo-3d`](https://github.com/ndabney562/local-tripo-3d)).
-
-<br/>
-
-## Packages, 3D & Mac Tools
-
-<p align="center">
-  <a href="https://github.com/ndabney562/hive-design">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/hive-design-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/hive-design-light.svg">
-      <img alt="HiveDesign — Shared SwiftUI Look A design system for all Hive Apple apps" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/hive-design-dark.svg" width="420">
-    </picture>
-  </a>
-  <a href="https://github.com/ndabney562/hive-kit">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/hive-kit-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/hive-kit-light.svg">
-      <img alt="HiveKit — Shared Swift Keychain sign-in, iCloud sync, and CLI core" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/hive-kit-dark.svg" width="420">
-    </picture>
-  </a>
-  <a href="https://github.com/ndabney562/local-tripo-3d">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/local-tripo-3d-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/local-tripo-3d-light.svg">
-      <img alt="LocalTripo3D — Zero-disk .GLB studio, Blender 5.3 add-on, and MCP server" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/local-tripo-3d-dark.svg" width="420">
-    </picture>
-  </a>
-  <a href="https://ndabney562.github.io/plane-boarding-sim/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/plane-boarding-sim-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/plane-boarding-sim-light.svg">
-      <img alt="Plane Boarding Sim — 144-passenger Steffen vs. Random boarding simulator" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/plane-boarding-sim-dark.svg" width="420">
-    </picture>
-  </a>
-  <a href="https://github.com/ndabney562/local-trainer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/local-trainer-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/local-trainer-light.svg">
-      <img alt="Local Trainer — Fine-tune open-weight AI models on Apple Silicon with $0 cloud fees" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/local-trainer-dark.svg" width="420">
-    </picture>
-  </a>
-  <a href="https://github.com/ndabney562/weekly-cleanup">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/weekly-cleanup-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/weekly-cleanup-light.svg">
-      <img alt="Weekly Cleanup — 1-minute Mac audit for backups, leaked secrets, and disk space" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/mini/weekly-cleanup-dark.svg" width="420">
-    </picture>
-  </a>
-</p>
-
-<br/>
-
-## Full Engineering Index
-
-| Project | Domain | Stack | Access |
+| Project | What it does | Stack | Access |
 |---|---|---|---|
-| **[World Simulator](https://github.com/ndabney562/world-simulator)** | Continuous-scale 3D Earth (63 µm cell → 11 AU solar) | Rust/WASM · CesiumJS · Three.js | [Live ↗](https://ndabney562.github.io/world-simulator/) |
-| **[LocalTripo3D](https://github.com/ndabney562/local-tripo-3d)** | Zero-disk hybrid 3D `.GLB` studio, Blender 5.3 add-on & MCP | Python · Blender · WebGL · MCP | Open Source |
-| **[Plane Boarding Sim](https://github.com/ndabney562/plane-boarding-sim)** | 144-passenger boarding algorithm simulator (Steffen vs. Random) | HTML5 Canvas · JavaScript | [Live ↗](https://ndabney562.github.io/plane-boarding-sim/) |
-| **[EUGENEICKS](https://github.com/ndabney562/eugeneicks)** | Urgent-care wave-survival arcade game (web + iOS) | TypeScript · Phaser · Capacitor | [Play ↗](https://ndabney562.github.io/eugeneicks/) |
-| **[Agent Builder](https://github.com/ndabney562/agent-builder)** | Hatch & evolve a custom AI companion in ~10 minutes | TypeScript · Cloudflare Workers | [Live ↗](https://agent-builder.drapery-21-land.workers.dev) |
-| **[Auto AI Gen](https://github.com/ndabney562/auto-ai-gen)** | Multi-model AI engineering control plane & 5-AI workflow | Python · MCP · launchd | Open Source · [Case Study](https://ndabney562.github.io/) |
-| **[HiveMind App](https://github.com/ndabney562/hivemind-app)** | Multi-AI iPhone PWA & Shortcut (Apple Intelligence, Claude, ChatGPT) | JavaScript · PWA · Shortcuts | [Open ↗](https://ndabney562.github.io/hivemind-app/) |
-| **[HiveDesign](https://github.com/ndabney562/hive-design)** | Shared SwiftUI Look A design system for the Hive family | Swift · SwiftUI · SwiftPM | Open Source |
-| **[HiveKit](https://github.com/ndabney562/hive-kit)** | Shared Swift CloudKit, Keychain, JSON stores & CLI core | Swift · CloudKit · SwiftPM | Open Source |
-| **HiveMind AI / HiveTempo + Suite** | 6 native iOS/macOS apps (Tempo, Beat, Score, Rounds, World) | Swift 6 · SwiftUI · SceneKit | Private · [Case Study](https://ndabney562.github.io/) |
-| **[Local Trainer](https://github.com/ndabney562/local-trainer)** | Apple Silicon MLX LoRA fine-tuning at $0 cloud cost | Python · Apple MLX | Open Source |
-| **[Weekly Cleanup](https://github.com/ndabney562/weekly-cleanup)** | 1-minute Mac audit for backups, leaked secrets & disk space | Shell · HTML · macOS | Open Source |
+| **[Auto AI Gen](https://github.com/ndabney562/auto-ai-gen)** | Durable control plane for autonomous multi-model AI engineering agents | Python · MCP · launchd | Open Source |
+| **[HiveMind App](https://github.com/ndabney562/hivemind-app)** | Phone-first PWA & iOS Shortcut routing prompts to Apple Intelligence, Claude, and ChatGPT | JavaScript · PWA · Shortcuts | [Open ↗](https://ndabney562.github.io/hivemind-app/) |
+| **[HiveMind Studio](https://github.com/ndabney562/hivemind-studio)** | Multi-channel social publishing and analytics hub | Python · OAuth · APNs | [Site ↗](https://ndabney562.github.io/hivemind-studio/) |
+| **[Agent Builder](https://github.com/ndabney562/agent-builder)** | Hatch and evolve a custom AI companion for ChatGPT Projects in ~10 minutes | TypeScript · Cloudflare Workers | [Live ↗](https://agent-builder.drapery-21-land.workers.dev) |
+| **[LocalTripo3D](https://github.com/ndabney562/local-tripo-3d)** | Zero-disk hybrid 3D `.GLB` studio, Blender 5.3 retopo/rig add-on, and stdio MCP bridge | Python · Blender · WebGL · MCP | Open Source |
+| **[Local Trainer](https://github.com/ndabney562/local-trainer)** | Fine-tune open-weight models on Apple Silicon with `$0` cloud fees | Python · Apple MLX | Open Source |
+| **Local Video Lab** | Local Mac video-generation and frame-processing lab using open weights | Python · Metal | Private |
+| **[Weekly Cleanup](https://github.com/ndabney562/weekly-cleanup)** | 1-minute Mac audit for backups, leaked secrets, and disk space | Shell · HTML · macOS | Open Source |
 
-<br/>
+---
+
+## Web Apps, SaaS & Free Interactive Tools
+
+### Web Apps & SaaS
+- **[Dr. TestTube](https://dr-testtube.eugeneicks.workers.dev)** — Interactive general chemistry tutor and problem-checking web app on Cloudflare Workers *(Private repo, live app)*.
+- **KitLedger** *(Private Shopify App)* — Self-serve Shopify reorder planner turning product recipes and BOMs into component demand, paired with 5 free public calculators:
+  [BOM Calculator](https://github.com/ndabney562/kitledger-bom-calculator) · [Candle Batch](https://github.com/ndabney562/kitledger-candle-batch-calculator) · [Margin Calculator](https://github.com/ndabney562/kitledger-margin-calculator) · [Stocksmith Savings](https://github.com/ndabney562/kitledger-stocksmith-savings) · [Stocky Checker](https://github.com/ndabney562/kitledger-stocky-checker)
+- **CourtGrid** — Free offline pickleball generators: [Tournament Bracket](https://github.com/ndabney562/courtgrid-bracket) · [Round-Robin & Open Play](https://github.com/ndabney562/courtgrid-pickleball)
+- **Compliance & Tax Calculators** — [DOTDue USDOT/MCS-150](https://github.com/ndabney562/dotdue-usdot-calculator) · [CarrierDue IFTA Fuel](https://github.com/ndabney562/carrierdue-ifta-fuel-calculator) · [QuarterDue Quarterly Tax](https://github.com/ndabney562/quarterdue-tax-calculator)
+- **Guides & Commerce** — [AI Setup Guide ↗](https://your-ai-set-up-guide.pages.dev/) · [Cozy Weighted Guide ↗](https://ndabney562.github.io/cozy-weighted-guide/) · [Dink & Paw B2B Quote](https://github.com/ndabney562/dinkpaw-b2b-club-quote) · **Pokemon 30th Guide** *(Private)*
+
+### 2027 Exam Study Suite (10 Free Calculators & Quizzes)
+
+| Exam | Pacing Calculator | Diagnostic / Drill Quiz |
+|---|---|---|
+| **CFA Level I (2027)** | [Study Hours & Pacing](https://github.com/ndabney562/cfa-2027-study-calculator) | [Ethics & Formula Quiz](https://github.com/ndabney562/cfa-2027-ethics-formula-quiz) |
+| **LSAT (2027)** | [Dual-Format Pacing](https://github.com/ndabney562/lsat-2027-study-calculator) | [Flaw Drill Quiz](https://github.com/ndabney562/lsat-2027-flaw-drill-quiz) |
+| **NextGen UBE (2027)** | [9-Hour & 22-Jurisdiction](https://github.com/ndabney562/nextgen-ube-2027-study-calculator) | [Readiness Quiz](https://github.com/ndabney562/nextgen-ube-2027-readiness-quiz) |
+| **PMP (2027)** | [New ECO Weighted Score](https://github.com/ndabney562/pmp-2027-study-calculator) | [ECO Diagnostic Quiz](https://github.com/ndabney562/pmp-2027-eco-diagnostic-quiz) |
+| **USMLE Step 1 (2027)** | [NBME EPC Pass-Safety](https://github.com/ndabney562/usmle-step1-2027-study-calculator) | [Vignette Quiz](https://github.com/ndabney562/usmle-step1-2027-vignette-quiz) |
 
 <div align="center">
 
