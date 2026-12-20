@@ -10,7 +10,7 @@
 
 **[Interactive Engineering Portfolio & Architecture Case Studies ↗](https://ndabney562.github.io/)**
 
-**Try live:** [World Simulator ↗](https://ndabney562.github.io/world-simulator/) · [EUGENEICKS 3D ↗](https://ndabney562.github.io/eugeneicks/) · [Plane Boarding Sim ↗](https://ndabney562.github.io/plane-boarding-sim/) · [Dr. TestTube ↗](https://dr-testtube.eugeneicks.workers.dev) · [HiveMind ↗](https://ndabney562.github.io/hivemind-app/) · [Agent Builder ↗](https://agent-builder.drapery-21-land.workers.dev)
+**Try live:** [World Simulator ↗](https://ndabney562.github.io/world-simulator/) · [EUGENEICKS 3D ↗](https://ndabney562.github.io/eugeneicks/) · [Captain's Log ↗](https://ndabney562.github.io/captains-log/) · [Plane Boarding Sim ↗](https://ndabney562.github.io/plane-boarding-sim/) · [Dr. TestTube ↗](https://dr-testtube.eugeneicks.workers.dev) · [HiveMind ↗](https://ndabney562.github.io/hivemind-app/) · [Agent Builder ↗](https://agent-builder.drapery-21-land.workers.dev)
 
 [Flagship 3D & Games](#flagship-3d--interactive-worlds) · [Native Apple Ecosystem](#native-apple-ecosystem) · [AI & 3D Tooling](#ai-control-plane-local-ml--3d-tooling) · [Web Apps & 20+ Free Tools](#web-apps-saas--free-interactive-tools)
 
@@ -24,6 +24,7 @@
 |---|---|---|---|
 | **[World Simulator](https://github.com/ndabney562/world-simulator)** | Continuous-scale 3D simulation from a `63 µm` human cell to Brooklyn PBR streets, Planet Earth, and the solar system | Rust/WASM · CesiumJS · Three.js | [Live ↗](https://ndabney562.github.io/world-simulator/) |
 | **[EUGENEICKS](https://github.com/ndabney562/eugeneicks)** | Comedic urgent-care **3D wave-survival FPS** for iPhone, iPad, and web (Three.js PBR clinic, Wave 16, Game Center; Classic 2D via `?mode=2d`) | TypeScript · Three.js · Phaser · Capacitor · SwiftUI | [Play 3D ↗](https://ndabney562.github.io/eugeneicks/) |
+| **[Captain's Log](https://github.com/ndabney562/captains-log)** | 3D photorealistic FPV drone delivery simulator across a PNW homestead with Career upgrades, **90s Rush** blitz, mobile touch &amp; gamepad support | Godot 4.8 · Metal · WebGL2 · iOS | [Play 3D ↗](https://ndabney562.github.io/captains-log/) |
 | **[Plane Boarding Sim](https://github.com/ndabney562/plane-boarding-sim)** | Interactive 144-passenger airplane boarding simulator comparing Back-to-Front, Random, and Steffen Optimal | HTML5 Canvas · JavaScript | [Live ↗](https://ndabney562.github.io/plane-boarding-sim/) |
 | **Pokemon: Bay Ridge Version** | Custom Pokemon FireRed decompilation ROM hack set in Brooklyn, NY | C · GBA Decomp | Private |
 
