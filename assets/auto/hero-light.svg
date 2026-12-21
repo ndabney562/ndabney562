@@ -8,21 +8,21 @@
 <rect width="960" height="300" rx="18" fill="url(#bg)"/><rect width="960" height="300" rx="18" fill="url(#g1)"/><rect width="960" height="300" rx="18" fill="url(#g2)"/>
 <rect x="0.5" y="0.5" width="959" height="299" rx="17.5" stroke="#0F172A" stroke-opacity="0.10"/>
 <rect x="40" y="0" width="880" height="2" fill="url(#edge)"/>
-<text x="44" y="62" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#64748B">BROOKLYN, NY · UPDATED DEC 20, 2026</text>
+<text x="44" y="62" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#64748B">BROOKLYN, NY · UPDATED DEC 21, 2026</text>
 <text x="42" y="118" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.5" fill="#0F172A">Noah Dabney</text>
 <text x="44" y="154" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#334155">I build native iPhone &amp; Mac apps, playable 3D</text>
 <text x="44" y="178" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#334155">worlds, and the AI tooling that ships them.</text>
 <circle cx="50" cy="243" r="5" fill="#047857"></circle>
 <text x="64" y="248" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.5" fill="#047857">SHIPPING NOW</text>
-<text x="64" y="270" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#0F172A">World Simulator  ·  HiveMind AI  ·  HiveMind Router</text>
+<text x="64" y="270" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#0F172A">World Simulator  ·  EUGENEICKS  ·  Captain&#x27;s Log</text>
 <rect x="560" y="44" width="172" height="100" rx="14" fill="#FFFFFF" fill-opacity="0.72" stroke="#0F172A" stroke-opacity="0.10"/>
-<text x="578" y="96" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1" fill="#0F172A">344</text>
+<text x="578" y="96" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1" fill="#0F172A">259</text>
 <text x="578" y="122" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748B">commits this week</text>
 <rect x="750" y="44" width="172" height="100" rx="14" fill="#FFFFFF" fill-opacity="0.72" stroke="#0F172A" stroke-opacity="0.10"/>
-<text x="768" y="96" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1" fill="#0F172A">948</text>
+<text x="768" y="96" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1" fill="#0F172A">939</text>
 <text x="768" y="122" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748B">commits · 30 days</text>
 <rect x="560" y="162" width="172" height="100" rx="14" fill="#FFFFFF" fill-opacity="0.72" stroke="#0F172A" stroke-opacity="0.10"/>
-<text x="578" y="214" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1" fill="#0F172A">568</text>
+<text x="578" y="214" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1" fill="#0F172A">570</text>
 <text x="578" y="240" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748B">PRs merged · 30 days</text>
 <rect x="750" y="162" width="172" height="100" rx="14" fill="#FFFFFF" fill-opacity="0.72" stroke="#0F172A" stroke-opacity="0.10"/>
 <text x="768" y="214" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-1" fill="#0F172A">9</text>
