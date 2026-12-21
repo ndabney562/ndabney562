@@ -18,7 +18,7 @@
 |---|---|---|
 | <img alt="In development" src="https://img.shields.io/badge/In%20development-8957e5?style=flat-square"><br>Continuous-scale 3D Earth: zoom from a 63 µm human cell to Brooklyn streets, the planet, and the solar system.<br><sub>105 commits · 7d<br>updated today</sub> | <img alt="TestFlight" src="https://img.shields.io/badge/TestFlight-0a84ff?style=flat-square"><br>Daily planner, publishing studio, and 3D companion for iPhone and Mac.<br><sub>78 commits · 7d<br>updated today<br>`▰▰▰▰▰▰▰▰▰▰` 22/23</sub> | <img alt="In use daily" src="https://img.shields.io/badge/In%20use%20daily-0e7490?style=flat-square"><br>Local multi-AI router that picks the cheapest model able to do each task.<br><sub>47 commits · 7d<br>updated today<br>`▰▰▰▰▰▰▱▱▱▱` 12/19</sub> |
 
-<sub>Last 30 days across featured projects: **948 commits** · **568 pull requests merged** · **9 live projects**.</sub>
+<sub>Across featured projects: **344 commits this week** · **948 commits** in 30 days · **568 pull requests merged** in 30 days · **9 live projects**.</sub>
 
 ## Flagship worlds & games
 
@@ -35,7 +35,7 @@
 | Project | What it is | Status | Activity |
 |---|---|---|---|
 | **HiveMind AI** | Daily planner, publishing studio, and 3D companion for iPhone and Mac.<br><sub>Swift 6 · SwiftUI · SceneKit</sub> | <img alt="TestFlight" src="https://img.shields.io/badge/TestFlight-0a84ff?style=flat-square"><br>[Open ↗](https://ndabney562.github.io/hivegrind-site/)<br><sub>private repo</sub> | <sub>78 commits · 7d<br>updated today<br>`▰▰▰▰▰▰▰▰▰▰` 22/23</sub> |
-| **HiveMind Router** | Local multi-AI router that picks the cheapest model able to do each task.<br><sub>Python · Swift · MCP</sub> | <img alt="In use daily" src="https://img.shields.io/badge/In%20use%20daily-0e7490?style=flat-square"><br>[Open ↗](https://ndabney562.github.io/hivemind-app/)<br><sub>private repo</sub> | <sub>47 commits · 7d<br>updated today<br>`▰▰▰▰▰▰▱▱▱▱` 12/19</sub> |
+| **HiveMind Router** | Local multi-AI router that picks the cheapest model able to do each task.<br><sub>Python · Swift · MCP</sub> | <img alt="In use daily" src="https://img.shields.io/badge/In%20use%20daily-0e7490?style=flat-square"><br>[Public web app ↗](https://ndabney562.github.io/hivemind-app/)<br><sub>private repo</sub> | <sub>47 commits · 7d<br>updated today<br>`▰▰▰▰▰▰▱▱▱▱` 12/19</sub> |
 | **[HiveKit](https://github.com/ndabney562/hive-kit)** | Shared Swift sync, sign-in, stores, and release tooling behind every Hive app.<br><sub>Swift · SwiftPM</sub> | <img alt="Open source" src="https://img.shields.io/badge/Open%20source-57606a?style=flat-square"> | <sub>5 commits · 7d<br>updated yesterday<br>`▰▰▰▰▰▰▰▰▰▰` 10/10</sub> |
 | **[HiveDesign](https://github.com/ndabney562/hive-design)** | Shared SwiftUI design tokens, type roles, and components for the Hive family.<br><sub>SwiftUI · SwiftPM</sub> | <img alt="Open source" src="https://img.shields.io/badge/Open%20source-57606a?style=flat-square"> | <sub>6 commits · 7d<br>updated 5 days ago<br>`▰▰▰▰▰▰▰▰▰▰` 10/10</sub> |
 | **HiveBeat** | Practice companion for musicians: tuner, metronome, drone, and sheet-music tools.<br><sub>Swift 6 · AVFoundation</sub> | <img alt="In development" src="https://img.shields.io/badge/In%20development-8957e5?style=flat-square"><br><sub>private repo</sub> | <sub>20 commits · 7d<br>updated today<br>`▰▰▰▰▰▰▱▱▱▱` 5/9</sub> |
@@ -52,7 +52,7 @@
 
 ## Free tools
 
-29 free, offline-friendly calculators and generators — exam study planners, Shopify maker tools, pickleball brackets and trucking compliance — [browse them all ↗](https://github.com/ndabney562?tab=repositories&q=calculator).
+29 free, offline-friendly calculators and generators — exam study planners, Shopify maker tools, pickleball brackets and trucking compliance — [browse all repositories ↗](https://github.com/ndabney562?tab=repositories).
 
 ---
 
