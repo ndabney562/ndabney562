@@ -1,63 +1,93 @@
-<div align="center">
+# Noah Dabney
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/auto/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/auto/hero-light.svg">
-  <img alt="Noah Dabney — I build native iPhone &amp; Mac apps, playable 3D worlds, and the AI tooling that ships them." src="assets/auto/hero-dark.svg" width="100%">
-</picture>
+I make games, iPhone apps and free tools. Most of them run in your browser: click a picture and try one.
 
-**[Portfolio & case studies ↗](https://ndabney562.github.io/)**
+## Main projects
 
-**Try live:** [World Simulator ↗](https://ndabney562.github.io/world-simulator/) · [EUGENEICKS ↗](https://ndabney562.github.io/eugeneicks/) · [Captain's Log ↗](https://ndabney562.github.io/captains-log/) · [Great Mathematical Texts ↗](https://ndabney562.github.io/great-math-texts/) · [Plane Boarding Sim ↗](https://ndabney562.github.io/plane-boarding-sim/) · [HiveMind AI ↗](https://ndabney562.github.io/hivegrind-site/) · [HiveMind Router ↗](https://ndabney562.github.io/hivemind-app/) · [Agent Builder ↗](https://agent-builder.drapery-21-land.workers.dev) · [Dr. TestTube ↗](https://dr-testtube.eugeneicks.workers.dev)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ndabney562.github.io/eugeneicks/"><img src="assets/projects/eugeneicks.jpg" alt="First-person view of a clinic lobby, holding a blue sprayer" width="100%"></a><br>
+<b>EUGENEICKS</b><br>
+A funny first-person 3D game: you run an urgent-care clinic and spray your way through waves of germs.<br>
+<a href="https://ndabney562.github.io/eugeneicks/"><b>Play in your browser →</b></a> &nbsp;·&nbsp; <a href="https://github.com/ndabney562/eugeneicks">See the code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://ndabney562.github.io/captains-log/"><img src="assets/projects/captains-log.jpg" alt="A drone hovering over a wooden outhouse in a pine forest" width="100%"></a><br>
+<b>Captain&#x27;s Log</b> · Beta<br>
+Fly a delivery drone over a mountain homestead, with a story told in five chapters. The first load can take a minute.<br>
+<a href="https://ndabney562.github.io/captains-log/"><b>Play in your browser →</b></a> &nbsp;·&nbsp; <a href="https://github.com/ndabney562/captains-log">See the code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ndabney562.github.io/world-simulator/"><img src="assets/projects/world-simulator.jpg" alt="Four views from one zoom: the solar system, Earth, a New York street and an atom&#x27;s nucleus" width="100%"></a><br>
+<b>World Simulator</b> · In development<br>
+Zoom from the solar system to a New York street to the inside of an atom, while an outbreak spreads. Pictured: the new version being built now.<br>
+<a href="https://ndabney562.github.io/world-simulator/"><b>Try the earlier web version →</b></a> &nbsp;·&nbsp; <a href="https://github.com/ndabney562/world-simulator">See the code</a>
+</td>
+<td width="50%" valign="top">
+<img src="assets/projects/hivemind-ai.jpg" alt="Three HiveMind AI iPhone screens showing sample data: social media numbers, today&#x27;s plan and a restaurant order" width="100%"><br>
+<b>HiveMind AI</b> · Private beta<br>
+One iPhone and Mac app that plans the day, answers with whichever AI fits the question, and runs social media accounts.<br>
+Not public yet
+</td>
+</tr>
+</table>
 
-</div>
+## Quick ones to try
 
-## Shipping now
-
-| **[EUGENEICKS](https://github.com/ndabney562/eugeneicks)** | **[World Simulator](https://github.com/ndabney562/world-simulator)** | **[Captain's Log](https://github.com/ndabney562/captains-log)** |
-|---|---|---|
-| <img alt="Live" src="https://img.shields.io/badge/Live-2ea44f?style=flat-square"><br>Comedic urgent-care 3D wave-survival game for iPhone, iPad, and the web.<br><sub>61 commits · 7d<br>updated today</sub> | <img alt="In development" src="https://img.shields.io/badge/In%20development-8957e5?style=flat-square"><br>Continuous-scale 3D Earth: zoom from a 63 µm human cell to Brooklyn streets, the planet, and the solar system.<br><sub>58 commits · 7d<br>updated yesterday</sub> | <img alt="Beta" src="https://img.shields.io/badge/Beta-d29922?style=flat-square"><br>Photoreal FPV drone delivery sim across a Pacific Northwest homestead, with career upgrades and a 90-second rush mode.<br><sub>57 commits · 7d<br>updated today</sub> |
-
-<sub>Across featured projects: **266 commits this week** · **965 commits** in 30 days · **599 pull requests merged** in 30 days · **9 live projects**.</sub>
-
-## Flagship worlds & games
-
-| Project | What it is | Status | Activity |
-|---|---|---|---|
-| **[World Simulator](https://github.com/ndabney562/world-simulator)** | Continuous-scale 3D Earth: zoom from a 63 µm human cell to Brooklyn streets, the planet, and the solar system.<br><sub>Rust/WASM · CesiumJS · three.js</sub> | <img alt="In development" src="https://img.shields.io/badge/In%20development-8957e5?style=flat-square"><br>[Open ↗](https://ndabney562.github.io/world-simulator/) | <sub>58 commits · 7d<br>updated yesterday</sub> |
-| **[EUGENEICKS](https://github.com/ndabney562/eugeneicks)** | Comedic urgent-care 3D wave-survival game for iPhone, iPad, and the web.<br><sub>TypeScript · three.js · SwiftUI</sub> | <img alt="Live" src="https://img.shields.io/badge/Live-2ea44f?style=flat-square"><br>[Open ↗](https://ndabney562.github.io/eugeneicks/) | <sub>61 commits · 7d<br>updated today</sub> |
-| **[Captain's Log](https://github.com/ndabney562/captains-log)** | Photoreal FPV drone delivery sim across a Pacific Northwest homestead, with career upgrades and a 90-second rush mode.<br><sub>Godot 4.8 · WebGL2 · iOS</sub> | <img alt="Beta" src="https://img.shields.io/badge/Beta-d29922?style=flat-square"><br>[Open ↗](https://ndabney562.github.io/captains-log/) | <sub>57 commits · 7d<br>updated today</sub> |
-| **[Great Mathematical Texts](https://github.com/ndabney562/great-math-texts)** | Ten live visual simulators for history's most influential math treatises, from Euclid to Turing.<br><sub>HTML5 Canvas · PWA</sub> | <img alt="Live" src="https://img.shields.io/badge/Live-2ea44f?style=flat-square"><br>[Open ↗](https://ndabney562.github.io/great-math-texts/) | <sub>3 commits · 7d<br>updated 2 days ago</sub> |
-| **[Plane Boarding Sim](https://github.com/ndabney562/plane-boarding-sim)** | 144 passengers, three boarding strategies, one clear winner: watch Steffen Optimal beat Back-to-Front.<br><sub>HTML5 Canvas</sub> | <img alt="Live" src="https://img.shields.io/badge/Live-2ea44f?style=flat-square"><br>[Open ↗](https://ndabney562.github.io/plane-boarding-sim/) | <sub>8 commits · 7d<br>updated 2 days ago</sub> |
-
-## Native Apple apps
-
-| Project | What it is | Status | Activity |
-|---|---|---|---|
-| **HiveMind AI** | Daily planner, publishing studio, and 3D companion for iPhone and Mac.<br><sub>Swift 6 · SwiftUI · SceneKit</sub> | <img alt="TestFlight" src="https://img.shields.io/badge/TestFlight-0a84ff?style=flat-square"><br>[Open ↗](https://ndabney562.github.io/hivegrind-site/)<br><sub>private repo</sub> | <sub>34 commits · 7d<br>updated yesterday<br>`▰▰▰▰▰▰▰▰▰▰` 22/23</sub> |
-| **HiveMind Router** | Local multi-AI router that picks the cheapest model able to do each task.<br><sub>Python · Swift · MCP</sub> | <img alt="In use daily" src="https://img.shields.io/badge/In%20use%20daily-0e7490?style=flat-square"><br>[Public web app ↗](https://ndabney562.github.io/hivemind-app/)<br><sub>private repo</sub> | <sub>41 commits · 7d<br>updated today<br>`▰▰▰▰▰▰▱▱▱▱` 13/20</sub> |
-| **[HiveKit](https://github.com/ndabney562/hive-kit)** | Shared Swift sync, sign-in, stores, and release tooling behind every Hive app.<br><sub>Swift · SwiftPM</sub> | <img alt="Open source" src="https://img.shields.io/badge/Open%20source-57606a?style=flat-square"> | <sub>1 commits · 7d<br>updated 3 days ago<br>`▰▰▰▰▰▰▰▰▰▰` 10/10</sub> |
-| **[HiveDesign](https://github.com/ndabney562/hive-design)** | Shared SwiftUI design tokens, type roles, and components for the Hive family.<br><sub>SwiftUI · SwiftPM</sub> | <img alt="Open source" src="https://img.shields.io/badge/Open%20source-57606a?style=flat-square"> | <sub>11 PRs merged · 30d<br>updated 8 days ago<br>`▰▰▰▰▰▰▰▰▰▰` 10/10</sub> |
-| **HiveBeat** | Practice companion for musicians: tuner, metronome, drone, and sheet-music tools.<br><sub>Swift 6 · AVFoundation</sub> | <img alt="In development" src="https://img.shields.io/badge/In%20development-8957e5?style=flat-square"><br><sub>private repo</sub> | <sub>1 commits · 7d<br>updated today<br>`▰▰▰▰▰▰▱▱▱▱` 5/9</sub> |
-
-## AI & developer tools
-
-| Project | What it is | Status | Activity |
-|---|---|---|---|
-| **[LocalTripo3D](https://github.com/ndabney562/local-tripo-3d)** | Text or image to a cleaned, rigged 3D model on a Mac, with a Blender add-on and MCP bridge.<br><sub>Python · Blender · MCP</sub> | <img alt="Open source" src="https://img.shields.io/badge/Open%20source-57606a?style=flat-square"> | <sub>2 commits · 7d<br>updated 6 days ago<br>`▰▰▰▰▰▰▰▰▰▰` 4/4</sub> |
-| **[Local Trainer](https://github.com/ndabney562/local-trainer)** | Fine-tune small open-weight models on Apple Silicon for $0.<br><sub>Python · Apple MLX</sub> | <img alt="Open source" src="https://img.shields.io/badge/Open%20source-57606a?style=flat-square"> | <sub>2 PRs merged · 30d<br>updated 11 days ago<br>`▰▰▰▰▰▱▱▱▱▱` 6/11</sub> |
-| **[Agent Builder](https://github.com/ndabney562/agent-builder)** | Hatch and raise a custom AI companion for ChatGPT Projects in about ten minutes.<br><sub>TypeScript · Cloudflare Workers</sub> | <img alt="Live" src="https://img.shields.io/badge/Live-2ea44f?style=flat-square"><br>[Open ↗](https://agent-builder.drapery-21-land.workers.dev) | <sub>2 PRs merged · 30d<br>updated 7 days ago<br>`▰▰▰▰▰▰▰▰▰▱` 17/19</sub> |
-| **Dr. TestTube** | Interactive general-chemistry tutor that checks your work step by step.<br><sub>TypeScript · Cloudflare Workers</sub> | <img alt="Live" src="https://img.shields.io/badge/Live-2ea44f?style=flat-square"><br>[Open ↗](https://dr-testtube.eugeneicks.workers.dev)<br><sub>private repo</sub> | <sub>1 PRs merged · 30d<br>updated 11 days ago<br>`▰▰▰▰▰▰▰▰▰▰` 23/23</sub> |
-| **[Weekly Cleanup](https://github.com/ndabney562/weekly-cleanup)** | One-minute Mac check-up for backups, leaked secrets, and disk space.<br><sub>Shell · macOS</sub> | <img alt="Open source" src="https://img.shields.io/badge/Open%20source-57606a?style=flat-square"> | <sub>updated 11 days ago<br>`▰▰▰▰▰▰▰▱▱▱` 4/6</sub> |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ndabney562.github.io/great-math-texts/"><img src="assets/projects/great-math-texts.jpg" alt="The Euclid page with a triangle you can drag" width="100%"></a><br>
+<b>Great Mathematical Texts</b><br>
+Ten famous math books, from Euclid to Turing, turned into things you can drag and play with.<br>
+<a href="https://ndabney562.github.io/great-math-texts/"><b>Open it →</b></a> &nbsp;·&nbsp; <a href="https://github.com/ndabney562/great-math-texts">See the code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://ndabney562.github.io/plane-boarding-sim/"><img src="assets/projects/plane-boarding-sim.jpg" alt="Three plane cabins filling up in red, orange and green" width="100%"></a><br>
+<b>Plane Boarding Simulator</b><br>
+Three planes board at once. See why the way airlines do it is the slow way.<br>
+<a href="https://ndabney562.github.io/plane-boarding-sim/"><b>Watch the race →</b></a> &nbsp;·&nbsp; <a href="https://github.com/ndabney562/plane-boarding-sim">See the code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://agent-builder.drapery-21-land.workers.dev"><img src="assets/projects/agent-builder.jpg" alt="An egg above the words Hatch your own AI helper in 10 minutes" width="100%"></a><br>
+<b>Agent Builder</b><br>
+Hatch your own AI helper for ChatGPT in about ten minutes. No code.<br>
+<a href="https://agent-builder.drapery-21-land.workers.dev"><b>Hatch one →</b></a> &nbsp;·&nbsp; <a href="https://github.com/ndabney562/agent-builder">See the code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://ndabney562.github.io/courtgrid-pickleball/"><img src="assets/projects/pickleball-scheduler.jpg" alt="A pickleball schedule with courts, teams and a timer" width="100%"></a><br>
+<b>Pickleball Scheduler</b><br>
+Type in your players and get a fair round-robin schedule you can print.<br>
+<a href="https://ndabney562.github.io/courtgrid-pickleball/"><b>Make a schedule →</b></a> &nbsp;·&nbsp; <a href="https://github.com/ndabney562/courtgrid-pickleball">See the code</a>
+</td>
+</tr>
+</table>
 
 ## Free tools
 
-29 free, offline-friendly calculators and generators — exam study planners, Shopify maker tools, pickleball brackets and trucking compliance — [browse all repositories ↗](https://github.com/ndabney562?tab=repositories).
+32 small calculators, planners and quizzes. They are free, need no account and open in your browser.
+
+| If you are… | Try |
+|---|---|
+| **Studying for an exam** | [CFA study plan](https://ndabney562.github.io/cfa-2027-study-calculator/) · [CFA quiz](https://ndabney562.github.io/cfa-2027-ethics-formula-quiz/) · [CPA study plan](https://ndabney562.github.io/cpa-2027-study-calculator/) · [LSAT study plan](https://ndabney562.github.io/lsat-2027-study-calculator/) · [LSAT quiz](https://ndabney562.github.io/lsat-2027-flaw-drill-quiz/) · [MCAT study plan](https://ndabney562.github.io/mcat-2027-study-calculator/) · [NCLEX-RN study plan](https://ndabney562.github.io/nclex-2027-study-calculator/) · [USMLE Step 1 study plan](https://ndabney562.github.io/usmle-step1-2027-study-calculator/) · [USMLE Step 1 quiz](https://ndabney562.github.io/usmle-step1-2027-vignette-quiz/) · [Bar exam study plan](https://ndabney562.github.io/nextgen-ube-2027-study-calculator/) · [Bar exam quiz](https://ndabney562.github.io/nextgen-ube-2027-readiness-quiz/) · [PMP study plan](https://ndabney562.github.io/pmp-2027-study-calculator/) · [PMP quiz](https://ndabney562.github.io/pmp-2027-eco-diagnostic-quiz/) · [CISSP exam dates](https://ndabney562.github.io/cissp-2027-cutoff-calculator/) · [Security+ exam dates](https://ndabney562.github.io/security-plus-sy0-801-cutoff-calculator/) |
+| **Freelancing or selling online** | [Freelancer tax](https://ndabney562.github.io/freelancer-1099nec-2027-calculator/) · [Quarterly tax and LLC deadlines](https://ndabney562.github.io/quarterdue-tax-calculator/) · [Online seller tax](https://ndabney562.github.io/seller-1099k-tax-calculator-2027/) |
+| **Driving or running a truck** | [USDOT deadlines](https://ndabney562.github.io/dotdue-usdot-calculator/) · [Fuel tax (IFTA)](https://ndabney562.github.io/carrierdue-ifta-fuel-calculator/) · [Owner-operator taxes and fees](https://ndabney562.github.io/owner-operator-2027-calculator/) |
+| **Making things to sell** | [Profit and wholesale price](https://ndabney562.github.io/kitledger-margin-calculator/) · [Parts and reorder point](https://ndabney562.github.io/kitledger-bom-calculator/) · [Candle and skincare batches](https://ndabney562.github.io/kitledger-candle-batch-calculator/) · [How much to order](https://ndabney562.github.io/kitledger-eoq-calculator/) · [Spare stock](https://ndabney562.github.io/kitledger-safety-stock-calculator/) · [Stocky file checker](https://ndabney562.github.io/kitledger-stocky-checker/) · [Inventory app savings](https://ndabney562.github.io/kitledger-stocksmith-savings/) |
+| **Playing pickleball** | [Round-robin schedule](https://ndabney562.github.io/courtgrid-pickleball/) · [Tournament bracket](https://ndabney562.github.io/courtgrid-bracket/) · [Rating and error tracker](https://ndabney562.github.io/courtgrid-dupr-tracker/) · [Club shirt quote](https://ndabney562.github.io/dinkpaw-b2b-club-quote/) |
+
+## Code you can use
+
+- **[LocalTripo3D](https://github.com/ndabney562/local-tripo-3d)**: Turns a sentence or a picture into a 3D model you can open in Blender. (Python · Blender)
+- **[Local Trainer](https://github.com/ndabney562/local-trainer)**: Teaches a small AI model new skills on a Mac, with no cloud bill. (Python · Apple MLX)
+- **[HiveKit](https://github.com/ndabney562/hive-kit)**: The sign-in, sync and storage code inside HiveMind AI. (Swift)
+- **[HiveDesign](https://github.com/ndabney562/hive-design)**: The colors, type and buttons inside HiveMind AI. (SwiftUI)
+- **[Weekly Cleanup](https://github.com/ndabney562/weekly-cleanup)**: A one-minute Mac check-up for backups, leaked passwords and disk space. (Shell · macOS)
 
 ---
 
-<div align="center">
-
-<sub>Noah Dabney · Brooklyn, NY · <a href="https://ndabney562.github.io/">ndabney562.github.io</a> · numbers refresh daily from live project data (2026-12-22)</sub>
-
-</div>
+Most active this week: **Captain's Log and EUGENEICKS**. 250 saved changes across these projects in 7 days. [Portfolio and how I build](https://ndabney562.github.io/) · refreshed daily from live project data (2026-12-22)
