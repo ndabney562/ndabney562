@@ -84,9 +84,8 @@ Type in your players and get a fair round-robin schedule you can print.<br>
 
 - **[LocalTripo3D](https://github.com/ndabney562/local-tripo-3d)**: Turns a sentence or a picture into a 3D model you can open in Blender. (Python · Blender)
 - **[Local Trainer](https://github.com/ndabney562/local-trainer)**: Teaches a small AI model new skills on a Mac, with no cloud bill. (Python · Apple MLX)
-- **[HiveDesign](https://github.com/ndabney562/hive-design)**: The colors, type and buttons inside HiveMind AI. (SwiftUI)
 - **[Weekly Cleanup](https://github.com/ndabney562/weekly-cleanup)**: A one-minute Mac check-up for backups, leaked passwords and disk space. (Shell · macOS)
 
 ---
 
-Most active this week: **EUGENEICKS and Captain's Log**. 254 saved changes across these projects in 7 days. [Portfolio and how I build](https://ndabney562.github.io/) · refreshed daily from live project data (2026-12-22)
+Most active this week: **EUGENEICKS and Captain's Log**. 255 saved changes across these projects in 7 days. [Portfolio and how I build](https://ndabney562.github.io/) · refreshed daily from live project data (2026-12-22)
