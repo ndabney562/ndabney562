@@ -46,10 +46,10 @@ Ten famous math books, from Euclid to Turing, turned into things you can drag an
 <a href="https://ndabney562.github.io/great-math-texts/"><b>Open it →</b></a> &nbsp;·&nbsp; <a href="https://github.com/ndabney562/great-math-texts">See the code</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://ndabney562.github.io/plane-boarding-sim/"><img src="assets/projects/plane-boarding-sim.jpg" alt="Three plane cabins filling up in red, orange and green" width="100%"></a><br>
-<b>Plane Boarding Simulator</b><br>
-Three planes board at once. See why the way airlines do it is the slow way.<br>
-<a href="https://ndabney562.github.io/plane-boarding-sim/"><b>Watch the race →</b></a> &nbsp;·&nbsp; <a href="https://github.com/ndabney562/plane-boarding-sim">See the code</a>
+<a href="https://ndabney562.github.io/courtgrid-bracket/"><img src="assets/projects/courtgrid-bracket.jpg" alt="A pickleball tournament bracket with eight teams" width="100%"></a><br>
+<b>CourtBracket</b><br>
+Run a pickleball tournament: seeded brackets, live scores and printable court signs.<br>
+<a href="https://ndabney562.github.io/courtgrid-bracket/"><b>Build a bracket →</b></a> &nbsp;·&nbsp; <a href="https://github.com/ndabney562/courtgrid-bracket">See the code</a>
 </td>
 </tr>
 <tr>
@@ -89,4 +89,4 @@ Type in your players and get a fair round-robin schedule you can print.<br>
 
 ---
 
-Most active this week: **Captain's Log and EUGENEICKS**. 250 saved changes across these projects in 7 days. [Portfolio and how I build](https://ndabney562.github.io/) · refreshed daily from live project data (2026-12-22)
+Most active this week: **EUGENEICKS and Captain's Log**. 254 saved changes across these projects in 7 days. [Portfolio and how I build](https://ndabney562.github.io/) · refreshed daily from live project data (2026-12-22)
