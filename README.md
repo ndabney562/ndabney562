@@ -12,7 +12,7 @@
 <a href="https://ndabney562.github.io/courtgrid-pickleball/"><img src="assets/projects/pickleball-scheduler.webp" alt="Pickleball Scheduler: Fair games for everyone, ready to print. Make a schedule" width="340"></a>
 </p>
 
-### 32 free tools
+### 34 free tools
 
 Free, no account, open in your browser. Tap a row to see them.
 
@@ -20,16 +20,19 @@ Free, no account, open in your browser. Tap a row to see them.
 
 <details><summary><b>Freelancing or selling online</b> · 3</summary><br><a href="https://ndabney562.github.io/freelancer-1099nec-2027-calculator/">Freelancer tax</a> · <a href="https://ndabney562.github.io/quarterdue-tax-calculator/">Quarterly tax and LLC deadlines</a> · <a href="https://ndabney562.github.io/seller-1099k-tax-calculator-2027/">Online seller tax</a><br><br></details>
 
-<details><summary><b>Driving or running a truck</b> · 3</summary><br><a href="https://ndabney562.github.io/dotdue-usdot-calculator/">USDOT deadlines</a> · <a href="https://ndabney562.github.io/carrierdue-ifta-fuel-calculator/">Fuel tax (IFTA)</a> · <a href="https://ndabney562.github.io/owner-operator-2027-calculator/">Owner-operator taxes and fees</a><br><br></details>
+<details><summary><b>Owning a car or running a truck</b> · 4</summary><br><a href="https://ndabney562.github.io/duecheck-inspection-checker/">Vehicle inspection deadlines</a> · <a href="https://ndabney562.github.io/dotdue-usdot-calculator/">USDOT deadlines</a> · <a href="https://ndabney562.github.io/carrierdue-ifta-fuel-calculator/">Fuel tax (IFTA)</a> · <a href="https://ndabney562.github.io/owner-operator-2027-calculator/">Owner-operator taxes and fees</a><br><br></details>
 
 <details><summary><b>Making things to sell</b> · 7</summary><br><a href="https://ndabney562.github.io/kitledger-margin-calculator/">Profit and wholesale price</a> · <a href="https://ndabney562.github.io/kitledger-bom-calculator/">Parts and reorder point</a> · <a href="https://ndabney562.github.io/kitledger-candle-batch-calculator/">Candle and skincare batches</a> · <a href="https://ndabney562.github.io/kitledger-eoq-calculator/">How much to order</a> · <a href="https://ndabney562.github.io/kitledger-safety-stock-calculator/">Spare stock</a> · <a href="https://ndabney562.github.io/kitledger-stocky-checker/">Stocky file checker</a> · <a href="https://ndabney562.github.io/kitledger-stocksmith-savings/">Inventory app savings</a><br><br></details>
 
 <details><summary><b>Playing pickleball</b> · 4</summary><br><a href="https://ndabney562.github.io/courtgrid-pickleball/">Round-robin schedule</a> · <a href="https://ndabney562.github.io/courtgrid-bracket/">Tournament bracket</a> · <a href="https://ndabney562.github.io/courtgrid-dupr-tracker/">Rating and error tracker</a> · <a href="https://ndabney562.github.io/dinkpaw-b2b-club-quote/">Club shirt quote</a><br><br></details>
+
+<details><summary><b>Something else</b> · 1</summary><br><a href="https://ndabney562.github.io/duecheck-privacy/">Duecheck privacy</a><br><br></details>
 
 ### Code you can use
 
 - **[LocalTripo3D](https://github.com/ndabney562/local-tripo-3d)**: Turns a sentence or a picture into a 3D model you can open in Blender.
 - **[Local Trainer](https://github.com/ndabney562/local-trainer)**: Teaches a small AI model new skills on a Mac, with no cloud bill.
 - **[Weekly Cleanup](https://github.com/ndabney562/weekly-cleanup)**: A 5 to 10 minute weekly check-up for a Mac: backups, leaked passwords and disk space.
+- **[Inside macOS](https://github.com/ndabney562/inside-macos)**: A 3D Mac you can take apart in your browser to see how macOS works.
 
 [See my full portfolio](https://ndabney562.github.io/)
