@@ -12,7 +12,7 @@
 <a href="https://ndabney562.github.io/courtgrid-pickleball/"><img src="assets/projects/pickleball-scheduler.webp" alt="Pickleball Scheduler: Fair games for everyone, ready to print. Make a schedule" width="340"></a>
 </p>
 
-### 34 free tools
+### 33 free tools
 
 Free, no account, open in your browser. Tap a row to see them.
 
@@ -25,8 +25,6 @@ Free, no account, open in your browser. Tap a row to see them.
 <details><summary><b>Making things to sell</b> · 7</summary><br><a href="https://ndabney562.github.io/kitledger-margin-calculator/">Profit and wholesale price</a> · <a href="https://ndabney562.github.io/kitledger-bom-calculator/">Parts and reorder point</a> · <a href="https://ndabney562.github.io/kitledger-candle-batch-calculator/">Candle and skincare batches</a> · <a href="https://ndabney562.github.io/kitledger-eoq-calculator/">How much to order</a> · <a href="https://ndabney562.github.io/kitledger-safety-stock-calculator/">Spare stock</a> · <a href="https://ndabney562.github.io/kitledger-stocky-checker/">Stocky file checker</a> · <a href="https://ndabney562.github.io/kitledger-stocksmith-savings/">Inventory app savings</a><br><br></details>
 
 <details><summary><b>Playing pickleball</b> · 4</summary><br><a href="https://ndabney562.github.io/courtgrid-pickleball/">Round-robin schedule</a> · <a href="https://ndabney562.github.io/courtgrid-bracket/">Tournament bracket</a> · <a href="https://ndabney562.github.io/courtgrid-dupr-tracker/">Rating and error tracker</a> · <a href="https://ndabney562.github.io/dinkpaw-b2b-club-quote/">Club shirt quote</a><br><br></details>
-
-<details><summary><b>Something else</b> · 1</summary><br><a href="https://ndabney562.github.io/duecheck-privacy/">Duecheck privacy</a><br><br></details>
 
 ### Code you can use
 
